@@ -22,7 +22,7 @@ export function dealLevel(seed, level, n) {
 /* ---------- Celular da mesa (estado público) ---------- */
 export function setupTable(n, seed) {
   dealLevel(seed, 1, n);
-  return { schemaVersion: SCHEMA, game: 'unissono', seed: seed25(seed), n, level: 1, maxLevel: levelsFor(n), lives: n, stars: 1, phase: 'play', log: [] };
+  return { schemaVersion: SCHEMA, game: 'unissono', seed: seed25(seed), n, level: 1, maxLevel: levelsFor(n), lives: n, maxLives: Math.max(MAX_LIVES, n), stars: 1, phase: 'play', log: [] };
 }
 const need = (s) => { if (s.phase !== 'play') throw new RegraError('A partida já terminou.'); };
 
@@ -30,7 +30,7 @@ export function levelDone(state) {
   const s = clone(state); need(s);
   const r = rewardAfter(s.level);
   s.log.push({ level: s.level, event: 'concluiu', reward: r });
-  if (r === 'vida') s.lives = Math.min(MAX_LIVES, s.lives + 1);
+  if (r === 'vida') s.lives = Math.min(s.maxLives ?? Math.max(MAX_LIVES, s.n), s.lives + 1); // [U2] recompensa nunca reduz
   if (r === 'estrela') s.stars = Math.min(MAX_STARS, s.stars + 1);
   if (s.level >= s.maxLevel) { s.phase = 'won'; return s; }
   s.level += 1;

@@ -37,6 +37,7 @@ export function setup(teams, config, cards, challenges, seed, exclude = []) {
   if (!Number.isInteger(cfg.rounds) || cfg.rounds < 1 || cfg.rounds > 20) throw new RegraError('Rodadas de 1 a 20.');
   if (![16, 24, 32].includes(cfg.boardSize)) throw new RegraError('Tabuleiro de 16, 24 ou 32 casas.');
   if (cfg.passes !== null && ![0, 1, 2, 3].includes(cfg.passes)) throw new RegraError('Passes por turno: 0 a 3 ou livre.');
+  if (cfg.coopGoal !== null && (!Number.isInteger(cfg.coopGoal) || cfg.coopGoal < 1)) throw new RegraError('Meta do cooperativo: inteiro positivo.');
   if (mode === 'coop') cfg.coopGoal ??= Math.max(3, Math.round(cfg.rounds * ts[0].members.length * (cfg.seconds >= 60 ? 1 : 0.7)));
   const fresh = cards.filter((c) => !exclude.includes(c.id));
   const pool = fresh.length >= 10 ? fresh : cards;
@@ -53,6 +54,7 @@ export function setup(teams, config, cards, challenges, seed, exclude = []) {
 }
 
 const need = (s, ...p) => { if (!p.includes(s.phase)) throw new RegraError('Ação indisponível neste momento.'); };
+const okNow = (now) => { if (typeof now !== 'number' || !Number.isFinite(now)) throw new RegraError('Horário inválido.'); };
 export const teamOf = (s) => s.turn % s.teams.length;
 export function actors(s, t = teamOf(s)) {
   const m = s.teams[t].members, k = s.played[t];
@@ -78,7 +80,7 @@ function pickChallenge(s) {
 }
 
 export function startTurn(state, now) {
-  const s = clone(state); need(s, 'ready');
+  okNow(now); const s = clone(state); need(s, 'ready');
   if (!draw(s)) return finish(s, 'baralho');
   if (s.cfg.mode === 'malucando') pickChallenge(s);
   s.phase = 'play'; s.deadline = now + s.cfg.seconds * 1000; s.pausedLeft = null;
@@ -96,13 +98,14 @@ function closeTurn(s) {
   const t = teamOf(s);
   s.phase = 'turn-end'; s.deadline = null; s.pausedLeft = null; s.challenge = s.cfg.mode === 'malucando' ? s.challenge : null;
   const pts = s.turnLog.reduce((a, x) => a + x.pts, 0);
-  s.log.push({ turn: s.turn, team: t, actors: actors(s, t), cards: s.turnLog });
-  if (s.cfg.goal === 'tabuleiro') s.pos[t] = Math.min(s.cfg.boardSize, s.pos[t] + pts);
+  s.log.push({ turn: s.turn, team: t, actors: actors(s, t), cards: s.turnLog.map((x) => ({ ...x })) });
+  if (s.cfg.goal === 'tabuleiro') s.pos[t] = Math.min(s.cfg.boardSize, s.scores[t]); // [M4] casa = pontos, limitada à chegada
+  void pts;
 }
 
 /** Equipe acertou a carta atual (só vale antes do prazo). */
 export function hit(state, now) {
-  const s = clone(state); need(s, 'play');
+  okNow(now); const s = clone(state); need(s, 'play');
   if (s.pausedLeft !== null) throw new RegraError('Retome o tempo antes de marcar.');
   if (now >= s.deadline) return expireMut(s); // [M3] nada pontua após o prazo
   const t = teamOf(s), pts = card(s).pontos + (s.cfg.mode === 'malucando' && s.challenge ? 1 : 0);
@@ -113,7 +116,7 @@ export function hit(state, now) {
 
 /** Passar a carta (troca por outra; consome passe). */
 export function pass(state, now) {
-  const s = clone(state); need(s, 'play');
+  okNow(now); const s = clone(state); need(s, 'play');
   if (s.pausedLeft !== null) throw new RegraError('Retome o tempo antes de passar.');
   if (now >= s.deadline) return expireMut(s);
   if (s.passesLeft !== null && s.passesLeft <= 0) throw new RegraError('Sem passes neste turno.');
@@ -127,21 +130,23 @@ export function pass(state, now) {
 /** Desistir do turno (a mesa encerra sem pontos para a carta atual). */
 export function giveUp(state) { const s = clone(state); need(s, 'play'); settle(s, 'desistiu'); closeTurn(s); return s; }
 
-export function expire(state, now) { const s = clone(state); need(s, 'play'); if (s.pausedLeft === null && now < s.deadline) return s; return expireMut(s); }
+export function expire(state, now) { okNow(now); const s = clone(state); need(s, 'play'); if (s.pausedLeft !== null || now < s.deadline) return s; return expireMut(s); }
 function expireMut(s) { settle(s, 'tempo'); closeTurn(s); return s; }
 
-export function pause(state, now) { const s = clone(state); need(s, 'play'); if (s.pausedLeft === null) s.pausedLeft = Math.max(0, s.deadline - now); return s; }
-export function resume(state, now) { const s = clone(state); need(s, 'play'); if (s.pausedLeft !== null) { s.deadline = now + s.pausedLeft; s.pausedLeft = null; } return s; }
+export function pause(state, now) { okNow(now); const s = clone(state); need(s, 'play'); if (s.pausedLeft === null) s.pausedLeft = Math.max(0, s.deadline - now); return s; }
+export function resume(state, now) { okNow(now); const s = clone(state); need(s, 'play'); if (s.pausedLeft !== null) { s.deadline = now + s.pausedLeft; s.pausedLeft = null; } return s; }
 
 /** Corrige o último turno (ex.: a mesa marcou errado): alterna acerto ↔ erro de uma carta. */
 export function toggleLast(state, idx) {
   const s = clone(state); need(s, 'turn-end');
+  if (typeof idx !== 'number' || !Number.isInteger(idx)) throw new RegraError('Carta inválida.');
   const entry = s.log.at(-1), c = entry.cards[idx];
   if (!c || c.result === 'passou') throw new RegraError('Só cartas acertadas ou não acertadas podem ser corrigidas.');
   const t = entry.team, base = s.cards[c.id].pontos + (s.cfg.mode === 'malucando' && s.challenge ? 1 : 0);
   const d = s.discard.findLast((x) => x.id === c.id);
-  if (c.result === 'acertou') { c.result = 'corrigido'; s.scores[t] -= c.pts; s.hits[t] -= 1; if (s.cfg.goal === 'tabuleiro') s.pos[t] = Math.max(0, s.pos[t] - c.pts); c.pts = 0; d.result = 'corrigido'; }
-  else { c.pts = base; c.result = 'acertou'; s.scores[t] += base; s.hits[t] += 1; if (s.cfg.goal === 'tabuleiro') s.pos[t] = Math.min(s.cfg.boardSize, s.pos[t] + base); d.result = 'acertou'; }
+  if (c.result === 'acertou') { c.result = 'corrigido'; s.scores[t] -= c.pts; s.hits[t] -= 1; c.pts = 0; d.result = 'corrigido'; }
+  else { c.pts = base; c.result = 'acertou'; s.scores[t] += base; s.hits[t] += 1; d.result = 'acertou'; }
+  if (s.cfg.goal === 'tabuleiro') s.pos[t] = Math.min(s.cfg.boardSize, s.scores[t]);
   return s;
 }
 

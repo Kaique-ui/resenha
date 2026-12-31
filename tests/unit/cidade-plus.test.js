@@ -129,7 +129,8 @@ test('simulação: 2000 partidas guiadas por narrador aleatório terminam e pres
       if (P.winHint(s)) break;
       s = P.toDay(s);
       const alive = s.alive.map((a, i) => (a ? i : -1)).filter((i) => i >= 0);
-      s = P.tally(s, { [alive[rnd(alive.length)]]: 3, [alive[rnd(alive.length)]]: 2 });
+      const v = Math.max(1, alive.length - 1); // votos nunca passam do número de vivos
+      s = P.tally(s, { [alive[rnd(alive.length)]]: Math.ceil(v / 2), [alive[rnd(alive.length)]]: Math.floor(v / 2) });
       if (s.dayTie?.length) s = P.resolveTie(s, rnd(2) ? s.dayTie[0] : null);
       if (P.winHint(s)) break;
       s = P.toNight(s);

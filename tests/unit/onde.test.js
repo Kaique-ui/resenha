@@ -77,7 +77,8 @@ test('rodada final: ninguém consegue acusar → espião escapa (+2); várias ro
   s = O.nextRound(s); assert.equal(s.round, 2); assert.equal(s.phase, 'pass');
   s = dealt(s, 0); s = O.timeUp(s, 10 ** 9);
   const spy = s.deal.spies[0];
-  s = O.voteResult(O.accuse(s, O.finalAccuser(s) === spy ? (spy + 1) % 3 : O.finalAccuser(s), spy), true);
+  if (O.finalAccuser(s) === spy) s = O.skipFinal(s); // o espião passa a vez; a próxima pessoa acusa
+  s = O.voteResult(O.accuse(s, O.finalAccuser(s), spy), true);
   s = O.nextRound(s);
   assert.equal(s.phase, 'end'); assert.ok(s.end.winners.length >= 1);
 });

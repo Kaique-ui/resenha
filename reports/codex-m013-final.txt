@@ -1,0 +1,11 @@
+Missão 013 concluída na branch `codex/m013-auditoria`.
+
+- **27 defeitos reproduzidos**, com testes marcados como `todo`.
+- 7 testes adicionais de controle aprovados.
+- `npm test` aprovado, com zero falhas e zero erros de conteúdo.
+- Apenas os sete arquivos autorizados foram criados.
+- Motores intactos e nenhum commit realizado.
+
+Os achados prioritários incluem vazamento de segredos, contagens impossíveis de votos, morte duplicada e erros de pontuação.
+
+**[Relatório completo da auditoria](reports/013-auditoria-v3.md)**, com gravidade, reprodução e correção sugerida para cada defeito.

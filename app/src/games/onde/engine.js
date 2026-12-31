@@ -43,22 +43,24 @@ const need = (s, ...p) => { if (!p.includes(s.phase)) throw new RegraError('Aç�
 export const loc = (s) => s.locais.find((l) => l.id === s.deal.locId);
 export const isSpy = (s, i) => s.deal.spies.includes(i);
 /** Carta secreta. Espião vê só "você é o espião" (e o outro espião, se houver? não — [O3] não se conhecem). */
-export const secretFor = (s, i) => (isSpy(s, i) ? { spy: true } : { spy: false, local: loc(s).nome, funcao: s.deal.roles[i] });
+const seatOk = (s, i) => { if (!Number.isInteger(i) || i < 0 || i >= s.players.length) throw new RegraError('Pessoa inválida.'); };
+const okNow = (now) => { if (typeof now !== 'number' || !Number.isFinite(now)) throw new RegraError('Horário inválido.'); };
+export const secretFor = (s, i) => (seatOk(s, i), isSpy(s, i) ? { spy: true } : { spy: false, local: loc(s).nome, funcao: s.deal.roles[i] });
 
 export function revealed(state, now) {
-  const s = clone(state); need(s, 'pass');
+  okNow(now); const s = clone(state); need(s, 'pass');
   s.revealIdx += 1;
   if (s.revealIdx >= s.players.length) { s.phase = 'ask'; s.deadline = now + s.cfg.minutes * 60_000; }
   return s;
 }
 export const remaining = (s, now) => (s.pausedLeft ?? Math.max(0, s.deadline - now));
-export function pause(state, now) { const s = clone(state); need(s, 'ask'); if (s.pausedLeft === null) s.pausedLeft = Math.max(0, s.deadline - now); return s; }
-export function resume(state, now) { const s = clone(state); need(s, 'ask'); if (s.pausedLeft !== null) { s.deadline = now + s.pausedLeft; s.pausedLeft = null; } return s; }
+export function pause(state, now) { okNow(now); const s = clone(state); need(s, 'ask'); if (s.pausedLeft === null) s.pausedLeft = Math.max(0, s.deadline - now); return s; }
+export function resume(state, now) { okNow(now); const s = clone(state); need(s, 'ask'); if (s.pausedLeft !== null) { s.deadline = now + s.pausedLeft; s.pausedLeft = null; } return s; }
 
 /** Fim do tempo: rodada final de acusações (cada pessoa, a partir de quem começou, pode acusar uma vez). */
 export function timeUp(state, now) {
-  const s = clone(state); need(s, 'ask');
-  if (s.pausedLeft === null && now < s.deadline) return s;
+  okNow(now); const s = clone(state); need(s, 'ask');
+  if (s.pausedLeft !== null || now < s.deadline) return s;
   s.phase = 'final'; s.finalVotes = true; s.finalTurn = 0;
   return s;
 }
@@ -68,6 +70,8 @@ export function accuse(state, accuser, accused, now) {
   const s = clone(state); need(s, 'ask', 'final');
   for (const x of [accuser, accused]) if (!Number.isInteger(x) || x < 0 || x >= s.players.length) throw new RegraError('Pessoa inválida.');
   if (accuser === accused) throw new RegraError('Ninguém acusa a si mesmo.');
+  if (s.phase === 'final' && accuser !== finalAccuser(s)) throw new RegraError('Na rodada final, cada pessoa acusa na sua vez.');
+  if (s.phase === 'ask') okNow(now);
   if (s.phase === 'ask') { if (s.accusedSoFar.includes(accuser)) throw new RegraError('Cada pessoa só pode iniciar uma acusação por rodada.'); s.pausedLeft ??= Math.max(0, s.deadline - now); }
   s.accusedSoFar.push(accuser);
   s.accusation = { accuser, accused, from: s.phase };
@@ -77,6 +81,7 @@ export function accuse(state, accuser, accused, now) {
 /** Resultado da votação: unânime (todos os demais concordam) ou não. */
 export function voteResult(state, unanimous) {
   const s = clone(state); need(s, 'vote');
+  if (typeof unanimous !== 'boolean') throw new RegraError('Resposta inválida.');
   const { accuser, accused, from } = s.accusation;
   if (unanimous) {
     if (isSpy(s, accused)) return finishRound(s, 'pego', { accuser });

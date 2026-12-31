@@ -43,7 +43,7 @@ export function setup(config, words, seed) {
     s.left = TIMES.map((t) => key.cells.filter((c) => c === t).length);
   } else {
     const players = config.players ?? ['Pessoa 1', 'Pessoa 2'];
-    if (players.length !== 2) throw new RegraError('O modo dupla é para 2 pessoas.');
+    if (!Array.isArray(players) || players.length !== 2 || players.some((p) => typeof p !== 'string' || !p.trim())) throw new RegraError('O modo dupla é para 2 pessoas.');
     const turns = config.turns ?? 9;
     if (![9, 11].includes(turns)) throw new RegraError('Rodadas: 9 (padrão) ou 11 (fácil).');
     Object.assign(s, { players, turns, turnsLeft: turns, giver: 0, neutralFor: Array(SIZE).fill(null).map(() => [false, false]), found: 0 });

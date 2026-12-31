@@ -46,6 +46,7 @@ export function validate(n, comp, catalog) {
   if (total !== n) errs.push(`A composição tem ${total} carta(s) para ${n} pessoa(s).`);
   let hostile = 0, attackers = 0, city = 0, indep = 0, exp = 0, hard = 0;
   for (const [id, q] of Object.entries(comp)) {
+    if (!Number.isInteger(q) || q < 0) { errs.push(`Quantidade inválida para ${id}.`); continue; }
     if (!q) continue;
     const r = catalog[id];
     if (!r) { errs.push(`Papel desconhecido: ${id}.`); continue; }
@@ -121,6 +122,7 @@ export function nightScript(s) {
 }
 export function step(state, d) {
   const s = clone(state); need(s, 'night');
+  if (!Number.isInteger(d)) throw new RegraError('Passo inválido.');
   const n = nightScript(s).length;
   s.stepIdx = Math.max(0, Math.min(n, s.stepIdx + d));
   return s;
@@ -128,7 +130,8 @@ export function step(state, d) {
 
 export const chargesUsed = (s, seat) => s.charges[seat] ?? 0;
 export function useCharge(state, seat, d = 1) {
-  const s = clone(state); seatOk(s, seat);
+  const s = clone(state); need(s, 'night', 'day'); seatOk(s, seat);
+  if (d !== 1 && d !== -1) throw new RegraError('Cargas mudam de uma em uma.');
   s.charges[seat] = Math.max(0, chargesUsed(s, seat) + d);
   logMut(s, `${s.players[seat]} (${role(s, seat).nome}) ${d > 0 ? 'usou' : 'recuperou'} uma carga.`, true);
   return s;
@@ -145,6 +148,7 @@ export function kill(state, seat, cause = '') {
   const s = clone(state); need(s, 'night', 'day'); seatOk(s, seat);
   if (!s.alive[seat]) throw new RegraError(`${s.players[seat]} já está fora.`);
   s.alive[seat] = false;
+  if (s.dayTie?.length) s.dayTie = s.dayTie.filter((x) => x !== seat);
   s.deaths.push({ seat, cycle: s.cycle, phase: s.phase, cause: String(cause).slice(0, 80) });
   logMut(s, `${s.players[seat]} (${role(s, seat).nome}) morreu${cause ? ` — ${cause}` : ''}.`, true);
   return s;
@@ -176,12 +180,14 @@ export function toDay(state) {
 export function tally(state, counts) {
   const s = clone(state); need(s, 'day');
   const living = s.alive.filter(Boolean).length;
-  const entries = Object.entries(counts).map(([k, v]) => [Number(k), Number(v)]).filter(([, v]) => v > 0);
-  for (const [t, v] of entries) {
-    seatOk(s, t);
-    if (!s.alive[t]) throw new RegraError('Só pessoas vivas recebem votos.');
-    if (!Number.isInteger(v) || v < 0 || v > 2 * living) throw new RegraError('Contagem inválida.');
+  const bonus = s.roles.filter((id, i) => id === 'prefeito' && s.alive[i]).length; // voto duplo do Prefeito revelado
+  const raw = Object.entries(counts);
+  for (const [k, v] of raw) {
+    if (String(Number(k)) !== k || typeof v !== 'number' || !Number.isInteger(v) || v < 0) throw new RegraError('Contagem inválida.');
   }
+  const entries = raw.map(([k, v]) => [Number(k), v]).filter(([, v]) => v > 0);
+  for (const [t] of entries) { seatOk(s, t); if (!s.alive[t]) throw new RegraError('Só pessoas vivas recebem votos.'); }
+  if (entries.reduce((a, [, v]) => a + v, 0) > living + bonus) throw new RegraError(`Há mais votos do que pessoas vivas (${living}).`);
   if (!entries.length) { s.dayTie = []; logMut(s, 'Dia sem votos: ninguém sai.', false); return s; }
   const max = Math.max(...entries.map(([, v]) => v));
   const top = entries.filter(([, v]) => v === max).map(([t]) => t).sort((a, b) => a - b);
@@ -194,7 +200,7 @@ export function resolveTie(state, seat) {
   const s = clone(state); need(s, 'day');
   if (!s.dayTie) throw new RegraError('Não há empate para resolver.');
   if (seat === null) { s.dayTie = []; logMut(s, 'Empate: ninguém sai hoje.', false); return s; }
-  if (!s.dayTie.includes(seat)) throw new RegraError('Escolha uma das pessoas empatadas.');
+  if (!s.dayTie.includes(seat) || !s.alive[seat]) throw new RegraError('Escolha uma das pessoas empatadas (e vivas).');
   return eliminate(s, seat);
 }
 function eliminate(s, seat) {

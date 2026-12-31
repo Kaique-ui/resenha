@@ -69,6 +69,7 @@ export const isImpostor = (s, i) => s.deal.impostors.includes(i);
 
 /** O que a pessoa i vê na própria carta secreta. Nunca é falado em voz alta. */
 export function secretFor(s, i) {
+  if (!Number.isInteger(i) || i < 0 || i >= s.players.length) throw new RegraError('Pessoa inválida.');
   const imp = isImpostor(s, i), m = s.cfg.mode;
   if (m === 'classico' && imp) {
     return { impostor: true, category: s.cfg.hint ? s.deal.category : null, partners: s.cfg.knowEachOther ? s.deal.impostors.filter((j) => j !== i).map((j) => s.players[j]) : [] };
@@ -127,8 +128,8 @@ export function openTally(state, counts) {
   const s = clone(state); need(s, 'vote-open');
   const tally = {}; let total = 0;
   for (const [k, v] of Object.entries(counts)) {
-    const t = Number(k), n = Number(v);
-    if (!Number.isInteger(n) || n < 0) throw new RegraError('Contagem inválida.');
+    const t = Number(k), n = v;
+    if (String(t) !== k || typeof n !== 'number' || !Number.isInteger(n) || n < 0) throw new RegraError('Contagem inválida.');
     if (!n) continue;
     if (!s.candidates.includes(t)) throw new RegraError('Só valem votos nos candidatos.');
     if (n > s.voters.filter((x) => x !== t).length) throw new RegraError('Votos demais para uma pessoa (ninguém vota em si).');
@@ -160,6 +161,7 @@ function applyTally(s, tally) {
 /** Última chance: o impostor acusado diz a palavra; a mesa confere. */
 export function judgeGuess(state, correct) {
   const s = clone(state); need(s, 'guess');
+  if (typeof correct !== 'boolean') throw new RegraError('Resposta inválida.');
   return finishRound(s, correct ? 'adivinhou' : 'pego');
 }
 

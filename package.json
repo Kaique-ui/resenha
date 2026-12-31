@@ -6,7 +6,7 @@
   "description": "Resenha! — caixa de jogos presenciais para a família (PWA estático, local-first).",
   "scripts": {
     "test": "node --test \"tests/unit/*.test.js\" && node scripts/validate-content.mjs",
-    "content": "node scripts/validate-content.mjs",
+    "content": "node scripts/validate-content.mjs --write",
     "serve": "node scripts/serve.mjs",
     "e2e": "playwright test"
   },

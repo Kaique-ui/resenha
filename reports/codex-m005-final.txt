@@ -1,0 +1,11 @@
+Missão 005 concluída na branch `codex/m005-quem-lote02`.
+
+- 400 novas identidades em quatro arquivos JSON.
+- Distribuição exata nas nove categorias solicitadas.
+- 100 identidades de dificuldade 3 (25%).
+- Nenhuma colisão de nomes ou aliases com o lote anterior.
+- `npm test` aprovado e validador com zero erros nas 800 identidades.
+
+[Relatório da missão](reports/005-quem-lote02.md) com contagens e pontos de atenção. As dificuldades ainda não foram avaliadas em partidas reais.
+
+Apenas os cinco arquivos permitidos foram criados. **Sem commit.**

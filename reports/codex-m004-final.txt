@@ -1,0 +1,13 @@
+Missão 004 concluída na branch `codex/m004-pato-lote02`.
+
+- 50 cartas em rascunho, com 300 perguntas.
+- 20 temas brasileiros e 29 cartas livres.
+- `npm test` aprovado e validador com zero erros.
+
+**Arquivos criados**
+- [Lote 02](app/content/pato/pato-lote-02.json)
+- [Relatório com fontes e ressalvas de confiança](reports/004-pato-lote02.md)
+
+A dificuldade e a faixa etária ainda precisam de validação em partida familiar.
+
+Somente os dois arquivos permitidos foram criados. Nenhum commit foi realizado.

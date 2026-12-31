@@ -78,5 +78,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const p = validatePato(), q = validateQuem();
   for (const e of [...p.errs, ...q.errs]) console.error('✗', e);
   console.log(`Pato: ${p.cards} cartas (${p.revisadas} revisadas) · Quem Sou Eu: ${q.total} identidades · erros: ${p.errs.length + q.errs.length}`);
+  if (process.argv.includes('--write')) {
+    const { writeFileSync } = await import('node:fs');
+    const ls = (d) => { try { return readdirSync(join(root, d)).filter((f) => f.endsWith('.json')).sort(); } catch { return []; } };
+    writeFileSync(join(root, 'index.json'), JSON.stringify({ pato: ls('pato'), quem: ls('quem') }, null, 2) + '\n');
+    console.log('content/index.json atualizado');
+  }
   process.exit(p.errs.length + q.errs.length ? 1 : 0);
 }

@@ -141,6 +141,25 @@ export function vote(state, votes) {
     tally[t] = (tally[t] ?? 0) + 1;
   }
   for (const [i, v] of Object.entries(votes)) if (!s.alive[i] && v !== null && v !== undefined) throw new RegraError('Quem saiu do jogo não vota.');
+  return applyTally(s, tally);
+}
+
+/** Votação por contagem de mãos levantadas: counts[alvo] = número de votos. */
+export function voteCounts(state, counts) {
+  const s = clone(state); need(s, 'day');
+  const tally = {}; let total = 0;
+  for (const [k, v] of Object.entries(counts)) {
+    const t = Number(k), n = Number(v);
+    if (!Number.isInteger(n) || n < 0) throw new RegraError('Contagem inválida.');
+    if (!n) continue;
+    if (!s.alive[t]) throw new RegraError('Só é possível votar em quem está vivo.');
+    tally[t] = n; total += n;
+  }
+  if (total > living(s).length) throw new RegraError(`Há mais votos (${total}) do que pessoas vivas (${living(s).length}).`);
+  return applyTally(s, tally);
+}
+
+function applyTally(s, tally) {
   const max = Math.max(0, ...Object.values(tally));
   const top = Object.keys(tally).filter((k) => tally[k] === max).map(Number);
   let out = null;

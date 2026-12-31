@@ -127,3 +127,11 @@ test('simulação: 3000 partidas com bots aleatórios terminam e mantêm invaria
   // Bots aleatórios não provam equilíbrio humano; só registramos que ambos os lados vencem.
   for (const n of Object.keys(wins)) assert.ok(wins[n].cidade > 0 && wins[n].crime > 0, `tamanho ${n}: ${JSON.stringify(wins[n])}`);
 });
+
+test('votação por contagem: limite de votos, maioria e empate', () => {
+  let s = C.toDay(nightNoKill(allRevealed(C.setup(names(7), C.defaultConfig(7), 2))));
+  assert.throws(() => C.voteCounts(s, { 1: 5, 2: 5 }), /mais votos/);
+  assert.equal(C.voteCounts(s, { 1: 3, 2: 2 }).verdict.out, 1);
+  assert.equal(C.voteCounts(s, { 1: 2, 2: 2 }).verdict.out, null);
+  assert.equal(C.voteCounts(s, {}).verdict.out, null);
+});

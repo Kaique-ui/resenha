@@ -35,3 +35,14 @@ Legenda: **concluída** (fluxo completo + testes) · **parcial** (joga, mas falt
 ## Defeitos encontrados nesta auditoria
 1. **E2E instável** (`pato.spec.js` "módulos"): clique na tela de preparo enquanto o pacote carregava → corrigido (`loaded()` em todos os specs).
 2. Nenhum outro defeito conhecido em aberto; auditoria adversarial dos motores V2 delegada ao Codex (missão 010).
+
+## Fechamento da V3 (31/12/2026)
+| Item | Antes | Depois |
+|---|---|---|
+| Seleção inteligente de jogos | pendente | **concluída** (`#/escolher`) |
+| Multi-celular presencial | pendente | **concluída** para Senha, Onde e Uníssono (código da mesa, G1) |
+| Modos dedicados a 2 pessoas | parcial | **concluída**: Senha dupla, Uníssono, Cofre, Frota |
+| Cidade Dorme+ noite única | pendente | **concluída** como jogo próprio "Noite Única" |
+| Auditoria adversarial V2 | pendente | **concluída**: 27 defeitos corrigidos (missão 013) |
+| Impostor, Mimicando | parcial | continuam **parciais** (conteúdo < 1.000, sem revisão humana), agora auditados |
+| Cofre, Frota, Noite Única | — | **parciais**: jogáveis, ainda sem auditoria adversarial independente |

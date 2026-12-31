@@ -1,0 +1,10 @@
+Missão 014 concluída na branch `codex/m014-noite`.
+
+- Motor da Noite Única implementado com os 12 papéis.
+- Quatro casos de aceitação e 2.000 partidas simuladas passaram.
+- `npm test` passou nos 16 arquivos, com zero erros de conteúdo.
+- [Relatório da missão](reports/014-noite-unica.md) concluído.
+
+Somente os três arquivos permitidos foram criados. Nenhum commit realizado.
+
+O equilíbrio e a duração real das partidas ainda dependem de testes presenciais.

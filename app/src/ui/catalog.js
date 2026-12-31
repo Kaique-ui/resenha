@@ -8,6 +8,12 @@ export const GAMES = [
   { id: 'cidade-dia', nome: 'Cidade Não Dorme', sub: 'Variante em pesquisa — regra ainda não confirmada', pessoas: '—', status: 'pesquisa' },
   { id: 'impostor', nome: 'O Impostor', sub: 'Todos sabem a palavra, menos um. Quem está blefando?', pessoas: '3–20', min: 3, max: 20, tempo: '10 min', status: 'pronto', idade: 8, minutos: 10, estilos: ['deducao'], complexidade: 1, caos: 2, equipes: false, dupla: 0, load: () => import('../games/impostor/view.js') },
   { id: 'mimica', nome: 'Mimicando', sub: 'Mímica em equipes contra o relógio, com tabuleiro opcional', pessoas: '4–30', min: 4, max: 30, tempo: '25 min', status: 'pronto', idade: 6, minutos: 25, estilos: ['equipes', 'cooperativo'], complexidade: 1, caos: 3, equipes: true, dupla: 0, load: () => import('../games/mimica/view.js') },
+  { id: 'noite', nome: 'Noite Única', sub: 'Uma noite só, sem narrador: troque cartas, deduza e vote', pessoas: '3–7', min: 3, max: 7, tempo: '10 min', status: 'pronto', ref: 'Mecânica de referência: One Night Ultimate Werewolf', idade: 10, minutos: 10, estilos: ['deducao', 'equipes'], complexidade: 2, caos: 2, equipes: false, dupla: 0, load: () => import('../games/noite/view.js') },
+  { id: 'senha', nome: 'Senha Cruzada', sub: 'Uma palavra, um número: sua equipe acha as palavras certas na grade', pessoas: '2–20', min: 2, max: 20, tempo: '15 min', status: 'pronto', ref: 'Mecânica de referência: Codenames e Codenames Duet', idade: 10, minutos: 15, estilos: ['equipes', 'cooperativo'], complexidade: 2, caos: 1, equipes: false, dupla: 2, multi: true, load: () => import('../games/senha/view.js') },
+  { id: 'onde', nome: 'Onde Estamos?', sub: 'Todos sabem o local, menos o espião', pessoas: '3–12', min: 3, max: 12, tempo: '10 min', status: 'pronto', ref: 'Mecânica de referência: Spyfall', idade: 10, minutos: 10, estilos: ['deducao'], complexidade: 1, caos: 2, equipes: false, dupla: 0, multi: true, load: () => import('../games/onde/view.js') },
+  { id: 'unissono', nome: 'Uníssono', sub: 'Baixem as cartas em ordem sem dizer nada — um celular por pessoa', pessoas: '2–6', min: 2, max: 6, tempo: '20 min', status: 'pronto', ref: 'Mecânica de referência: The Mind', idade: 8, minutos: 20, estilos: ['cooperativo'], complexidade: 1, caos: 1, equipes: false, dupla: 2, multi: true, so_multi: true, load: () => import('../games/unissono/view.js') },
+  { id: 'cofre', nome: 'Cofre', sub: 'Decifre o código de cores do adversário com o menor número de tentativas', pessoas: '1–20', min: 1, max: 20, tempo: '15 min', status: 'pronto', ref: 'Mecânica de referência: Mastermind', idade: 8, minutos: 15, estilos: ['competitivo', 'cooperativo'], complexidade: 2, caos: 1, equipes: false, dupla: 2, load: () => import('../games/cofre/view.js') },
+  { id: 'frota', nome: 'Frota', sub: 'Esconda seus navios e afunde os do outro', pessoas: '2', min: 2, max: 2, tempo: '20 min', status: 'pronto', ref: 'Mecânica de referência: Batalha Naval', idade: 7, minutos: 20, estilos: ['competitivo'], complexidade: 1, caos: 1, equipes: false, dupla: 2, load: () => import('../games/frota/view.js') },
   { id: 'palavra', nome: 'Palavra Proibida', sub: 'Explique sem dizer as palavras vetadas', pessoas: '4+', status: 'planejado' },
   { id: 'bomba', nome: 'Bomba Relógio', sub: 'Responda e passe antes que exploda', pessoas: '3+', status: 'planejado' },
   { id: 'quiz', nome: 'Quiz da Família', sub: 'Perguntas sobre a própria turma', pessoas: '2+', status: 'planejado' },
@@ -35,6 +41,8 @@ export function recommend(f, games = GAMES) {
     if (f.minutes && g.minutos <= f.minutes) { score += 2; why.push(`cabe em ${f.minutes} min`); }
     if (f.players === 2 && g.dupla === 2) { score += 5; why.push('ótimo a dois'); }
     if (f.players && f.players >= 8 && g.max >= 20) { score += 2; why.push('aguenta grupo grande'); }
+    if (g.so_multi) why.push('um celular por pessoa');
+    else if (g.multi) why.push('aceita vários celulares');
     fit.push({ g, score, why });
   }
   fit.sort((a, b) => b.score - a.score || a.g.minutos - b.g.minutos);

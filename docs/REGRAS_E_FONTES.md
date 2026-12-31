@@ -93,3 +93,20 @@ Pesquisa (missão 008, `reports/008-mimicando.md`): *Mimicando* (NIG Brinquedos,
 | M4 | Vitória: mais pontos (tabuleiro: casa mais avançada, depois pontos), depois mais acertos; persistindo, vitória dividida. Tabuleiro avança os pontos da carta. |
 | M5 | Baralho esgotado: recicla cartas não acertadas; sem nenhuma, a partida termina. |
 | M6 | Modos: clássico (1 carta), relâmpago (várias no prazo), malucando (desafio original +1, sempre opcional/pulável), duplas (equipes ≥3), cooperativo (meta de acertos). Passes 0–3 ou livre (não confirmados no manual). |
+
+## V3 — novos jogos (fontes em `docs/PESQUISA_V3.md`; nomes, textos, arte e conteúdo originais)
+
+| Código | Decisão |
+|---|---|
+| G1 | **Código da mesa**: semente de 25 bits em 5 caracteres (sem 0/O/1/I). Cada celular deriva a mesma distribuição e mostra só o seu lugar. Não há servidor nem internet. Quem souber o algoritmo pode recalcular os segredos: proteção contra olhadas honestas, como no resto do app. |
+| G2 | Um celular sempre que o segredo permite (passar com tela neutra e segurar para ver). Multi-celular só onde várias pessoas precisam ver segredos ao mesmo tempo (Uníssono) ou como opção de conforto (Senha, Onde). |
+| S1 | Senha Cruzada (ref. Codenames): grade 5×5; equipes 9/8/7 neutras/1 armadilha, quem começa tem 9; pista = uma palavra fora da grade + número 0–9; palpites até n+1 (0 = livre). A chave não fica no estado salvo, é recalculada da semente. |
+| S2 | Dupla (ref. Codenames Duet): cada lado 9 alvos e 3 armadilhas, 15 alvos distintos no total, 9 ou 11 rodadas; acabou o tempo = derrota (sem morte súbita, simplificação). |
+| O1 | Onde Estamos? (ref. Spyfall): 6/8/10 min; 1 espião (2 com 7+); cada pessoa acusa uma vez por rodada; acusação pausa o tempo e exige unanimidade dos demais; o espião pode parar tudo e chutar o local. Final: uma acusação por pessoa em ordem. Pontos: espião +2 escapa / +4 acerta o local ou derruba inocente; cidadãos +1, +1 a quem acusou certo. |
+| U1 | Uníssono (ref. The Mind): cartas 1–100; níveis 12/10/8/7 para 2/3/4/5–6 pessoas; vidas = pessoas, 1 estrela; recompensas a cada 3 níveis (vida) e no 2º de cada trio (estrela). |
+| U2 | Recompensa nunca reduz vidas (teto = max(5, pessoas)) — correção da auditoria 013. |
+| C1 | Cofre (ref. Mastermind): 3–6 posições, 4/6/8 cores com símbolos (daltonismo), repetição opcional, 8/10/12 tentativas. Duelo: quem cria ganha 1 ponto por tentativa usada, +1 se o outro não abrir. |
+| F1 | Frota (ref. Batalha Naval): 8×8 (4 navios: 4,3,2,2) ou 10×10 (5 navios: 5,4,3,3,2); navios não encostam por padrão; modos clássico, salva (tiros = navios vivos) e rajada (acertou, atira de novo). |
+| N1 | Noite Única (ref. One Night Ultimate Werewolf, só mecânica): n+3 cartas, 12 papéis originais; ordem 0–5 (lobos/gêmeos → investigadores → Ilusionista → Amnésico → Vigia/Fotógrafo); cada pessoa age na 1ª volta do celular e recebe o resultado na 2ª. |
+| N2 | Lobo sozinho não espia o centro (simplificação); vitória: eliminou lobo → cidade; nenhum lobo eliminado → lobos; sem lobos na mesa, cidade vence se ninguém sair; Bobo da Corte vence se sair. Eliminação exige ≥2 votos, sem empate e mais que "ninguém". |
+| A1 | Auditoria 013: votos validados como inteiros não negativos e com soma ≤ vivos (+1 por Prefeito vivo); horários finitos; respostas booleanas; assentos válidos antes de revelar segredos; pausa impede expiração; tabuleiro do Mimicando recalcula a casa pelos pontos. |

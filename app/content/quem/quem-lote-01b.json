@@ -1,0 +1,1579 @@
+{
+  "pacote": "quem-lote-01b",
+  "versao": 1,
+  "identidades": [
+    {
+      "id": "quem-0101",
+      "nome": "Celular",
+      "aliases": [
+        "Telefone celular",
+        "Smartphone"
+      ],
+      "categoria": "objetos",
+      "descricao": "Aparelho portátil de comunicação.",
+      "pistas": [
+        "Vai no bolso.",
+        "Pode tirar fotos.",
+        "Recebe ligações mesmo na rua."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0102",
+      "nome": "Relógio",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento que marca o tempo.",
+      "pistas": [
+        "Pode ser um presente.",
+        "Fica na parede ou no pulso.",
+        "Mostra as horas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0103",
+      "nome": "Guarda-chuva",
+      "aliases": [
+        "Sombrinha"
+      ],
+      "categoria": "objetos",
+      "descricao": "Cobertura portátil contra a água.",
+      "pistas": [
+        "É bom levar ao sair.",
+        "Tem cabo e varetas.",
+        "Abre sobre a cabeça quando o céu desaba."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Sombrinha também pode proteger do sol."
+    },
+    {
+      "id": "quem-0104",
+      "nome": "Mochila",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Bolsa de alças para as costas.",
+      "pistas": [
+        "Pode ficar pesada.",
+        "Vai à escola.",
+        "Leva cadernos pendurada nos dois ombros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0105",
+      "nome": "Lápis",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de escrita com mina sólida.",
+      "pistas": [
+        "Mora no estojo.",
+        "Deixa traços no papel.",
+        "Perde um pouco de madeira no apontador."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0106",
+      "nome": "Borracha",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Peça que remove marcas de grafite.",
+      "pistas": [
+        "É pequena.",
+        "Ajuda a corrigir erros.",
+        "Solta farelos ao apagar o lápis."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui vale o material escolar."
+    },
+    {
+      "id": "quem-0107",
+      "nome": "Caderno",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Conjunto de folhas para anotações.",
+      "pistas": [
+        "Tem capa.",
+        "Pode ter espiral.",
+        "Recebe a lição escrita entre as linhas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0108",
+      "nome": "Tesoura",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Utensílio de corte com duas lâminas.",
+      "pistas": [
+        "Entra em trabalhos de arte.",
+        "Abre e fecha.",
+        "Tem aros para os dedos e corta papel."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0109",
+      "nome": "Cola",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Adesivo usado para unir materiais.",
+      "pistas": [
+        "Ajuda em trabalhos escolares.",
+        "Pode vir em bastão.",
+        "Prende recortes no cartaz."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui vale o adesivo escolar."
+    },
+    {
+      "id": "quem-0110",
+      "nome": "Régua",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento graduado de medição.",
+      "pistas": [
+        "Costuma ser fina.",
+        "Ajuda a traçar retas.",
+        "Tem risquinhos para medir centímetros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0111",
+      "nome": "Livro",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Obra impressa em páginas reunidas.",
+      "pistas": [
+        "Pode fazer viajar sem sair do lugar.",
+        "Tem capa e páginas.",
+        "Pode contar uma história em capítulos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0112",
+      "nome": "Óculos",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Acessório com lentes diante dos olhos.",
+      "pistas": [
+        "Vai no rosto.",
+        "Tem hastes apoiadas nas orelhas.",
+        "Pode ajudar a enxergar o quadro da escola."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0113",
+      "nome": "Travesseiro",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Apoio macio para a cabeça.",
+      "pistas": [
+        "É macio.",
+        "Costuma usar fronha.",
+        "Fica sob a cabeça de quem dorme."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0114",
+      "nome": "Cobertor",
+      "aliases": [
+        "Coberta"
+      ],
+      "categoria": "objetos",
+      "descricao": "Peça de cama que conserva o calor.",
+      "pistas": [
+        "É útil no frio.",
+        "Pode ser de lã.",
+        "Cobre o corpo na hora de dormir."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Edredom costuma ter enchimento entre camadas."
+    },
+    {
+      "id": "quem-0115",
+      "nome": "Sofá",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Assento estofado para várias pessoas.",
+      "pistas": [
+        "É um móvel.",
+        "Fica de frente para a televisão.",
+        "A família pode sentar juntinha nas almofadas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0116",
+      "nome": "Espelho",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Superfície que reflete imagens.",
+      "pistas": [
+        "Pode ficar na parede.",
+        "Ajuda a pentear o cabelo.",
+        "Devolve o sorriso de quem olha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0117",
+      "nome": "Escova de dentes",
+      "aliases": [
+        "Escova dental"
+      ],
+      "categoria": "objetos",
+      "descricao": "Utensílio de higiene bucal.",
+      "pistas": [
+        "Fica no banheiro.",
+        "Tem cabo e cerdas.",
+        "Recebe pasta para limpar o sorriso."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0118",
+      "nome": "Sabonete",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Produto de limpeza da pele.",
+      "pistas": [
+        "Pode ter perfume.",
+        "Vem em barra ou em líquido.",
+        "Faz espuma nas mãos durante a lavagem."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0119",
+      "nome": "Toalha de banho",
+      "aliases": [
+        "Toalha"
+      ],
+      "categoria": "objetos",
+      "descricao": "Tecido absorvente para secar o corpo.",
+      "pistas": [
+        "Vai ao varal.",
+        "Espera perto do chuveiro.",
+        "Enxuga o corpo depois da ducha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0120",
+      "nome": "Chinelo",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Calçado aberto e leve.",
+      "pistas": [
+        "Vem em par.",
+        "É comum na praia.",
+        "Pode ter uma tira entre os dedos do pé."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0121",
+      "nome": "Meia",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Peça de roupa que envolve o pé.",
+      "pistas": [
+        "Às vezes perde o par.",
+        "Pode ter cano alto.",
+        "Vai dentro do tênis."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0122",
+      "nome": "Boné",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Acessório de cabeça com aba frontal.",
+      "pistas": [
+        "Ajuda nos dias de sol.",
+        "Pode ter ajuste atrás.",
+        "A aba faz sombra sobre os olhos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O chapéu pode ter aba em toda a volta."
+    },
+    {
+      "id": "quem-0123",
+      "nome": "Chave",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Peça que aciona uma fechadura.",
+      "pistas": [
+        "Pode morar no bolso.",
+        "Costuma andar numa argola.",
+        "Gira para destrancar a porta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0124",
+      "nome": "Lanterna",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Luz portátil de feixe direcionado.",
+      "pistas": [
+        "É útil em acampamentos.",
+        "Ajuda quando falta energia.",
+        "Ilumina o caminho com um facho de luz."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0125",
+      "nome": "Ventilador",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Aparelho de pás que movimenta o ar.",
+      "pistas": [
+        "É procurado no calor.",
+        "Pode ficar no teto.",
+        "Suas pás giram para fazer vento."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0126",
+      "nome": "Televisão",
+      "aliases": [
+        "TV",
+        "Televisor"
+      ],
+      "categoria": "objetos",
+      "descricao": "Aparelho que exibe programas em vídeo.",
+      "pistas": [
+        "Costuma ficar na sala.",
+        "Tem tela e alto-falantes.",
+        "O controle remoto troca seus canais."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0127",
+      "nome": "Fone de ouvido",
+      "aliases": [
+        "Fones de ouvido"
+      ],
+      "categoria": "objetos",
+      "descricao": "Acessório de áudio para uso individual.",
+      "pistas": [
+        "Pode ter fio.",
+        "Ajuda a ouvir música sem incomodar.",
+        "Fica sobre as orelhas ou dentro delas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0128",
+      "nome": "Boneca",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Brinquedo em forma de pessoa.",
+      "pistas": [
+        "Pode ganhar presentes.",
+        "Às vezes tem cabelo para pentear.",
+        "Faz o papel de bebê na brincadeira de casinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0129",
+      "nome": "Pipa",
+      "aliases": [
+        "Papagaio de papel",
+        "Raia",
+        "Pandorga"
+      ],
+      "categoria": "objetos",
+      "descricao": "Brinquedo que voa preso a um fio.",
+      "pistas": [
+        "Gosta de vento.",
+        "Pode ter rabiola.",
+        "Sobe no céu enquanto a mão solta linha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Papagaio também é uma ave e raia também é um peixe. Aqui vale o brinquedo."
+    },
+    {
+      "id": "quem-0130",
+      "nome": "Pião",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Brinquedo que gira sobre uma ponta.",
+      "pistas": [
+        "É antigo.",
+        "Pode ser de madeira.",
+        "Um cordão enrolado faz a peça rodar no chão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0131",
+      "nome": "Bola de gude",
+      "aliases": [
+        "Bolinha de gude",
+        "Bila",
+        "Peteca de vidro"
+      ],
+      "categoria": "objetos",
+      "descricao": "Esfera de vidro de jogos infantis.",
+      "pistas": [
+        "Cabe na mão.",
+        "Pode ter desenhos coloridos por dentro.",
+        "Um peteleco a faz rolar até o buraco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0132",
+      "nome": "Cofrinho",
+      "aliases": [
+        "Cofre de moedas"
+      ],
+      "categoria": "objetos",
+      "descricao": "Recipiente para guardar economias.",
+      "pistas": [
+        "Pode ficar na prateleira.",
+        "Às vezes tem forma de porco.",
+        "Recebe moedas por uma fenda."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0133",
+      "nome": "Bússola",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de orientação magnética.",
+      "pistas": [
+        "Ajuda em viagens.",
+        "Funciona sem internet.",
+        "Sua agulha aponta para o norte magnético."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0134",
+      "nome": "Binóculo",
+      "aliases": [
+        "Binóculos"
+      ],
+      "categoria": "objetos",
+      "descricao": "Instrumento óptico para ver à distância.",
+      "pistas": [
+        "Vai em passeios na natureza.",
+        "Aproxima a imagem de aves distantes.",
+        "Tem dois tubos, um para cada olho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0135",
+      "nome": "Violão",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de cordas com caixa acústica.",
+      "pistas": [
+        "Anima rodas de amigos.",
+        "Pode ser tocado com palheta.",
+        "Costuma ter seis cordas e uma boca redonda."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A guitarra elétrica costuma usar amplificador."
+    },
+    {
+      "id": "quem-0136",
+      "nome": "Sanfona",
+      "aliases": [
+        "Acordeão",
+        "Acordeon"
+      ],
+      "categoria": "objetos",
+      "descricao": "Instrumento musical de fole e botões.",
+      "pistas": [
+        "É comum no forró.",
+        "Abraça o peito de quem toca.",
+        "Abre e fecha o fole ao som das teclas e botões."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0137",
+      "nome": "Pandeiro",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de percussão com platinelas.",
+      "pistas": [
+        "Aparece em rodas de samba.",
+        "Cabe em uma das mãos.",
+        "Tem pele esticada e discos de metal no aro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0138",
+      "nome": "Máquina de costura",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Equipamento que une tecidos com linha.",
+      "pistas": [
+        "Pode ter pedal.",
+        "Ajuda a fazer roupas.",
+        "A agulha sobe e desce depressa sobre o pano."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0139",
+      "nome": "Vitrola",
+      "aliases": [
+        "Toca-discos"
+      ],
+      "categoria": "objetos",
+      "descricao": "Aparelho de reprodução de discos de vinil.",
+      "pistas": [
+        "Era comum nas salas de antigamente.",
+        "Tem um prato que gira.",
+        "A agulha percorre os sulcos do vinil para tocar música."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0140",
+      "nome": "Ampulheta",
+      "aliases": [
+        "Relógio de areia"
+      ],
+      "categoria": "objetos",
+      "descricao": "Medidor de tempo com dois reservatórios.",
+      "pistas": [
+        "Serve para marcar uma rodada.",
+        "Precisa ser virada para recomeçar.",
+        "Grãos passam por um gargalo de vidro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0141",
+      "nome": "Arroz",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Cereal cozido em grãos.",
+      "pistas": [
+        "É comum no almoço.",
+        "Pode ficar soltinho ou empapado.",
+        "Forma uma dupla famosa com feijão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0142",
+      "nome": "Feijão",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Grão cozido geralmente servido com caldo.",
+      "pistas": [
+        "Vai no prato do dia a dia.",
+        "Pode ser preto ou carioca.",
+        "Seu caldo molha o arroz."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0143",
+      "nome": "Macarrão",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Massa cozida de vários formatos.",
+      "pistas": [
+        "Pode ser servido no domingo.",
+        "Combina com molho vermelho.",
+        "Tem versões em forma de gravatinha e parafuso."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0144",
+      "nome": "Pizza",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Massa assada com cobertura salgada ou doce.",
+      "pistas": [
+        "Pode ser dividida em família.",
+        "Costuma chegar em caixa quadrada.",
+        "O disco com queijo é cortado em fatias triangulares."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0145",
+      "nome": "Hambúrguer",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Disco de carne ou outro ingrediente moído.",
+      "pistas": [
+        "É comum em lanches.",
+        "Pode ir à chapa.",
+        "Fica entre duas metades de pão com queijo e salada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Também dá nome ao sanduíche completo."
+    },
+    {
+      "id": "quem-0146",
+      "nome": "Cachorro-quente",
+      "aliases": [
+        "Hot dog",
+        "Hot-dog"
+      ],
+      "categoria": "comidas",
+      "descricao": "Sanduíche de salsicha.",
+      "pistas": [
+        "Aparece em festas.",
+        "Pode levar batata palha.",
+        "Tem salsicha no pão comprido."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0147",
+      "nome": "Batata frita",
+      "aliases": [
+        "Fritas",
+        "Batatas fritas"
+      ],
+      "categoria": "comidas",
+      "descricao": "Porção de palitos dourados de tubérculo.",
+      "pistas": [
+        "Pode vir como acompanhamento.",
+        "Combina com ketchup.",
+        "São palitinhos crocantes por fora e macios por dentro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0148",
+      "nome": "Ovo frito",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Preparo de clara e gema na frigideira.",
+      "pistas": [
+        "Fica pronto depressa.",
+        "Pode acompanhar arroz.",
+        "Na frigideira a clara fica branca em volta da gema."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0149",
+      "nome": "Pão de queijo",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Quitute assado de polvilho e queijo.",
+      "pistas": [
+        "Combina com café.",
+        "É famoso em Minas Gerais.",
+        "É uma bolinha de polvilho com sabor de derivado do leite."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0150",
+      "nome": "Coxinha",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Salgado empanado em forma de gota.",
+      "pistas": [
+        "É comum em aniversários.",
+        "Tem casquinha crocante.",
+        "A massa em forma de gota costuma esconder frango desfiado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0151",
+      "nome": "Pastel",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Massa fina recheada e frita.",
+      "pistas": [
+        "É vendido na feira.",
+        "Combina com caldo de cana.",
+        "A massa forma bolhinhas ao fritar com recheio dentro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0152",
+      "nome": "Pipoca",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Grãos de milho estourados.",
+      "pistas": [
+        "Pode ser doce ou salgada.",
+        "Faz barulho na panela.",
+        "É o milho que estoura antes do filme."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0153",
+      "nome": "Milho cozido",
+      "aliases": [
+        "Espiga de milho cozida"
+      ],
+      "categoria": "comidas",
+      "descricao": "Espiga preparada em água quente.",
+      "pistas": [
+        "É vendido na praia.",
+        "Pode levar manteiga.",
+        "Os dentes retiram grãos amarelos da espiga."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0154",
+      "nome": "Sopa",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Prato líquido com ingredientes variados.",
+      "pistas": [
+        "Combina com noite fria.",
+        "É servida em prato fundo.",
+        "Na colher cabem caldo e pedaços de legumes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0155",
+      "nome": "Queijo",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Alimento feito de leite coagulado.",
+      "pistas": [
+        "Pode ser ralado.",
+        "Alguns tipos têm buracos.",
+        "A muçarela é uma variedade que derrete na pizza."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0156",
+      "nome": "Iogurte",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Leite fermentado de textura cremosa.",
+      "pistas": [
+        "Pode entrar no café da manhã.",
+        "Combina com frutas e granola.",
+        "É feito de leite fermentado e costuma vir em potinho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0157",
+      "nome": "Banana",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta curva que cresce em cachos.",
+      "pistas": [
+        "Vai bem em vitaminas.",
+        "Pode ser prata ou nanica.",
+        "Tem casca amarela que se tira em tiras."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0158",
+      "nome": "Maçã",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de polpa firme e miolo com sementes.",
+      "pistas": [
+        "Cabe na lancheira.",
+        "Pode ser verde ou vermelha.",
+        "Na festa junina ganha calda vermelha e um palito."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0159",
+      "nome": "Melancia",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta grande de polpa suculenta.",
+      "pistas": [
+        "Refresca no calor.",
+        "Costuma ser cortada em fatias grandes.",
+        "Tem casca verde e interior geralmente vermelho com sementes pretas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0160",
+      "nome": "Uva",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta pequena que cresce em cachos.",
+      "pistas": [
+        "É usada em sucos.",
+        "Pode ser verde ou roxa.",
+        "Seus cachos crescem na videira."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0161",
+      "nome": "Morango",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta vermelha de superfície pontilhada.",
+      "pistas": [
+        "Enfeita sobremesas.",
+        "Combina com chantili.",
+        "Parece um coração vermelho com pontinhos e folhas no topo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0162",
+      "nome": "Abacaxi",
+      "aliases": [
+        "Ananás"
+      ],
+      "categoria": "comidas",
+      "descricao": "Fruta tropical de casca áspera.",
+      "pistas": [
+        "Pode ser azedo.",
+        "Fica gostoso em rodelas.",
+        "Tem coroa de folhas e casca cheia de olhos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0163",
+      "nome": "Laranja",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta cítrica muito usada em sucos.",
+      "pistas": [
+        "Tem gomos.",
+        "Pode ser da variedade pera.",
+        "Espremida pela manhã dá um suco da cor que leva seu nome."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0164",
+      "nome": "Limão",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta cítrica de sabor ácido.",
+      "pistas": [
+        "É usado em tortas.",
+        "Também tempera salada.",
+        "O suco da variedade de casca verde é bem azedo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0165",
+      "nome": "Coco",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruto de palmeira com casca fibrosa.",
+      "pistas": [
+        "É comum no litoral.",
+        "Tem polpa branca.",
+        "Pode ser servido verde com canudo para beber a água."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0166",
+      "nome": "Cenoura",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Raiz alaranjada comestível.",
+      "pistas": [
+        "Entra na salada.",
+        "Também vira bolo com cobertura de chocolate.",
+        "É a raiz alaranjada dos coelhos de desenho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0167",
+      "nome": "Tomate",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruto de polpa suculenta usado em molhos.",
+      "pistas": [
+        "Pode ir na salada.",
+        "Fica vermelho ao amadurecer em muitas variedades.",
+        "É a base do ketchup."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0168",
+      "nome": "Alface",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Hortaliça de folhas consumidas cruas.",
+      "pistas": [
+        "Vai no sanduíche.",
+        "É vendida em pés.",
+        "Suas folhas de salada podem ser lisas ou crespas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0169",
+      "nome": "Brigadeiro",
+      "aliases": [
+        "Negrinho"
+      ],
+      "categoria": "comidas",
+      "descricao": "Doce de chocolate com leite condensado.",
+      "pistas": [
+        "É presença certa em muitas festas.",
+        "Pode ser comido de colher.",
+        "A bolinha de chocolate leva granulado por fora."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0170",
+      "nome": "Beijinho",
+      "aliases": [
+        "Branquinho de coco"
+      ],
+      "categoria": "comidas",
+      "descricao": "Docinho de leite condensado com coco.",
+      "pistas": [
+        "Vai em forminhas.",
+        "É vizinho do brigadeiro na festa.",
+        "É uma bolinha branca de coco com um cravo no alto."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0171",
+      "nome": "Sorvete",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Sobremesa cremosa congelada.",
+      "pistas": [
+        "Derrete no calor.",
+        "Pode ter vários sabores juntos.",
+        "É servido em bolas na casquinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0172",
+      "nome": "Picolé",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Gelado servido no palito.",
+      "pistas": [
+        "Vem do congelador.",
+        "Pode ser feito com suco.",
+        "É preciso segurar no palito e lamber antes que derreta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0173",
+      "nome": "Gelatina",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Sobremesa gelificada e colorida.",
+      "pistas": [
+        "Vai à geladeira.",
+        "Pode ter sabor de fruta.",
+        "Treme no prato sem perder a forma."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0174",
+      "nome": "Pudim",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Sobremesa de leite e ovos com caramelo.",
+      "pistas": [
+        "É servido depois do almoço.",
+        "Costuma ter um furo no meio.",
+        "Ao sair da forma fica coberto de calda de caramelo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0175",
+      "nome": "Algodão-doce",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Doce de fios finos de açúcar.",
+      "pistas": [
+        "É vendido em parques.",
+        "Parece uma nuvem colorida.",
+        "Seus fios de açúcar enrolados num palito somem na boca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0176",
+      "nome": "Feijoada",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Prato de feijão com carnes variadas.",
+      "pistas": [
+        "Reúne muita gente no almoço.",
+        "Combina com couve e laranja.",
+        "Na panela há feijão preto e cortes de porco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0177",
+      "nome": "Farofa",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Acompanhamento de farinha tostada.",
+      "pistas": [
+        "Vai bem no churrasco.",
+        "Pode levar ovos e bacon.",
+        "É feita com farinha de mandioca ou milho tostada na gordura."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0178",
+      "nome": "Tapioca",
+      "aliases": [
+        "Beiju"
+      ],
+      "categoria": "comidas",
+      "descricao": "Disco de goma de mandioca feito na frigideira.",
+      "pistas": [
+        "Pode ser doce ou salgada.",
+        "Recebe recheio e dobra ao meio.",
+        "A goma branca de mandioca se une na frigideira quente."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Beiju é um nome regional que também abrange outros preparos."
+    },
+    {
+      "id": "quem-0179",
+      "nome": "Cuscuz nordestino",
+      "aliases": [
+        "Cuscuz"
+      ],
+      "categoria": "comidas",
+      "descricao": "Prato de milho hidratado e cozido no vapor.",
+      "pistas": [
+        "É comum no café da manhã do Nordeste.",
+        "Combina com manteiga e ovo.",
+        "O milho flocado vira um montinho amarelo no vapor."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A versão paulista costuma levar molho e outros ingredientes."
+    },
+    {
+      "id": "quem-0180",
+      "nome": "Acarajé",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Bolinho baiano de feijão-fradinho.",
+      "pistas": [
+        "É comida de rua.",
+        "É símbolo da Bahia.",
+        "A massa de feijão-fradinho é frita no dendê."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0181",
+      "nome": "Moqueca",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Ensopado de peixe ou frutos do mar.",
+      "pistas": [
+        "Lembra o litoral.",
+        "Tem versões baiana e capixaba.",
+        "Pode trazer postas de peixe numa panela de barro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0182",
+      "nome": "Escondidinho",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Prato de recheio coberto por purê.",
+      "pistas": [
+        "Vai ao forno.",
+        "É servido em travessa.",
+        "Uma camada de purê esconde a carne desfiada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0183",
+      "nome": "Lasanha",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Massa assada em camadas com molho.",
+      "pistas": [
+        "É comum no almoço de domingo.",
+        "Sai do forno com queijo derretido.",
+        "Alterna placas de massa, molho e recheio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0184",
+      "nome": "Panqueca",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Massa fina de frigideira.",
+      "pistas": [
+        "Pode ser doce ou salgada.",
+        "É feita com uma massa líquida.",
+        "No Brasil costuma ser enrolada com carne moída e coberta de molho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0185",
+      "nome": "Empada",
+      "aliases": [
+        "Empadinha"
+      ],
+      "categoria": "comidas",
+      "descricao": "Salgado de massa quebradiça com tampa.",
+      "pistas": [
+        "Vai bem no lanche.",
+        "Pode levar palmito.",
+        "É uma tortinha individual de massa que esfarela."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0186",
+      "nome": "Quibe",
+      "aliases": [
+        "Kibe"
+      ],
+      "categoria": "comidas",
+      "descricao": "Bolinho de trigo e carne de origem árabe.",
+      "pistas": [
+        "Costuma aparecer em festas.",
+        "Pode levar hortelã.",
+        "A versão frita mistura trigo e carne e tem duas pontas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0187",
+      "nome": "Paçoca",
+      "aliases": [
+        "Paçoquinha"
+      ],
+      "categoria": "comidas",
+      "descricao": "Doce de amendoim triturado.",
+      "pistas": [
+        "Aparece em festas juninas.",
+        "Esfarela na mão.",
+        "O amendoim moído com açúcar pode vir em forma de rolha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Também existe uma versão salgada com carne."
+    },
+    {
+      "id": "quem-0188",
+      "nome": "Pé de moleque",
+      "aliases": [
+        "Pé-de-moleque"
+      ],
+      "categoria": "comidas",
+      "descricao": "Doce firme de amendoim e açúcar.",
+      "pistas": [
+        "É típico de festa junina.",
+        "Pode ser bem duro.",
+        "Os amendoins ficam presos numa placa de açúcar caramelizado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Há regiões onde o nome também designa um bolo."
+    },
+    {
+      "id": "quem-0189",
+      "nome": "Pamonha",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Massa de milho verde cozida na palha.",
+      "pistas": [
+        "Pode ser doce ou salgada.",
+        "É comum nas festas de junho.",
+        "A massa de milho cozinha embrulhada na própria palha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0190",
+      "nome": "Canjica",
+      "aliases": [
+        "Mungunzá doce",
+        "Canjica branca"
+      ],
+      "categoria": "comidas",
+      "descricao": "Doce de grãos de milho cozidos em leite.",
+      "pistas": [
+        "É comum nas noites de festa junina.",
+        "Combina com canela.",
+        "Na tigela aparecem grãos inteiros de milho branco no leite."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Em parte do Brasil o nome indica o creme de milho chamado de curau em outras regiões."
+    },
+    {
+      "id": "quem-0191",
+      "nome": "Arroz-doce",
+      "aliases": [
+        "Arroz doce"
+      ],
+      "categoria": "comidas",
+      "descricao": "Sobremesa de arroz cozido no leite.",
+      "pistas": [
+        "Pode ser servido quente ou frio.",
+        "Leva canela por cima.",
+        "O grão branco que acompanha o feijão aqui cozinha no leite com açúcar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0192",
+      "nome": "Goiabada",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Doce de goiaba em pasta ou em barra.",
+      "pistas": [
+        "Pode ser cortada em fatias.",
+        "É feita de fruta e tem cor avermelhada.",
+        "Com queijo forma a dupla Romeu e Julieta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0193",
+      "nome": "Açaí",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruto amazônico de polpa roxa.",
+      "pistas": [
+        "Vem de uma palmeira.",
+        "No Pará pode acompanhar peixe e farinha.",
+        "A polpa roxa também vai na tigela com banana e granola."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0194",
+      "nome": "Caju",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta tropical com castanha na ponta.",
+      "pistas": [
+        "É usado em sucos.",
+        "Pode ser amarelo ou vermelho.",
+        "Tem uma castanha curva presa do lado de fora."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0195",
+      "nome": "Jabuticaba",
+      "aliases": [
+        "Jaboticaba"
+      ],
+      "categoria": "comidas",
+      "descricao": "Fruta escura que nasce junto ao tronco.",
+      "pistas": [
+        "É pequena e redonda.",
+        "Tem polpa clara e casca escura.",
+        "Nasce em grupos colados ao tronco da árvore."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0196",
+      "nome": "Maracujá",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de polpa aromática com sementes escuras.",
+      "pistas": [
+        "Dá um suco azedinho.",
+        "É muito usada em musse.",
+        "Dentro da casca grossa há polpa amarela cheia de sementes pretas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0197",
+      "nome": "Mandioca",
+      "aliases": [
+        "Aipim",
+        "Macaxeira"
+      ],
+      "categoria": "comidas",
+      "descricao": "Raiz usada na produção de farinha e polvilho.",
+      "pistas": [
+        "Cresce debaixo da terra.",
+        "Pode ser servida cozida ou frita.",
+        "Dela saem o polvilho e a goma da tapioca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0198",
+      "nome": "Baião de dois",
+      "aliases": [
+        "Baião-de-dois"
+      ],
+      "categoria": "comidas",
+      "descricao": "Prato nordestino de arroz e feijão.",
+      "pistas": [
+        "É conhecido no Nordeste.",
+        "Pode levar queijo coalho.",
+        "Mistura arroz com feijão verde ou de corda e tem nome de ritmo musical."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0199",
+      "nome": "Barreado",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Prato paranaense de carne cozida lentamente.",
+      "pistas": [
+        "Vem do litoral do Paraná.",
+        "A carne cozinha até desfiar.",
+        "A panela de barro recebe uma vedação de massa na tampa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0200",
+      "nome": "Quindim",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Doce amarelo de gemas e coco.",
+      "pistas": [
+        "É uma sobremesa pequena.",
+        "Tem superfície amarela e brilhante.",
+        "As gemas dão cor ao doce com base de coco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    }
+  ]
+}

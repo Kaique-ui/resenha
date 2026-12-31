@@ -1,0 +1,1588 @@
+{
+  "pacote": "quem-lote-02b",
+  "versao": 1,
+  "identidades": [
+    {
+      "id": "quem-0501",
+      "nome": "Piano",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de teclas e cordas.",
+      "pistas": [
+        "Pode ocupar uma sala inteira.",
+        "Tem pedais.",
+        "Suas teclas são pretas e brancas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Há também o teclado eletrônico."
+    },
+    {
+      "id": "quem-0502",
+      "nome": "Tambor",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Percussão com pele esticada.",
+      "pistas": [
+        "Faz barulho.",
+        "Marca o ritmo de marchas.",
+        "Dá para bater na pele com baquetas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0503",
+      "nome": "Flauta",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de sopro com orifícios.",
+      "pistas": [
+        "Cabe nas mãos.",
+        "Precisa de ar.",
+        "Os dedos tapam furinhos para mudar a nota."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0504",
+      "nome": "Violino",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Pequeno instrumento de arco.",
+      "pistas": [
+        "Faz parte da orquestra.",
+        "Tem quatro cordas.",
+        "Fica entre o ombro e o queixo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0505",
+      "nome": "Bateria",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Conjunto de tambores e pratos.",
+      "pistas": [
+        "Aparece em bandas de rock.",
+        "Quem toca costuma ficar sentado.",
+        "Reúne pratos, caixa e bumbo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Aqui vale o instrumento musical."
+    },
+    {
+      "id": "quem-0506",
+      "nome": "Saxofone",
+      "aliases": [
+        "Sax"
+      ],
+      "categoria": "objetos",
+      "descricao": "Instrumento de sopro com palheta.",
+      "pistas": [
+        "Aparece muito no jazz.",
+        "Tem chaves e bocal.",
+        "O modelo mais lembrado parece um J dourado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0507",
+      "nome": "Berimbau",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Arco musical de uma corda.",
+      "pistas": [
+        "Acompanha uma roda.",
+        "Tem uma cabaça.",
+        "Comanda o jogo da capoeira."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0508",
+      "nome": "Cuíca",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Tambor de fricção do samba.",
+      "pistas": [
+        "Faz parte da festa.",
+        "Desfila no carnaval.",
+        "Uma vareta esfregada por dentro produz um ronco agudo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0509",
+      "nome": "Cavaquinho",
+      "aliases": [
+        "Cavaco"
+      ],
+      "categoria": "objetos",
+      "descricao": "Instrumento de quatro cordas do samba.",
+      "pistas": [
+        "Cabe no colo.",
+        "Participa de rodas de choro.",
+        "Parece um violão miúdo de quatro cordas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "O ukulele também tem quatro cordas."
+    },
+    {
+      "id": "quem-0510",
+      "nome": "Trombone de vara",
+      "aliases": [
+        "Trombone"
+      ],
+      "categoria": "objetos",
+      "descricao": "Metal de sopro com tubo móvel.",
+      "pistas": [
+        "Toca em bandas.",
+        "Tem uma grande campana.",
+        "Um tubo desliza para a frente e para trás."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0511",
+      "nome": "Manga",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de caroço achatado.",
+      "pistas": [
+        "Cresce em árvore.",
+        "A polpa pode deixar fios nos dentes.",
+        "Pode ser do tipo espada ou rosa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui vale a fruta."
+    },
+    {
+      "id": "quem-0512",
+      "nome": "Mamão",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de polpa alaranjada.",
+      "pistas": [
+        "Aparece no café da manhã.",
+        "Guarda muitas sementes pretas no meio.",
+        "Tem variedades papaia e formosa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0513",
+      "nome": "Pera",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de base arredondada.",
+      "pistas": [
+        "Pode ir na salada de frutas.",
+        "Tem casca fina e polpa clara.",
+        "Lembra uma lâmpada verde com cabinho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0514",
+      "nome": "Abacate",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta cremosa de caroço grande.",
+      "pistas": [
+        "Vira vitamina.",
+        "Tem polpa verde e macia.",
+        "É a base do guacamole."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0515",
+      "nome": "Goiaba",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de muitas sementes duras.",
+      "pistas": [
+        "Dá suco.",
+        "Pode ser branca ou vermelha por dentro.",
+        "Vira um doce que faz par com queijo no Romeu e Julieta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0516",
+      "nome": "Melão",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de casca firme e miolo cheio de sementes.",
+      "pistas": [
+        "É refrescante.",
+        "Costuma ser servido em fatias.",
+        "O tipo amarelo tem polpa clara e sementes no centro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0517",
+      "nome": "Pêssego",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de casca aveludada.",
+      "pistas": [
+        "Pode vir em lata.",
+        "É comum em calda, cortado ao meio.",
+        "Fresco, tem penugem e um caroço rugoso."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0518",
+      "nome": "Pepino",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Hortaliça verde e alongada.",
+      "pistas": [
+        "Entra na salada.",
+        "Vira picles.",
+        "Suas rodelas aparecem sobre os olhos em cenas de spa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0519",
+      "nome": "Cebola",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Bulbo de várias camadas.",
+      "pistas": [
+        "Perfuma o refogado.",
+        "Forma anéis quando cortada.",
+        "Pode fazer chorar na cozinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0520",
+      "nome": "Alho",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Tempero dividido em dentes.",
+      "pistas": [
+        "Tem cheiro forte.",
+        "Vai no tempero do feijão.",
+        "Na lenda, afasta vampiros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0521",
+      "nome": "Brócolis",
+      "aliases": [
+        "Brócolos"
+      ],
+      "categoria": "comidas",
+      "descricao": "Verdura de pequenos ramos verdes.",
+      "pistas": [
+        "Pode ser cozido no vapor.",
+        "É parente da couve-flor.",
+        "Parece um monte de arvorezinhas verdes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0522",
+      "nome": "Chocolate",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Doce feito de cacau.",
+      "pistas": [
+        "Pode derreter no calor.",
+        "É vendido em barras.",
+        "Vira ovo recheado na Páscoa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0523",
+      "nome": "Pirulito",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Bala presa a uma haste.",
+      "pistas": [
+        "É colorido.",
+        "Dura bastante na boca.",
+        "Tem um palitinho para segurar enquanto se chupa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0524",
+      "nome": "Bolo de aniversário",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Doce central da festa de parabéns.",
+      "pistas": [
+        "Vai à mesa em ocasiões especiais.",
+        "Costuma ter cobertura e recheio.",
+        "Recebe velinhas para o dono da festa apagar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0525",
+      "nome": "Batata-doce",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Raiz adocicada assada ou cozida.",
+      "pistas": [
+        "Cresce debaixo da terra.",
+        "Pode ter casca roxa e polpa branca.",
+        "É famosa na marmita de academia com frango."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0526",
+      "nome": "Omelete",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Ovos batidos preparados na frigideira.",
+      "pistas": [
+        "Fica pronta depressa.",
+        "Pode levar queijo e presunto.",
+        "Os ovos batidos cozinham como um disco que pode ser dobrado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Ovos mexidos ficam em pedaços."
+    },
+    {
+      "id": "quem-0527",
+      "nome": "Churrasco",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Carnes assadas sobre brasas.",
+      "pistas": [
+        "Costuma reunir a família.",
+        "Combina com farofa e vinagrete.",
+        "A carne vai no espeto ou na grelha sobre o carvão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0528",
+      "nome": "Mel",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Alimento dourado produzido por abelhas.",
+      "pistas": [
+        "Gruda nos dedos.",
+        "Adoça o chá.",
+        "Fica guardado nos favos da colmeia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0529",
+      "nome": "Rabanada",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fatia de pão dourada com açúcar e canela.",
+      "pistas": [
+        "É comum em dezembro.",
+        "Aproveita pão amanhecido.",
+        "As fatias passam por leite e ovo antes da fritura de Natal."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0530",
+      "nome": "Cocada",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Doce de coco ralado e açúcar.",
+      "pistas": [
+        "Aparece em tabuleiros.",
+        "Pode ser branca ou queimada.",
+        "O ingrediente ralado vem de um fruto de coqueiro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0531",
+      "nome": "Rapadura",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Bloco doce de caldo de cana concentrado.",
+      "pistas": [
+        "É vendida em feiras.",
+        "É dura e costuma vir em blocos.",
+        "Nasce do caldo de cana fervido em tacho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0532",
+      "nome": "Doce de leite",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Creme ou tablete de leite e açúcar.",
+      "pistas": [
+        "Pode ser vendido em potes.",
+        "Recheia churros.",
+        "Fica marrom ao cozinhar o ingrediente principal vindo da vaca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0533",
+      "nome": "Bolo de rolo",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Doce pernambucano de camadas finas.",
+      "pistas": [
+        "É lembrança de viagem.",
+        "É típico de Pernambuco.",
+        "A fatia mostra uma espiral finíssima de massa e goiabada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O rocambole costuma ter camadas mais grossas."
+    },
+    {
+      "id": "quem-0534",
+      "nome": "Pão de alho",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Pão temperado que acompanha o churrasco.",
+      "pistas": [
+        "Pode ficar crocante.",
+        "Costuma ir à grelha antes da carne.",
+        "Leva uma pasta feita com dentes de um tempero de cheiro forte."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0535",
+      "nome": "Bolinho de chuva",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Massa frita com açúcar e canela.",
+      "pistas": [
+        "Combina com café da tarde.",
+        "A massa cai da colher no óleo.",
+        "As bolinhas açucaradas têm nome de tempo molhado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0536",
+      "nome": "Caldo de cana",
+      "aliases": [
+        "Garapa"
+      ],
+      "categoria": "comidas",
+      "descricao": "Bebida extraída da cana-de-açúcar.",
+      "pistas": [
+        "É comum na feira.",
+        "Faz par com pastel.",
+        "Sai da moenda que espreme talos compridos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0537",
+      "nome": "Guaraná",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruto amazônico usado em bebidas.",
+      "pistas": [
+        "Nasce em cachos.",
+        "Dá sabor a um refrigerante brasileiro.",
+        "Aberto, parece um olho preto e branco com bordas vermelhas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale o fruto que dá nome à bebida."
+    },
+    {
+      "id": "quem-0538",
+      "nome": "Pitanga",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Frutinha de gomos salientes.",
+      "pistas": [
+        "Cresce em quintais.",
+        "Fica vermelha quando madura em muitas variedades.",
+        "Parece uma abóbora em miniatura com sulcos fundos e um cabinho fino."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0539",
+      "nome": "Carambola",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta amarela com quinas.",
+      "pistas": [
+        "Pode ser azedinha.",
+        "Tem saliências no sentido do comprimento.",
+        "Cortada em fatias, vira estrelas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0540",
+      "nome": "Amendoim",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Grão usado em doces juninos.",
+      "pistas": [
+        "Pode ser salgado.",
+        "Cresce em vagens debaixo da terra.",
+        "É a base da paçoca e do pé de moleque."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0541",
+      "nome": "Quiabo",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruto verde usado em refogados.",
+      "pistas": [
+        "É comprido.",
+        "Solta uma baba ao ser cortado.",
+        "Faz dupla com frango na cozinha mineira."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0542",
+      "nome": "Berinjela",
+      "aliases": [
+        "Beringela"
+      ],
+      "categoria": "comidas",
+      "descricao": "Hortaliça roxa de polpa clara.",
+      "pistas": [
+        "Pode ir ao forno.",
+        "Entra em receitas à parmegiana.",
+        "Tem casca roxa brilhante e uma tampinha verde."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0543",
+      "nome": "Couve-flor",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Hortaliça de inflorescência compacta.",
+      "pistas": [
+        "Pode ser gratinada.",
+        "Divide espaço com a cenoura em conservas.",
+        "Parece um buquê de brócolis branco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0544",
+      "nome": "Estrogonofe",
+      "aliases": [
+        "Strogonoff"
+      ],
+      "categoria": "comidas",
+      "descricao": "Prato cremoso de carne ou frango.",
+      "pistas": [
+        "Costuma vir com arroz.",
+        "Leva molho com creme de leite.",
+        "As tirinhas no molho rosado ganham batata palha por cima."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0545",
+      "nome": "Nhoque",
+      "aliases": [
+        "Gnocchi"
+      ],
+      "categoria": "comidas",
+      "descricao": "Massa em pedacinhos geralmente feita de batata.",
+      "pistas": [
+        "Recebe molho.",
+        "É de tradição italiana.",
+        "A massa de batata vira rolinhos cortados em pequenos pedaços."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0546",
+      "nome": "Sushi",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Preparo japonês de arroz temperado com vinagre.",
+      "pistas": [
+        "Pode ser comido com palitinhos.",
+        "Vem da cozinha japonesa.",
+        "O arroz avinagrado pode vir enrolado em alga com peixe."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Sashimi é servido sem o arroz."
+    },
+    {
+      "id": "quem-0547",
+      "nome": "Esfirra",
+      "aliases": [
+        "Esfiha"
+      ],
+      "categoria": "comidas",
+      "descricao": "Massa assada com cobertura ou recheio.",
+      "pistas": [
+        "É lanche de forno.",
+        "Tem origem árabe.",
+        "Pode ser redonda e aberta ou fechada em triângulo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0548",
+      "nome": "Churros",
+      "aliases": [
+        "Churro"
+      ],
+      "categoria": "comidas",
+      "descricao": "Massa frita comprida e estriada.",
+      "pistas": [
+        "É vendido em carrinhos.",
+        "Recebe açúcar e canela.",
+        "O tubo de massa frita pode ser recheado com doce de leite."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0549",
+      "nome": "Misto-quente",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Sanduíche tostado de presunto e queijo.",
+      "pistas": [
+        "É pedido em lanchonetes.",
+        "Passa pela chapa.",
+        "Duas fatias de pão escondem presunto e queijo derretido."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0550",
+      "nome": "Torresmo",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Pele de porco frita e crocante.",
+      "pistas": [
+        "Faz barulho ao mastigar.",
+        "Acompanha o feijão tropeiro.",
+        "A pele do porco fica pururucada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0551",
+      "nome": "Salpicão de frango",
+      "aliases": [
+        "Salpicão"
+      ],
+      "categoria": "comidas",
+      "descricao": "Salada fria de frango desfiado.",
+      "pistas": [
+        "Aparece em ceias.",
+        "Pode levar maçã e uva-passa.",
+        "Mistura ave desfiada, maionese e batata palha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0552",
+      "nome": "Tacacá",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Caldo amazônico servido em cuia.",
+      "pistas": [
+        "É especialidade do Norte.",
+        "Pode dar uma dormência na língua.",
+        "Reúne tucupi, jambu, goma e camarão na cuia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0553",
+      "nome": "Vatapá",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Creme baiano de dendê e camarão seco.",
+      "pistas": [
+        "Tem textura espessa.",
+        "Pode levar pão e leite de coco.",
+        "O creme amarelo com dendê recheia acarajé."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0554",
+      "nome": "Arroz carreteiro",
+      "aliases": [
+        "Carreteiro"
+      ],
+      "categoria": "comidas",
+      "descricao": "Prato de arroz com charque.",
+      "pistas": [
+        "É tradicional no Sul.",
+        "Leva carne seca em pedacinhos.",
+        "O nome lembra quem conduzia carretas de bois."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0555",
+      "nome": "Tutu de feijão",
+      "aliases": [
+        "Tutu à mineira"
+      ],
+      "categoria": "comidas",
+      "descricao": "Feijão engrossado com farinha.",
+      "pistas": [
+        "É acompanhamento mineiro.",
+        "Pode vir com couve e linguiça.",
+        "Os grãos cozidos são batidos e engrossados com farinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "No tropeiro, os grãos costumam ficar inteiros."
+    },
+    {
+      "id": "quem-0556",
+      "nome": "Pinhão",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Semente comestível da araucária.",
+      "pistas": [
+        "É comum no frio.",
+        "Fica dentro de uma grande pinha.",
+        "A semente da araucária é cozida com casca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0557",
+      "nome": "Pequi",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruto do Cerrado de caroço espinhoso.",
+      "pistas": [
+        "Tem aroma marcante.",
+        "Dá cor ao arroz goiano.",
+        "Há espinhos escondidos sob a polpa amarela."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0558",
+      "nome": "Cupuaçu",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruto amazônico de polpa branca e ácida.",
+      "pistas": [
+        "Vira creme e suco.",
+        "É parente do cacau.",
+        "Tem casca marrom aveludada e polpa branca muito perfumada, típica da Amazônia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0559",
+      "nome": "Baba de moça",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Creme doce de gemas e leite de coco.",
+      "pistas": [
+        "Recheia bolos.",
+        "Tem cor amarela e leva gemas.",
+        "Mistura calda de açúcar e leite de coco em um creme de nome feminino."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0560",
+      "nome": "Ameixa",
+      "aliases": [],
+      "categoria": "comidas",
+      "descricao": "Fruta de caroço vendida fresca ou seca.",
+      "pistas": [
+        "Pode ser roxa.",
+        "Quando seca, fica enrugada.",
+        "Em calda, costuma enfeitar o manjar branco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0561",
+      "nome": "Policial",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Profissional que atua na segurança pública.",
+      "pistas": [
+        "Usa uniforme em muitas funções.",
+        "Pode trabalhar numa viatura.",
+        "Faz patrulhas e atende ocorrências de segurança."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0562",
+      "nome": "Pintor de paredes",
+      "aliases": [
+        "Pintora de paredes"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que aplica tinta em construções.",
+      "pistas": [
+        "Pode subir em escadas.",
+        "Protege o chão com lona.",
+        "Usa rolo e pincel para mudar a cor dos quartos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui vale quem trabalha em obras."
+    },
+    {
+      "id": "quem-0563",
+      "nome": "Sorveteiro",
+      "aliases": [
+        "Sorveteira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que vende sobremesas geladas.",
+      "pistas": [
+        "Pode trabalhar na praia.",
+        "Às vezes empurra um carrinho.",
+        "Serve bolas geladas na casquinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0564",
+      "nome": "Entregador",
+      "aliases": [
+        "Entregadora"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que transporta pedidos até o cliente.",
+      "pistas": [
+        "Conhece bem as ruas.",
+        "Pode levar uma mochila grande na moto.",
+        "Toca a campainha com a pizza que você pediu."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Motoboy vale quando o transporte é de moto."
+    },
+    {
+      "id": "quem-0565",
+      "nome": "Florista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Profissional que prepara e vende arranjos florais.",
+      "pistas": [
+        "Trabalha com muitas cores.",
+        "Usa tesoura e fitas para preparar presentes.",
+        "Monta buquês com rosas e margaridas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O jardineiro cuida do cultivo no jardim."
+    },
+    {
+      "id": "quem-0566",
+      "nome": "Desenhista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que cria imagens com traços.",
+      "pistas": [
+        "Pode trabalhar em casa.",
+        "Usa lápis ou caneta digital.",
+        "Cria figuras a partir de linhas e sombras."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0567",
+      "nome": "Guitarrista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Músico que toca guitarra.",
+      "pistas": [
+        "Sobe ao palco.",
+        "Pode usar uma palheta.",
+        "Faz solos de rock com cordas ligadas a um amplificador."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0568",
+      "nome": "Pianista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Músico que toca piano.",
+      "pistas": [
+        "Pode acompanhar uma cantora.",
+        "Toca sentado e usa os pés nos pedais.",
+        "Usa as duas mãos nas teclas pretas e brancas de um instrumento de cauda."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0569",
+      "nome": "Taxista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Motorista de transporte individual de passageiros.",
+      "pistas": [
+        "Conhece muitos caminhos.",
+        "Leva passageiros de carro.",
+        "Pode esperar no ponto com um medidor de tarifa no painel."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O medidor diferencia do motorista de aplicativo."
+    },
+    {
+      "id": "quem-0570",
+      "nome": "Vendedor",
+      "aliases": [
+        "Vendedora"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que oferece produtos a clientes.",
+      "pistas": [
+        "Conversa com muita gente.",
+        "Pode trabalhar numa loja de roupas.",
+        "Mostra as peças, explica os preços e tenta fechar negócio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0571",
+      "nome": "Barbeiro",
+      "aliases": [
+        "Barbeira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que apara pelos do rosto e corta cabelo.",
+      "pistas": [
+        "Atende em uma cadeira.",
+        "Trabalha diante do espelho.",
+        "Usa navalha para acertar bigodes e costeletas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O foco é o cuidado com os pelos do rosto."
+    },
+    {
+      "id": "quem-0572",
+      "nome": "Sapateiro",
+      "aliases": [
+        "Sapateira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que fabrica ou conserta calçados.",
+      "pistas": [
+        "Usa cola e ferramentas.",
+        "Trabalha com couro.",
+        "Troca solas e conserta saltos quebrados."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0573",
+      "nome": "Açougueiro",
+      "aliases": [
+        "Açougueira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que corta e vende carnes.",
+      "pistas": [
+        "Trabalha com avental.",
+        "Usa balança e facas.",
+        "Separa bifes e mói carne a pedido do cliente."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0574",
+      "nome": "Feirante",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que comercializa produtos em feiras.",
+      "pistas": [
+        "Costuma acordar cedo.",
+        "Monta uma banca na rua.",
+        "Anuncia em voz alta o preço da dúzia de bananas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0575",
+      "nome": "Frentista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que abastece veículos em postos.",
+      "pistas": [
+        "Trabalha ao ar livre.",
+        "Pode conferir o óleo do carro.",
+        "Opera a bomba de gasolina ou etanol."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0576",
+      "nome": "Salva-vidas",
+      "aliases": [
+        "Guarda-vidas"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional de resgate aquático.",
+      "pistas": [
+        "Trabalha de olho no movimento.",
+        "Pode vigiar do alto de uma cadeira.",
+        "Entra no mar ou na piscina para socorrer banhistas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0577",
+      "nome": "Comissário de bordo",
+      "aliases": [
+        "Comissária de bordo",
+        "Aeromoça"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que atende passageiros durante o voo.",
+      "pistas": [
+        "Viaja a trabalho.",
+        "Mostra como usar o cinto.",
+        "Percorre o corredor do avião oferecendo bebidas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0578",
+      "nome": "Maquinista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que conduz trens.",
+      "pistas": [
+        "Trabalha com transporte.",
+        "Segue um caminho de trilhos.",
+        "Comanda a locomotiva que puxa os vagões."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0579",
+      "nome": "Caminhoneiro",
+      "aliases": [
+        "Caminhoneira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Motorista de caminhão.",
+      "pistas": [
+        "Passa muito tempo na estrada.",
+        "Transporta cargas entre cidades.",
+        "Pode dormir na cabine de uma carreta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0580",
+      "nome": "Porteiro",
+      "aliases": [
+        "Porteira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que controla a entrada de edifícios.",
+      "pistas": [
+        "Conhece muita gente pelo nome.",
+        "Pode receber encomendas.",
+        "Anuncia a chegada de visitas pelo interfone."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0581",
+      "nome": "Farmacêutico",
+      "aliases": [
+        "Farmacêutica"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional especializado em medicamentos.",
+      "pistas": [
+        "Trabalha na área da saúde.",
+        "Pode usar jaleco atrás do balcão.",
+        "Orienta sobre remédios e confere receitas na drogaria."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0582",
+      "nome": "Nutricionista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Profissional que orienta a alimentação.",
+      "pistas": [
+        "Pode atender em consultório.",
+        "Pergunta sobre hábitos à mesa.",
+        "Monta planos de refeições com porções de cada alimento."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0583",
+      "nome": "Psicólogo",
+      "aliases": [
+        "Psicóloga"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que estuda comportamento e emoções.",
+      "pistas": [
+        "Pode trabalhar em escolas.",
+        "Escuta relatos sobre sentimentos.",
+        "Pode conduzir sessões de terapia pela conversa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Psiquiatra tem formação em medicina."
+    },
+    {
+      "id": "quem-0584",
+      "nome": "Advogado",
+      "aliases": [
+        "Advogada"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que representa clientes em questões jurídicas.",
+      "pistas": [
+        "Lê muitos documentos.",
+        "Conhece as leis.",
+        "Pode defender um cliente diante do juiz."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0585",
+      "nome": "Juiz de direito",
+      "aliases": [
+        "Juíza de direito",
+        "Juiz",
+        "Juíza"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Autoridade que julga processos na Justiça.",
+      "pistas": [
+        "Precisa ouvir os dois lados.",
+        "Pode usar uma toga.",
+        "Dá a sentença no tribunal."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Aqui vale a função no tribunal."
+    },
+    {
+      "id": "quem-0586",
+      "nome": "Gari",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Profissional da limpeza urbana.",
+      "pistas": [
+        "Costuma usar roupa bem visível.",
+        "Trabalha pelas ruas.",
+        "Pode varrer calçadas e recolher lixo da cidade."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0587",
+      "nome": "Intérprete de Libras",
+      "aliases": [
+        "Tradutor e intérprete de Libras"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que interpreta entre português e Língua Brasileira de Sinais.",
+      "pistas": [
+        "Facilita a comunicação.",
+        "Pode aparecer num canto da tela.",
+        "Traduz a fala para a comunidade surda usando mãos e expressões faciais."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0588",
+      "nome": "Fonoaudiólogo",
+      "aliases": [
+        "Fonoaudióloga",
+        "Fono"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que trabalha com fala, voz e audição.",
+      "pistas": [
+        "Atende pessoas de várias idades.",
+        "Pode orientar cantores.",
+        "Ajuda crianças com dificuldades para pronunciar sons."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0589",
+      "nome": "Fisioterapeuta",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Profissional de reabilitação do movimento.",
+      "pistas": [
+        "Pode trabalhar em hospitais.",
+        "Acompanha atletas após lesões.",
+        "Conduz exercícios para recuperar movimentos depois de uma fratura."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0590",
+      "nome": "Oceanógrafo",
+      "aliases": [
+        "Oceanógrafa"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Cientista que estuda os oceanos.",
+      "pistas": [
+        "Pode embarcar a trabalho.",
+        "Coleta amostras de água salgada.",
+        "Investiga correntes marinhas e a vida nos mares."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0591",
+      "nome": "Geólogo",
+      "aliases": [
+        "Geóloga"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Cientista que estuda a estrutura e a história da Terra.",
+      "pistas": [
+        "Faz pesquisas de campo.",
+        "Pode usar martelo e lupa.",
+        "Lê a história do planeta nas camadas de rochas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0592",
+      "nome": "Paleontólogo",
+      "aliases": [
+        "Paleontóloga"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Pesquisador da vida preservada em fósseis.",
+      "pistas": [
+        "Investiga o passado.",
+        "Trabalha em escavações.",
+        "Estuda fósseis como ossos de dinossauros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "A arqueologia pesquisa vestígios de sociedades humanas."
+    },
+    {
+      "id": "quem-0593",
+      "nome": "Astrônomo",
+      "aliases": [
+        "Astrônoma"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Cientista que estuda os astros.",
+      "pistas": [
+        "Trabalha com dados e imagens.",
+        "Pode passar a noite num observatório.",
+        "Usa telescópios para investigar estrelas e galáxias."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Pode estudar o espaço sem viajar até lá."
+    },
+    {
+      "id": "quem-0594",
+      "nome": "Cartógrafo",
+      "aliases": [
+        "Cartógrafa"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que produz mapas.",
+      "pistas": [
+        "Usa medidas e símbolos.",
+        "Trabalha com escalas e coordenadas.",
+        "Transforma dados do território em mapas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0595",
+      "nome": "Relojoeiro",
+      "aliases": [
+        "Relojoeira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Pessoa que monta e conserta relógios.",
+      "pistas": [
+        "Tem muita precisão nas mãos.",
+        "Usa lupa e ferramentas pequenas.",
+        "Ajusta engrenagens para os ponteiros voltarem a marcar as horas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0596",
+      "nome": "Luthier",
+      "aliases": [
+        "Lutieiro"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Artesão que constrói e repara instrumentos musicais.",
+      "pistas": [
+        "Pode trabalhar com madeira.",
+        "Atende músicos na oficina.",
+        "Constrói violinos e ajusta o braço de violões."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0597",
+      "nome": "Figurinista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Profissional que cria trajes para espetáculos.",
+      "pistas": [
+        "Trabalha nos bastidores.",
+        "Estuda a época da história.",
+        "Escolhe as roupas que cada personagem vai usar em cena."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0598",
+      "nome": "Dublê",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Profissional que substitui artistas em cenas especiais.",
+      "pistas": [
+        "Trabalha em filmagens.",
+        "Pode ter aparência parecida com a estrela do filme.",
+        "Entra no lugar do ator nas cenas de ação arriscadas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0599",
+      "nome": "Dublador",
+      "aliases": [
+        "Dubladora"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Artista que grava vozes para personagens.",
+      "pistas": [
+        "Trabalha em estúdio.",
+        "Segue o movimento da boca na tela.",
+        "Dá voz em português a personagens de filmes estrangeiros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "O trabalho envolve voz, sem substituir o corpo em cena."
+    },
+    {
+      "id": "quem-0600",
+      "nome": "Leiloeiro",
+      "aliases": [
+        "Leiloeira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Profissional que conduz vendas por lances.",
+      "pistas": [
+        "Fala para um público.",
+        "Recebe ofertas cada vez maiores.",
+        "Anuncia a venda depois de contar até três e bater o martelo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    }
+  ]
+}

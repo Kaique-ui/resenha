@@ -1,0 +1,1615 @@
+{
+  "pacote": "quem-lote-02c",
+  "versao": 1,
+  "identidades": [
+    {
+      "id": "quem-0601",
+      "nome": "Parquinho",
+      "aliases": [
+        "Parque infantil"
+      ],
+      "categoria": "lugares",
+      "descricao": "Área de recreação infantil.",
+      "pistas": [
+        "É bom ir com amigos.",
+        "Pode ter chão de areia.",
+        "Tem balanço e escorregador."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0602",
+      "nome": "Piscina",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Tanque para banho e natação.",
+      "pistas": [
+        "É ótima no calor.",
+        "Tem borda e às vezes escadinha.",
+        "Dá para nadar de uma ponta à outra."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0603",
+      "nome": "Sala de aula",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Espaço de estudo coletivo.",
+      "pistas": [
+        "Reúne uma turma.",
+        "Pode ter carteiras em fila.",
+        "É onde a professora escreve no quadro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0604",
+      "nome": "Cozinha",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Cômodo de preparo das refeições.",
+      "pistas": [
+        "Tem cheiros variados.",
+        "Guarda muitos utensílios.",
+        "É onde ficam o fogão e as panelas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0605",
+      "nome": "Banheiro",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Cômodo de higiene pessoal.",
+      "pistas": [
+        "Costuma ter porta com trinco.",
+        "Tem pia e espelho.",
+        "É onde fica o vaso sanitário."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0606",
+      "nome": "Quarto",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Cômodo de descanso.",
+      "pistas": [
+        "Pode ser dividido entre irmãos.",
+        "Costuma guardar roupas.",
+        "É onde fica a cama."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0607",
+      "nome": "Garagem",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Abrigo para veículos.",
+      "pistas": [
+        "Pode ficar embaixo de um prédio.",
+        "Tem espaço para manobras.",
+        "É onde o carro dorme em casa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0608",
+      "nome": "Jardim",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Espaço cultivado com plantas ornamentais.",
+      "pistas": [
+        "Pode ficar junto à casa.",
+        "Atrai borboletas.",
+        "Tem canteiros de flores."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0609",
+      "nome": "Praça",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Área pública de convivência.",
+      "pistas": [
+        "É ponto de encontro.",
+        "Pode ter coreto ou fonte.",
+        "Tem bancos e árvores no meio da cidade."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0610",
+      "nome": "Sorveteria",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Loja de sobremesas geladas.",
+      "pistas": [
+        "Faz sucesso no verão.",
+        "Tem muitos sabores no balcão.",
+        "Vende bolas na casquinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0611",
+      "nome": "Pizzaria",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Restaurante de massas em disco.",
+      "pistas": [
+        "Pode fazer entregas.",
+        "Às vezes tem forno a lenha.",
+        "Vende redondas de oito fatias com queijo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0612",
+      "nome": "Museu",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Instituição que preserva e expõe coleções.",
+      "pistas": [
+        "Recebe excursões.",
+        "Tem exposições e visitas guiadas.",
+        "Pode exibir quadros ou esqueletos de dinossauros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0613",
+      "nome": "Teatro",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Casa de espetáculos ao vivo.",
+      "pistas": [
+        "Tem horários marcados.",
+        "O público se acomoda na plateia.",
+        "A cortina se abre para começar a peça."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0614",
+      "nome": "Castelo",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Residência fortificada das histórias de reis.",
+      "pistas": [
+        "Pode ser feito de pedra.",
+        "Costuma ter torres.",
+        "É a morada de princesas nos contos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0615",
+      "nome": "Rodoviária",
+      "aliases": [
+        "Terminal rodoviário"
+      ],
+      "categoria": "lugares",
+      "descricao": "Estação de ônibus de viagem.",
+      "pistas": [
+        "Tem gente com malas.",
+        "Vende passagens para outras cidades.",
+        "Os ônibus saem de plataformas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0616",
+      "nome": "Porto",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Área de embarque e desembarque de navios.",
+      "pistas": [
+        "Movimenta mercadorias.",
+        "Pode ter guindastes enormes.",
+        "Os navios atracam no cais."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0617",
+      "nome": "Feira livre",
+      "aliases": [
+        "Feira de rua"
+      ],
+      "categoria": "lugares",
+      "descricao": "Comércio ao ar livre em barracas.",
+      "pistas": [
+        "Costuma ter dia certo.",
+        "Pode fechar uma rua pela manhã.",
+        "Entre bancas de frutas há pastel e caldo de cana."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0618",
+      "nome": "Aquário público",
+      "aliases": [
+        "Oceanário"
+      ],
+      "categoria": "lugares",
+      "descricao": "Espaço para observar animais aquáticos.",
+      "pistas": [
+        "Recebe visitantes.",
+        "Tem grandes painéis de vidro.",
+        "Dá para ver tubarões em tanques."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Distinguir do recipiente doméstico."
+    },
+    {
+      "id": "quem-0619",
+      "nome": "Planetário",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Sala de projeção do céu.",
+      "pistas": [
+        "A sessão acontece no escuro.",
+        "As poltronas podem ser inclinadas.",
+        "Uma cúpula mostra estrelas e constelações."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0620",
+      "nome": "Horta",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Terreno para cultivo de alimentos.",
+      "pistas": [
+        "Precisa de água e luz.",
+        "Pode caber no quintal.",
+        "Dela saem alface e cebolinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0621",
+      "nome": "Fortaleza",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital do Ceará.",
+      "pistas": [
+        "Fica no Nordeste.",
+        "Tem praias urbanas como Iracema.",
+        "É a capital cearense."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale a cidade, não a construção militar."
+    },
+    {
+      "id": "quem-0622",
+      "nome": "Natal",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital do Rio Grande do Norte.",
+      "pistas": [
+        "É uma cidade litorânea.",
+        "Tem o Morro do Careca em Ponta Negra.",
+        "É a capital potiguar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale a cidade, não a festa."
+    },
+    {
+      "id": "quem-0623",
+      "nome": "Belém",
+      "aliases": [
+        "Belém do Pará"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital paraense.",
+      "pistas": [
+        "Fica no Norte do Brasil.",
+        "Recebe o Círio de Nazaré.",
+        "É a capital do Pará, onde fica o Ver-o-Peso."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Distinguir da cidade bíblica."
+    },
+    {
+      "id": "quem-0624",
+      "nome": "Porto Alegre",
+      "aliases": [
+        "POA"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital gaúcha.",
+      "pistas": [
+        "Fica no Sul do Brasil.",
+        "Tem orla no Guaíba.",
+        "É a capital do Rio Grande do Sul."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0625",
+      "nome": "Florianópolis",
+      "aliases": [
+        "Floripa"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital de Santa Catarina.",
+      "pistas": [
+        "Recebe turistas pelas praias.",
+        "Boa parte da cidade fica numa ilha.",
+        "É a capital catarinense."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0626",
+      "nome": "Goiânia",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital de Goiás.",
+      "pistas": [
+        "Foi planejada.",
+        "Fica no Centro-Oeste.",
+        "É a capital do estado de Goiás."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0627",
+      "nome": "Cuiabá",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital de Mato Grosso.",
+      "pistas": [
+        "É conhecida pelo calor.",
+        "Fica no Centro-Oeste.",
+        "É a capital de Mato Grosso."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Distinguir de Campo Grande, em Mato Grosso do Sul."
+    },
+    {
+      "id": "quem-0628",
+      "nome": "Campo Grande",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital de Mato Grosso do Sul.",
+      "pistas": [
+        "É uma capital longe do mar.",
+        "É chamada de Cidade Morena.",
+        "É a capital de Mato Grosso do Sul."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Distinguir da capital de Mato Grosso."
+    },
+    {
+      "id": "quem-0629",
+      "nome": "João Pessoa",
+      "aliases": [
+        "Jampa"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital da Paraíba.",
+      "pistas": [
+        "Fica no litoral nordestino.",
+        "Tem as praias de Tambaú e Cabo Branco.",
+        "É a capital paraibana."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0630",
+      "nome": "São Luís",
+      "aliases": [
+        "São Luís do Maranhão"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital maranhense.",
+      "pistas": [
+        "Fica em uma ilha.",
+        "Tem casarões com azulejos portugueses.",
+        "É a capital do Maranhão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0631",
+      "nome": "Macapá",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital do Amapá.",
+      "pistas": [
+        "Fica no Norte do Brasil.",
+        "A linha do Equador passa pela cidade.",
+        "É a capital amapaense."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0632",
+      "nome": "Palmas",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital do Tocantins.",
+      "pistas": [
+        "É uma cidade planejada.",
+        "Nasceu no fim dos anos 1980.",
+        "É a capital tocantinense."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Vale a cidade, não o aplauso."
+    },
+    {
+      "id": "quem-0633",
+      "nome": "Teresina",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital do Piauí.",
+      "pistas": [
+        "Fica no Nordeste.",
+        "É uma capital longe do mar.",
+        "Fica no Piauí, junto ao rio Parnaíba."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0634",
+      "nome": "Aracaju",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital sergipana.",
+      "pistas": [
+        "Tem litoral.",
+        "Fica no Nordeste e tem a Orla de Atalaia.",
+        "É a capital de Sergipe."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0635",
+      "nome": "Maceió",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital alagoana.",
+      "pistas": [
+        "Recebe banhistas.",
+        "É conhecida pelas piscinas naturais de Pajuçara.",
+        "É a capital de Alagoas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0636",
+      "nome": "Pão de Açúcar",
+      "aliases": [
+        "Morro do Pão de Açúcar"
+      ],
+      "categoria": "lugares",
+      "descricao": "Morro carioca servido por teleférico.",
+      "pistas": [
+        "Tem vista para o mar.",
+        "Fica na Urca, no Rio de Janeiro.",
+        "O bondinho chega lá depois do Morro da Urca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale o ponto turístico carioca."
+    },
+    {
+      "id": "quem-0637",
+      "nome": "Copacabana",
+      "aliases": [
+        "Praia de Copacabana"
+      ],
+      "categoria": "lugares",
+      "descricao": "Praia carioca de calçadão ondulado.",
+      "pistas": [
+        "Recebe multidões na virada do ano.",
+        "Fica na Zona Sul do Rio.",
+        "Tem calçadão com ondas pretas e brancas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O foco é a praia do bairro de mesmo nome."
+    },
+    {
+      "id": "quem-0638",
+      "nome": "Maracanã",
+      "aliases": [
+        "Estádio do Maracanã",
+        "Estádio Jornalista Mário Filho"
+      ],
+      "categoria": "lugares",
+      "descricao": "Estádio carioca de grandes decisões.",
+      "pistas": [
+        "Já recebeu grandes shows.",
+        "Foi palco da final da Copa de 2014.",
+        "É o estádio carioca apelidado de Maraca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale o estádio específico."
+    },
+    {
+      "id": "quem-0639",
+      "nome": "Elevador Lacerda",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Transporte vertical público de Salvador.",
+      "pistas": [
+        "É um cartão-postal da Bahia.",
+        "Liga a Cidade Alta à Cidade Baixa.",
+        "Tem cabines que sobem perto do Mercado Modelo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0640",
+      "nome": "Pelourinho",
+      "aliases": [
+        "Pelô"
+      ],
+      "categoria": "lugares",
+      "descricao": "Área histórica de Salvador.",
+      "pistas": [
+        "Tem ladeiras de pedra.",
+        "Os casarões coloridos ficam na Bahia.",
+        "É o bairro de Salvador cujo nome lembra uma antiga coluna de castigo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0641",
+      "nome": "Lençóis Maranhenses",
+      "aliases": [
+        "Parque Nacional dos Lençóis Maranhenses"
+      ],
+      "categoria": "lugares",
+      "descricao": "Parque de dunas e lagoas no Maranhão.",
+      "pistas": [
+        "O cenário muda com as chuvas.",
+        "Lagoas se formam entre dunas claras.",
+        "Barreirinhas é uma porta de entrada no Maranhão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0642",
+      "nome": "Fernando de Noronha",
+      "aliases": [
+        "Noronha"
+      ],
+      "categoria": "lugares",
+      "descricao": "Arquipélago pernambucano no Atlântico.",
+      "pistas": [
+        "É um destino de mergulho.",
+        "Tem a Baía do Sancho.",
+        "É um arquipélago de Pernambuco com o Morro Dois Irmãos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0643",
+      "nome": "Teatro Amazonas",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Casa de espetáculos de Manaus.",
+      "pistas": [
+        "Tem uma cúpula colorida.",
+        "Recebe apresentações de ópera.",
+        "É um símbolo do ciclo da borracha no centro de Manaus."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0644",
+      "nome": "Avenida Paulista",
+      "aliases": [
+        "Paulista"
+      ],
+      "categoria": "lugares",
+      "descricao": "Via paulistana onde fica o MASP.",
+      "pistas": [
+        "Tem prédios altos.",
+        "Aos domingos recebe pedestres e ciclistas.",
+        "É a famosa avenida do MASP em São Paulo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0645",
+      "nome": "Paris",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital francesa.",
+      "pistas": [
+        "É uma cidade europeia.",
+        "Abriga o Museu do Louvre.",
+        "É a capital da França, com a Torre Eiffel."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0646",
+      "nome": "Londres",
+      "aliases": [
+        "London"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital do Reino Unido.",
+      "pistas": [
+        "É uma capital europeia.",
+        "Tem ônibus vermelhos de dois andares.",
+        "É onde fica o Big Ben, na Inglaterra."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0647",
+      "nome": "Nova York",
+      "aliases": [
+        "New York",
+        "Nova Iorque"
+      ],
+      "categoria": "lugares",
+      "descricao": "Cidade americana que abriga Manhattan.",
+      "pistas": [
+        "Tem muitos arranha-céus.",
+        "Seus táxis amarelos são famosos.",
+        "É a cidade do Central Park e da Times Square."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale a cidade, não o estado."
+    },
+    {
+      "id": "quem-0648",
+      "nome": "Roma",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital italiana.",
+      "pistas": [
+        "Foi centro de um império.",
+        "Tem a Fontana di Trevi.",
+        "É a capital da Itália, onde fica o Coliseu."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0649",
+      "nome": "Tóquio",
+      "aliases": [
+        "Tokyo"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital japonesa.",
+      "pistas": [
+        "É uma metrópole asiática.",
+        "Tem o famoso cruzamento de Shibuya.",
+        "É a capital do Japão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0650",
+      "nome": "Canadá",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País norte-americano da folha de bordo.",
+      "pistas": [
+        "Tem regiões muito frias.",
+        "Faz fronteira com os Estados Unidos.",
+        "A bandeira tem uma folha vermelha no centro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0651",
+      "nome": "Lobo Mau",
+      "aliases": [
+        "Lobo Mau dos contos"
+      ],
+      "categoria": "personagens",
+      "descricao": "Vilão de contos infantis.",
+      "pistas": [
+        "Costuma enganar os outros.",
+        "Já se vestiu de vovó.",
+        "Soprou casas de palha e madeira."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Vale o vilão dos contos."
+    },
+    {
+      "id": "quem-0652",
+      "nome": "Três Porquinhos",
+      "aliases": [
+        "Os Três Porquinhos"
+      ],
+      "categoria": "personagens",
+      "descricao": "Trio de irmãos que constrói casas.",
+      "pistas": [
+        "São irmãos de uma história infantil.",
+        "Cada um escolhe um material diferente.",
+        "Só a casa de tijolos resiste ao sopro do lobo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0653",
+      "nome": "Fada Madrinha",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Protetora mágica de Cinderela.",
+      "pistas": [
+        "Aparece para ajudar.",
+        "Usa uma varinha.",
+        "Transforma uma abóbora em carruagem para o baile."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0654",
+      "nome": "Fada do Dente",
+      "aliases": [
+        "Fadinha do Dente"
+      ],
+      "categoria": "personagens",
+      "descricao": "Visitante fantástica que recompensa crianças.",
+      "pistas": [
+        "Chega enquanto a criança dorme.",
+        "Procura algo sob o travesseiro.",
+        "Pode deixar uma moeda quando cai um dentinho de leite."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0655",
+      "nome": "Cachinhos Dourados",
+      "aliases": [
+        "Cachinhos de Ouro"
+      ],
+      "categoria": "personagens",
+      "descricao": "Menina que visita a casa dos três ursos.",
+      "pistas": [
+        "Entra numa casa desconhecida.",
+        "Experimenta três tigelas de mingau.",
+        "Dorme na cama do menor dos três ursos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0656",
+      "nome": "João e Maria",
+      "aliases": [
+        "Hansel e Gretel"
+      ],
+      "categoria": "personagens",
+      "descricao": "Irmãos do conto da casa de doces.",
+      "pistas": [
+        "Tentam encontrar o caminho de volta.",
+        "Os pássaros comem as migalhas da trilha.",
+        "Encontram a casa de doces de uma bruxa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0657",
+      "nome": "Príncipe Sapo",
+      "aliases": [
+        "O Príncipe Sapo",
+        "Rei Sapo"
+      ],
+      "categoria": "personagens",
+      "descricao": "Jovem encantado ligado a uma bola de ouro.",
+      "pistas": [
+        "Vive sob um feitiço.",
+        "Recupera uma bola de ouro na água.",
+        "É um rapaz da realeza preso no corpo de um anfíbio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0658",
+      "nome": "Soldadinho de Chumbo",
+      "aliases": [
+        "O Soldadinho de Chumbo"
+      ],
+      "categoria": "personagens",
+      "descricao": "Brinquedo de uma perna apaixonado por uma bailarina.",
+      "pistas": [
+        "É pequeno e valente.",
+        "Viaja num barco de papel.",
+        "Usa uniforme, tem uma perna só e admira uma bailarina."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0659",
+      "nome": "Flautista de Hamelin",
+      "aliases": [
+        "O Flautista de Hamelin"
+      ],
+      "categoria": "personagens",
+      "descricao": "Músico da lenda dos ratos.",
+      "pistas": [
+        "Chega a uma cidade com um problema.",
+        "Cobra pelo serviço e fica sem pagamento.",
+        "Sua música faz os ratos seguirem seus passos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0660",
+      "nome": "Bela",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Jovem que convive com uma fera encantada.",
+      "pistas": [
+        "Seu pai é comerciante no conto.",
+        "Pede uma rosa de presente.",
+        "Aprende a amar a Fera no castelo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Distinguir da princesa que dorme por cem anos."
+    },
+    {
+      "id": "quem-0661",
+      "nome": "Fera",
+      "aliases": [
+        "A Fera"
+      ],
+      "categoria": "personagens",
+      "descricao": "Príncipe monstruoso do conto da rosa.",
+      "pistas": [
+        "Vive num castelo.",
+        "Enfurece-se quando um visitante colhe uma rosa.",
+        "Recupera a forma humana com o amor de Bela."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale o personagem do conto."
+    },
+    {
+      "id": "quem-0662",
+      "nome": "Alice",
+      "aliases": [
+        "Alice no País das Maravilhas"
+      ],
+      "categoria": "personagens",
+      "descricao": "Menina das aventuras no País das Maravilhas.",
+      "pistas": [
+        "Muda de tamanho durante a aventura.",
+        "Participa de um chá muito estranho.",
+        "Segue um coelho branco até uma toca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0663",
+      "nome": "Chapeleiro Maluco",
+      "aliases": [
+        "Chapeleiro Louco"
+      ],
+      "categoria": "personagens",
+      "descricao": "Anfitrião excêntrico do chá de Alice.",
+      "pistas": [
+        "Gosta de propor enigmas.",
+        "Divide a mesa com a Lebre de Março.",
+        "Usa um grande chapéu no chá do País das Maravilhas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0664",
+      "nome": "Rainha de Copas",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Monarca das cartas no País das Maravilhas.",
+      "pistas": [
+        "Tem um temperamento explosivo.",
+        "Joga croqué com flamingos.",
+        "Governa cartas de baralho e manda cortar cabeças na história de Alice."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Distinguir da Rainha Vermelha de Através do Espelho."
+    },
+    {
+      "id": "quem-0665",
+      "nome": "Coelho Branco",
+      "aliases": [
+        "Coelho Branco de Alice"
+      ],
+      "categoria": "personagens",
+      "descricao": "Animal apressado que Alice segue.",
+      "pistas": [
+        "Está sempre com pressa.",
+        "Consulta um relógio de bolso.",
+        "Alice cai na toca ao seguir esse animal de orelhas compridas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0666",
+      "nome": "Robin Hood",
+      "aliases": [
+        "Robin dos Bosques"
+      ],
+      "categoria": "personagens",
+      "descricao": "Arqueiro lendário da floresta de Sherwood.",
+      "pistas": [
+        "Vive com um bando.",
+        "É habilidoso com arco e flecha.",
+        "Tira dos ricos para dar aos pobres nas lendas inglesas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0667",
+      "nome": "Rei Arthur",
+      "aliases": [
+        "Rei Artur",
+        "Artur",
+        "Arthur"
+      ],
+      "categoria": "personagens",
+      "descricao": "Soberano lendário da Távola Redonda.",
+      "pistas": [
+        "Aparece em histórias medievais.",
+        "Recebe conselhos de Merlin.",
+        "Reúne cavaleiros na Távola Redonda e empunha Excalibur."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0668",
+      "nome": "Merlin",
+      "aliases": [
+        "Mago Merlin",
+        "Merlim"
+      ],
+      "categoria": "personagens",
+      "descricao": "Feiticeiro das lendas de Camelot.",
+      "pistas": [
+        "Tem grandes poderes.",
+        "É conselheiro de um soberano.",
+        "É o mago que orienta o rei Artur."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0669",
+      "nome": "Rei Momo",
+      "aliases": [
+        "Momo"
+      ],
+      "categoria": "personagens",
+      "descricao": "Soberano simbólico do carnaval.",
+      "pistas": [
+        "Recebe homenagens em público.",
+        "Usa coroa durante a folia.",
+        "Recebe a chave da cidade na abertura do carnaval."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0670",
+      "nome": "Noiva da quadrilha",
+      "aliases": [
+        "Noiva junina"
+      ],
+      "categoria": "personagens",
+      "descricao": "Figura do casamento de brincadeira na festa junina.",
+      "pistas": [
+        "Entra em cena no arraial.",
+        "Participa de um casamento de brincadeira.",
+        "Dança de véu com o noivo na festa de São João."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0671",
+      "nome": "Dédalo",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Inventor mítico do labirinto de Creta.",
+      "pistas": [
+        "É conhecido pela engenhosidade.",
+        "Constrói o labirinto do Minotauro.",
+        "Faz asas de penas e cera para si e para o filho Ícaro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0672",
+      "nome": "Pai Francisco",
+      "aliases": [
+        "Chico",
+        "Pai Chico"
+      ],
+      "categoria": "personagens",
+      "descricao": "Personagem do auto do boi que atende ao desejo de Catirina.",
+      "pistas": [
+        "Aparece numa festa popular.",
+        "Precisa lidar com a ira do dono de um boi.",
+        "É o marido de Catirina, que deseja comer a língua do animal."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0673",
+      "nome": "Catirina",
+      "aliases": [
+        "Mãe Catirina",
+        "Catarina"
+      ],
+      "categoria": "personagens",
+      "descricao": "Mulher grávida do enredo do bumba meu boi.",
+      "pistas": [
+        "Seu desejo põe a história em movimento.",
+        "É casada com Pai Francisco.",
+        "Na festa do boi, quer comer a língua do animal."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0674",
+      "nome": "Pisadeira",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Criatura do folclore ligada ao sono pesado.",
+      "pistas": [
+        "Aparece à noite.",
+        "É associada a quem dorme de barriga cheia.",
+        "Nas lendas, aperta o peito de quem está dormindo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0675",
+      "nome": "Corpo-seco",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Assombração rejeitada pela terra.",
+      "pistas": [
+        "Faz parte do folclore brasileiro.",
+        "Parece um cadáver ressequido.",
+        "Na lenda, nem a terra aceita enterrá-lo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0676",
+      "nome": "Mãe do Ouro",
+      "aliases": [
+        "Mãe de Ouro"
+      ],
+      "categoria": "personagens",
+      "descricao": "Guardiã lendária de riquezas minerais.",
+      "pistas": [
+        "Pode aparecer como luz no céu.",
+        "Surge em histórias de garimpeiros.",
+        "Uma bola de fogo indica onde há metal precioso."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Distinguir do Boitatá, serpente de fogo."
+    },
+    {
+      "id": "quem-0677",
+      "nome": "Matinta Pereira",
+      "aliases": [
+        "Matinta Perera",
+        "Matinta"
+      ],
+      "categoria": "personagens",
+      "descricao": "Figura amazônica de assobio noturno.",
+      "pistas": [
+        "Faz parte das lendas do Norte.",
+        "Seu assobio à noite assusta os moradores.",
+        "Volta para cobrar o tabaco prometido em troca de silêncio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0678",
+      "nome": "Anhangá",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Espírito protetor dos animais em lendas indígenas.",
+      "pistas": [
+        "Aparece na mata.",
+        "Pode confundir caçadores.",
+        "Em certas narrativas é um veado branco de olhos de fogo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0679",
+      "nome": "Cupido",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Deus romano do amor com arco e flechas.",
+      "pistas": [
+        "Tem asas em muitas imagens.",
+        "Carrega arco e flechas.",
+        "Quem recebe sua flechada pode se apaixonar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Eros é o equivalente grego."
+    },
+    {
+      "id": "quem-0680",
+      "nome": "Pégaso",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Cavalo alado da mitologia grega.",
+      "pistas": [
+        "Aparece nas histórias da Grécia antiga.",
+        "Tem cascos e pode voar.",
+        "É o cavalo com asas que nasceu de Medusa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0681",
+      "nome": "Rei Midas",
+      "aliases": [
+        "Midas"
+      ],
+      "categoria": "personagens",
+      "descricao": "Soberano mítico do toque de ouro.",
+      "pistas": [
+        "Recebe um presente perigoso.",
+        "Logo tem dificuldade para comer.",
+        "Tudo que toca vira ouro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0682",
+      "nome": "Atena",
+      "aliases": [
+        "Athena"
+      ],
+      "categoria": "personagens",
+      "descricao": "Deusa grega da sabedoria e da estratégia.",
+      "pistas": [
+        "Vive entre os deuses do Olimpo.",
+        "A coruja é seu símbolo.",
+        "Nasce da cabeça de Zeus e protege a cidade de Atenas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0683",
+      "nome": "Hades",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Deus grego do mundo dos mortos.",
+      "pistas": [
+        "É irmão de dois deuses poderosos.",
+        "Seu cão tem três cabeças.",
+        "Reina no mundo dos mortos enquanto Zeus governa o céu."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Vale o deus, não seu reino."
+    },
+    {
+      "id": "quem-0684",
+      "nome": "Hermes",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Mensageiro dos deuses gregos.",
+      "pistas": [
+        "É filho de Zeus.",
+        "Protege viajantes e comerciantes.",
+        "Leva mensagens dos deuses usando sandálias aladas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0685",
+      "nome": "Afrodite",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Deusa grega do amor e da beleza.",
+      "pistas": [
+        "Pertence à mitologia grega.",
+        "Uma versão conta que nasceu da espuma do mar.",
+        "É a deusa do amor que os romanos chamam de Vênus."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0686",
+      "nome": "Pandora",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Mulher do mito do recipiente proibido.",
+      "pistas": [
+        "Recebe presentes dos deuses.",
+        "A curiosidade muda o destino da humanidade.",
+        "Abre uma caixa de males e deixa a esperança lá dentro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0687",
+      "nome": "Narciso",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Jovem mítico enamorado do próprio reflexo.",
+      "pistas": [
+        "É famoso pela beleza.",
+        "Dá nome a uma flor.",
+        "Apaixona-se pela própria imagem na água."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Vale o jovem do mito."
+    },
+    {
+      "id": "quem-0688",
+      "nome": "Aquiles",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Guerreiro grego de calcanhar vulnerável.",
+      "pistas": [
+        "É um herói da Antiguidade.",
+        "Luta na Guerra de Troia.",
+        "Seu calcanhar virou expressão para ponto fraco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0689",
+      "nome": "Atlas",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Titã condenado a sustentar o céu.",
+      "pistas": [
+        "Recebe um castigo de Zeus.",
+        "Carrega um peso gigantesco.",
+        "É o titã que sustenta o céu nos ombros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Vale o titã, não o livro de mapas."
+    },
+    {
+      "id": "quem-0690",
+      "nome": "Cérbero",
+      "aliases": [
+        "Cerberus"
+      ],
+      "categoria": "personagens",
+      "descricao": "Cão de guarda do mundo dos mortos.",
+      "pistas": [
+        "Cumpre uma tarefa de vigilância.",
+        "Serve a Hades.",
+        "É o cão de três cabeças do submundo grego."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0691",
+      "nome": "Prancha de surfe",
+      "aliases": [
+        "Prancha de surf"
+      ],
+      "categoria": "esportes",
+      "descricao": "Base usada para deslizar nas ondas.",
+      "pistas": [
+        "É comprida.",
+        "Flutua no mar.",
+        "O surfista se equilibra em pé sobre ela."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0692",
+      "nome": "Bola de basquete",
+      "aliases": [
+        "Bola de basquetebol"
+      ],
+      "categoria": "esportes",
+      "descricao": "Esfera de jogo com gomos marcados.",
+      "pistas": [
+        "Costuma ser laranja.",
+        "Quica na quadra.",
+        "É arremessada na cesta para marcar pontos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0693",
+      "nome": "Luva de boxe",
+      "aliases": [
+        "Luvas de boxe"
+      ],
+      "categoria": "esportes",
+      "descricao": "Proteção acolchoada para os punhos.",
+      "pistas": [
+        "É usada em lutas.",
+        "Tem enchimento para amortecer impactos.",
+        "Cobre o punho de quem dá socos no ringue."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0694",
+      "nome": "Caneleira",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Proteção frontal para a perna.",
+      "pistas": [
+        "É comum nos campos.",
+        "Fica sob o meião.",
+        "Protege a parte da perna entre o joelho e o tornozelo contra chutes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale o protetor de futebol, não o peso de academia."
+    },
+    {
+      "id": "quem-0695",
+      "nome": "Taco de golfe",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Haste para golpear a bola no gramado.",
+      "pistas": [
+        "Pode viajar numa bolsa com vários semelhantes.",
+        "Tem um cabo comprido e uma cabeça na ponta.",
+        "Leva uma bolinha até o buraco no gramado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0696",
+      "nome": "Rede de vôlei",
+      "aliases": [
+        "Rede de voleibol"
+      ],
+      "categoria": "esportes",
+      "descricao": "Divisória elevada da quadra de vôlei.",
+      "pistas": [
+        "Separa duas equipes.",
+        "Pode estar na areia ou na quadra.",
+        "Fica entre dois postes onde os jogadores saltam para bloquear cortadas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0697",
+      "nome": "Óculos de natação",
+      "aliases": [
+        "Óculos de piscina"
+      ],
+      "categoria": "esportes",
+      "descricao": "Proteção para os olhos de nadadores.",
+      "pistas": [
+        "Tem tira elástica.",
+        "Ajuda a enxergar debaixo da água.",
+        "Veda a região dos olhos de quem nada em piscina."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0698",
+      "nome": "Martelo de atletismo",
+      "aliases": [
+        "Martelo de lançamento"
+      ],
+      "categoria": "esportes",
+      "descricao": "Implemento de lançamento com cabo de aço.",
+      "pistas": [
+        "É usado numa prova de campo.",
+        "O atleta gira antes de soltá-lo.",
+        "É uma esfera de metal presa a um arame com empunhadura."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Distinguir da ferramenta e do peso de arremesso."
+    },
+    {
+      "id": "quem-0699",
+      "nome": "Vara de salto",
+      "aliases": [
+        "Vara de salto com vara"
+      ],
+      "categoria": "esportes",
+      "descricao": "Haste flexível para transpor o sarrafo.",
+      "pistas": [
+        "É usada no atletismo.",
+        "Enverga ao receber o peso de quem corre.",
+        "O atleta a apoia numa caixa no chão para passar sobre o sarrafo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0700",
+      "nome": "Florete",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Arma leve de esgrima com alvo no tronco.",
+      "pistas": [
+        "É usado em duelos esportivos.",
+        "O toque vale com a ponta.",
+        "Ao contrário da espada, só marca no tronco, e seu nome lembra uma flor."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Distinguir de sabre e espada."
+    }
+  ]
+}

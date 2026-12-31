@@ -1,0 +1,1568 @@
+{
+  "pacote": "quem-lote-02a",
+  "versao": 1,
+  "identidades": [
+    {
+      "id": "quem-0401",
+      "nome": "Galo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave de terreiro com crista.",
+      "pistas": [
+        "Acordo cedo.",
+        "Tenho penas e esporões.",
+        "Meu cocoricó anuncia o dia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "É o macho da galinha."
+    },
+    {
+      "id": "quem-0402",
+      "nome": "Pintinho",
+      "aliases": [
+        "Pinto"
+      ],
+      "categoria": "animais",
+      "descricao": "Filhote da galinha.",
+      "pistas": [
+        "Caibo na mão.",
+        "Quebro uma casca para sair.",
+        "Faço piu-piu e sigo a galinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0403",
+      "nome": "Burro",
+      "aliases": [
+        "Jumento",
+        "Asno"
+      ],
+      "categoria": "animais",
+      "descricao": "Parente do cavalo de orelhas compridas.",
+      "pistas": [
+        "Ajudo no transporte.",
+        "Tenho cascos e orelhas grandes.",
+        "Meu zurro parece um ió-ió."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui vale o animal, no sentido de asno."
+    },
+    {
+      "id": "quem-0404",
+      "nome": "Pônei",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Cavalo de pequeno porte.",
+      "pistas": [
+        "Gosto de pastar.",
+        "Tenho crina e posso usar sela.",
+        "Pareço um cavalo que ficou baixinho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O potro ainda vai crescer."
+    },
+    {
+      "id": "quem-0405",
+      "nome": "Leão-marinho",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero de nadadeiras e orelhas externas.",
+      "pistas": [
+        "Gosto de peixe.",
+        "Descanso em praias rochosas.",
+        "Pareço uma foca com orelhinhas e dou latidos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A foca não tem orelhas externas visíveis."
+    },
+    {
+      "id": "quem-0406",
+      "nome": "Foca",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero aquático que se arrasta em terra.",
+      "pistas": [
+        "Tenho bigodes.",
+        "Nado bem em águas geladas.",
+        "Deslizo de barriga no gelo e não tenho orelhas de fora."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O leão-marinho se apoia nas nadadeiras para andar."
+    },
+    {
+      "id": "quem-0407",
+      "nome": "Mosquito",
+      "aliases": [
+        "Pernilongo"
+      ],
+      "categoria": "animais",
+      "descricao": "Inseto voador de pernas finas.",
+      "pistas": [
+        "Posso atrapalhar seu sono.",
+        "Faço um zumbido perto da orelha.",
+        "Minha picada deixa um calombo que coça."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0408",
+      "nome": "Mosca",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto comum em torno de alimentos.",
+      "pistas": [
+        "Tenho olhos enormes.",
+        "Pouso até no teto.",
+        "Rondo o lixo e esfrego as patinhas na sua comida."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0409",
+      "nome": "Barata",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto de corpo achatado e antenas longas.",
+      "pistas": [
+        "Gosto de cantos escuros.",
+        "Corro quando acendem a luz da cozinha.",
+        "Na cantiga digo que tenho sete saias."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0410",
+      "nome": "Pombo",
+      "aliases": [
+        "Pomba"
+      ],
+      "categoria": "animais",
+      "descricao": "Ave comum nas praças.",
+      "pistas": [
+        "Gosto de grãos.",
+        "Ando balançando a cabeça.",
+        "Na praça faço prru e meus parentes já levaram cartas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0411",
+      "nome": "Gafanhoto",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto saltador que come folhas.",
+      "pistas": [
+        "Posso andar em grandes grupos.",
+        "Minhas pernas traseiras dão impulso.",
+        "Aos saltos e em nuvens posso devorar uma plantação."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0412",
+      "nome": "Grilo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto de canto noturno.",
+      "pistas": [
+        "Gosto de me esconder no jardim.",
+        "Os machos fazem música com as asas.",
+        "Meu cri-cri dá a impressão de silêncio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A cigarra costuma cantar de dia."
+    },
+    {
+      "id": "quem-0413",
+      "nome": "Louva-a-deus",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto caçador de patas dobradas.",
+      "pistas": [
+        "Posso parecer uma folha.",
+        "Espero imóvel até pegar outro inseto.",
+        "Minhas patas da frente parecem mãos em oração."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0414",
+      "nome": "Libélula",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto de voo ágil junto à água.",
+      "pistas": [
+        "Começo a vida na água.",
+        "Tenho olhos enormes e corpo fino.",
+        "Pairo sobre lagoas com quatro asas transparentes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0415",
+      "nome": "Besouro",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto com asas dianteiras rígidas.",
+      "pistas": [
+        "Posso viver num tronco.",
+        "Às vezes tenho chifres.",
+        "Abro duas capas duras nas costas para voar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0416",
+      "nome": "Mariposa",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto de asas cobertas de escamas.",
+      "pistas": [
+        "Já fui lagarta.",
+        "Muitas de nós saem à noite.",
+        "Pareço uma borboleta atraída pela lâmpada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Há espécies com hábitos diurnos."
+    },
+    {
+      "id": "quem-0417",
+      "nome": "Lesma",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Molusco terrestre sem concha externa aparente.",
+      "pistas": [
+        "Gosto de umidade.",
+        "Deixo um rastro brilhante.",
+        "Pareço um caracol sem casa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0418",
+      "nome": "Lula",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Molusco marinho de corpo alongado.",
+      "pistas": [
+        "Vivo no oceano.",
+        "Solto tinta para escapar.",
+        "Tenho oito braços e dois tentáculos e viro anéis empanados."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O polvo tem oito braços."
+    },
+    {
+      "id": "quem-0419",
+      "nome": "Camarão",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Crustáceo de antenas compridas.",
+      "pistas": [
+        "Posso viver no rio ou no mar.",
+        "Troco de casca para crescer.",
+        "Fico curvado e rosado na panela."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0420",
+      "nome": "Lagosta",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Crustáceo marinho de cauda musculosa.",
+      "pistas": [
+        "Moro entre rochas.",
+        "Tenho antenas e uma armadura.",
+        "Lembro um camarão gigante de cauda em leque."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0421",
+      "nome": "Enguia",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Peixe de corpo comprido e flexível.",
+      "pistas": [
+        "Gosto de me esconder em frestas.",
+        "Tenho guelras e pele escorregadia.",
+        "Pareço uma cobra nadando, mas sou um peixe."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A moreia é uma parente marinha."
+    },
+    {
+      "id": "quem-0422",
+      "nome": "Piranha",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Peixe de água doce de dentes cortantes.",
+      "pistas": [
+        "Vivo em rios brasileiros.",
+        "Tenho mandíbulas fortes.",
+        "Minha fama no Pantanal vem das dentadas em grupo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale o peixe."
+    },
+    {
+      "id": "quem-0423",
+      "nome": "Sardinha",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Peixe pequeno que nada em cardumes.",
+      "pistas": [
+        "Viajo com muitas companheiras.",
+        "Sirvo de alimento para peixes maiores.",
+        "Bem apertadinha na lata, até viro expressão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0424",
+      "nome": "Peixe-palhaço",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Peixe listrado que vive entre anêmonas.",
+      "pistas": [
+        "Moro em recifes.",
+        "Encontro abrigo em tentáculos urticantes.",
+        "Sou famoso pelas faixas brancas sobre o corpo laranja."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0425",
+      "nome": "Lontra",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero nadador de corpo esguio.",
+      "pistas": [
+        "Tenho pelo espesso.",
+        "Caço peixes com agilidade.",
+        "Na versão marinha, uso pedras na barriga para abrir conchas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A ariranha é uma parente maior."
+    },
+    {
+      "id": "quem-0426",
+      "nome": "Castor",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Roedor construtor de represas.",
+      "pistas": [
+        "Moro perto da água.",
+        "Tenho cauda larga e achatada.",
+        "Derrubo árvores com os dentes para represar rios."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0427",
+      "nome": "Hamster",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Roedor doméstico de bolsas nas bochechas.",
+      "pistas": [
+        "Costumo ficar ativo à noite.",
+        "Guardo comida nas bochechas.",
+        "Adoro correr numa rodinha dentro da gaiola."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0428",
+      "nome": "Porquinho-da-índia",
+      "aliases": [
+        "Cobaia"
+      ],
+      "categoria": "animais",
+      "descricao": "Roedor doméstico sul-americano.",
+      "pistas": [
+        "Gosto de feno.",
+        "Quase não se vê minha cauda.",
+        "Dou gritinhos ao ouvir o saco de verduras e pareço um hamster grande."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0429",
+      "nome": "Gambá",
+      "aliases": [
+        "Saruê"
+      ],
+      "categoria": "animais",
+      "descricao": "Marsupial americano de hábitos noturnos.",
+      "pistas": [
+        "Visito quintais à noite.",
+        "Carrego filhotes numa bolsa.",
+        "Tenho fama de mau cheiro e posso me fingir de morto."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O cangambá é outro animal."
+    },
+    {
+      "id": "quem-0430",
+      "nome": "Ouriço-cacheiro",
+      "aliases": [
+        "Porco-espinho"
+      ],
+      "categoria": "animais",
+      "descricao": "Roedor arborícola coberto de espinhos.",
+      "pistas": [
+        "Gosto de subir em árvores.",
+        "Posso me segurar com a cauda.",
+        "Meus espinhos se soltam quando alguém encosta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Aqui vale o roedor brasileiro."
+    },
+    {
+      "id": "quem-0431",
+      "nome": "Gorila",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande primata africano.",
+      "pistas": [
+        "Vivo em grupos.",
+        "Como muitas folhas e brotos.",
+        "Bato no peito e o macho adulto pode ter costas prateadas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0432",
+      "nome": "Chimpanzé",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Primata africano que usa ferramentas.",
+      "pistas": [
+        "Aprendo observando os outros.",
+        "Posso tirar cupins com gravetos.",
+        "Sou um dos parentes mais próximos do ser humano e vivo na África."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O bonobo é parente próximo."
+    },
+    {
+      "id": "quem-0433",
+      "nome": "Orangotango",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Primata asiático de pelagem ruiva.",
+      "pistas": [
+        "Passo muito tempo nas árvores.",
+        "Tenho braços bem compridos.",
+        "Sou o grande primata ruivo de Bornéu e Sumatra."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0434",
+      "nome": "Guepardo",
+      "aliases": [
+        "Chita"
+      ],
+      "categoria": "animais",
+      "descricao": "Felino veloz de manchas pretas.",
+      "pistas": [
+        "Caço à vista.",
+        "Tenho duas marcas escuras que descem dos olhos.",
+        "Sou o campeão de velocidade em terra firme."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O leopardo tem manchas em rosetas."
+    },
+    {
+      "id": "quem-0435",
+      "nome": "Hiena",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero africano de mandíbulas fortes.",
+      "pistas": [
+        "Posso viver em clãs.",
+        "Disputo comida com leões.",
+        "Meu chamado mais famoso parece uma gargalhada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0436",
+      "nome": "Javali",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Porco selvagem de presas salientes.",
+      "pistas": [
+        "Procuro alimento no chão.",
+        "Tenho pelos duros e presas curvas.",
+        "Sou o parente selvagem do porco doméstico."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0437",
+      "nome": "Alce",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande cervídeo do hemisfério norte.",
+      "pistas": [
+        "Vivo em regiões frias.",
+        "Tenho focinho comprido e pernas altas.",
+        "O macho carrega galhadas largas como pás."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A rena tem galhadas mais ramificadas."
+    },
+    {
+      "id": "quem-0438",
+      "nome": "Cisne",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave aquática de pescoço curvo.",
+      "pistas": [
+        "Deslizo pela superfície do lago.",
+        "Tenho pescoço comprido em forma de S.",
+        "No conto, o patinho feio cresce e descobre que sou eu."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0439",
+      "nome": "Pelicano",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave pescadora de bolsa no bico.",
+      "pistas": [
+        "Voo perto da água.",
+        "Mergulho o bico para buscar alimento.",
+        "Tenho um saco enorme debaixo do bico para apanhar peixes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0440",
+      "nome": "Urubu",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave que se alimenta de carniça.",
+      "pistas": [
+        "Aproveito correntes de ar quente.",
+        "Posso passar muito tempo sem bater as asas.",
+        "Circulo no céu sobre animais mortos e tenho a cabeça pelada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0441",
+      "nome": "Quati",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero de focinho móvel e cauda anelada.",
+      "pistas": [
+        "Reviro folhas em busca de comida.",
+        "Ando em bandos pelas trilhas.",
+        "Nas cataratas do Iguaçu, levanto a cauda listrada e farejo lanches."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "O guaxinim tem máscara escura mais marcada."
+    },
+    {
+      "id": "quem-0442",
+      "nome": "Anta",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero terrestre brasileiro de focinho flexível.",
+      "pistas": [
+        "Espalho sementes pela mata.",
+        "Sou boa nadadora e tenho cascos.",
+        "Sou o maior mamífero terrestre do Brasil e tenho uma tromba curtinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0443",
+      "nome": "Ariranha",
+      "aliases": [
+        "Lontra-gigante"
+      ],
+      "categoria": "animais",
+      "descricao": "Mamífero social dos rios sul-americanos.",
+      "pistas": [
+        "Vivo em família.",
+        "Pesco em grupo no Pantanal.",
+        "Sou uma lontra enorme com uma mancha clara na garganta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0444",
+      "nome": "Mico-leão-dourado",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Pequeno primata alaranjado da Mata Atlântica.",
+      "pistas": [
+        "Vivo em florestas brasileiras.",
+        "Sou um símbolo da conservação no Rio de Janeiro.",
+        "Caibo num galho fino e tenho uma juba cor de ouro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0445",
+      "nome": "Seriema",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave terrestre de pernas avermelhadas.",
+      "pistas": [
+        "Meu canto vai longe.",
+        "Prefiro correr pelo Cerrado.",
+        "Tenho um topete junto ao bico e bato cobras contra o chão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0446",
+      "nome": "Tuiuiú",
+      "aliases": [
+        "Jaburu"
+      ],
+      "categoria": "animais",
+      "descricao": "Grande cegonha pantaneira.",
+      "pistas": [
+        "Procuro comida em áreas alagadas.",
+        "Tenho pernas longas e asas brancas.",
+        "Sou símbolo do Pantanal e uso uma gola vermelha no pescoço preto."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0447",
+      "nome": "João-de-barro",
+      "aliases": [
+        "Forneiro"
+      ],
+      "categoria": "animais",
+      "descricao": "Ave construtora de ninho de barro.",
+      "pistas": [
+        "Trabalho em dupla.",
+        "Posso morar no alto de um poste.",
+        "Construo com lama uma casa que parece um forno."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0448",
+      "nome": "Pirarucu",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande peixe amazônico de escamas resistentes.",
+      "pistas": [
+        "Preciso subir para respirar.",
+        "Tenho escamas grandes com tons de vermelho.",
+        "Meu filé salgado ganhou o apelido de bacalhau da Amazônia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0449",
+      "nome": "Narval",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Cetáceo do Ártico de presa espiralada.",
+      "pistas": [
+        "Vivo perto do gelo.",
+        "Sou parente das baleias.",
+        "Um dente comprido me rendeu o apelido de unicórnio do mar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0450",
+      "nome": "Pangolim",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero de escamas sobrepostas.",
+      "pistas": [
+        "Prefiro sair à noite.",
+        "Uso a língua comprida para comer formigas.",
+        "Sou um mamífero que vira uma bola de escamas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "O tatu tem placas de armadura."
+    },
+    {
+      "id": "quem-0451",
+      "nome": "Cama",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Móvel para dormir.",
+      "pistas": [
+        "Costumo ficar no quarto.",
+        "Posso ter quatro pés ou até dois andares.",
+        "Seguro o colchão onde você dorme."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0452",
+      "nome": "Cadeira",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Assento com encosto.",
+      "pistas": [
+        "Posso ser de madeira.",
+        "Costumo ter quatro pernas.",
+        "Na hora do jantar, você se senta em mim e usa meu encosto."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0453",
+      "nome": "Mesa",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Móvel de tampo plano.",
+      "pistas": [
+        "Posso ser redonda.",
+        "Reúno a família.",
+        "No jantar recebo pratos e fico cercada de cadeiras."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0454",
+      "nome": "Armário",
+      "aliases": [
+        "Guarda-roupa",
+        "Roupeiro"
+      ],
+      "categoria": "objetos",
+      "descricao": "Móvel para guardar roupas.",
+      "pistas": [
+        "Ajudo a organizar o quarto.",
+        "Tenho portas e às vezes gavetas.",
+        "Guardo roupas em cabides e prateleiras."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui vale o móvel de quarto."
+    },
+    {
+      "id": "quem-0455",
+      "nome": "Gaveta",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Compartimento deslizante.",
+      "pistas": [
+        "Posso esconder segredos.",
+        "Tenho um puxador.",
+        "Deslizo para fora da cômoda com suas meias."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0456",
+      "nome": "Tapete",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Peça que cobre o piso.",
+      "pistas": [
+        "Posso ter franjas.",
+        "Fico debaixo dos seus pés.",
+        "Na porta de casa peço que limpe os sapatos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0457",
+      "nome": "Cortina",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Tecido que cobre a janela.",
+      "pistas": [
+        "Posso ir do alto até o chão.",
+        "Corro para os lados.",
+        "Pendurada no varão, escondo a janela."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0458",
+      "nome": "Abajur",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Luminária de apoio com cúpula.",
+      "pistas": [
+        "Faço companhia à noite.",
+        "Posso ficar ao lado da cama.",
+        "Minha cúpula cobre a lâmpada que ajuda você a ler."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0459",
+      "nome": "Geladeira",
+      "aliases": [
+        "Refrigerador"
+      ],
+      "categoria": "objetos",
+      "descricao": "Aparelho que conserva alimentos no frio.",
+      "pistas": [
+        "Faço um barulhinho na cozinha.",
+        "Minha porta vive cheia de ímãs.",
+        "Mantenho o leite gelado e as verduras frescas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0460",
+      "nome": "Fogão",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Aparelho de cozinhar com bocas.",
+      "pistas": [
+        "Fico na cozinha.",
+        "Tenho botões que giram.",
+        "Minhas bocas esquentam as panelas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0461",
+      "nome": "Liquidificador",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Aparelho de triturar e misturar alimentos.",
+      "pistas": [
+        "Sou barulhento.",
+        "Tenho um copo grande com tampa.",
+        "Minhas lâminas giram para bater vitamina de banana."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0462",
+      "nome": "Micro-ondas",
+      "aliases": [
+        "Forno de micro-ondas"
+      ],
+      "categoria": "objetos",
+      "descricao": "Forno elétrico de aquecimento rápido.",
+      "pistas": [
+        "Tenho porta e painel.",
+        "Aviso com apitos que terminei.",
+        "Esquento o almoço em minutos num prato que costuma girar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0463",
+      "nome": "Batedeira",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Aparelho de bater massas e cremes.",
+      "pistas": [
+        "Ajudo nas festas.",
+        "Trabalho com uma tigela.",
+        "Meus batedores giram para deixar as claras em neve."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0464",
+      "nome": "Torradeira",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Aparelho de dourar fatias de pão.",
+      "pistas": [
+        "Trabalho no café da manhã.",
+        "Tenho fendas na parte de cima.",
+        "Faço o pão pular quando fica crocante."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0465",
+      "nome": "Garrafa térmica",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Recipiente que conserva a temperatura da bebida.",
+      "pistas": [
+        "Posso ir a um piquenique.",
+        "Tenho tampa e paredes isolantes.",
+        "Na mesa do café, mantenho a bebida quente por horas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0466",
+      "nome": "Canudo",
+      "aliases": [
+        "Canudinho"
+      ],
+      "categoria": "objetos",
+      "descricao": "Tubo fino para beber.",
+      "pistas": [
+        "Sou comprido e oco.",
+        "Posso ter uma dobra sanfonada.",
+        "Por mim o suco sobe do copo até a boca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0467",
+      "nome": "Guardanapo",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Peça de papel ou pano usada nas refeições.",
+      "pistas": [
+        "Posso ser dobrado em triângulo.",
+        "Às vezes descanso no colo.",
+        "Limpo a boca depois de comer."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0468",
+      "nome": "Palito de dente",
+      "aliases": [
+        "Palito de dentes"
+      ],
+      "categoria": "objetos",
+      "descricao": "Haste fina de pontas afiadas.",
+      "pistas": [
+        "Sou pequeno e de madeira.",
+        "Posso segurar cubinhos de queijo.",
+        "Também tiro restinhos de comida entre os dentes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0469",
+      "nome": "Vassoura",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Utensílio de varrer.",
+      "pistas": [
+        "Costumo ficar num canto.",
+        "Tenho cabo longo e muitas cerdas.",
+        "Junto a sujeira do chão e dou carona às bruxas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0470",
+      "nome": "Balde",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Recipiente com alça de transporte.",
+      "pistas": [
+        "Tenho a boca larga.",
+        "Vou à praia ou ajudo na faxina.",
+        "Carrego água pela alça e faço castelos de areia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0471",
+      "nome": "Esponja de louça",
+      "aliases": [
+        "Bucha de cozinha"
+      ],
+      "categoria": "objetos",
+      "descricao": "Peça porosa de limpeza da louça.",
+      "pistas": [
+        "Gosto de água.",
+        "Faço espuma na pia.",
+        "Meu lado verde esfrega e o amarelo é macio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0472",
+      "nome": "Pregador de roupa",
+      "aliases": [
+        "Prendedor de roupa"
+      ],
+      "categoria": "objetos",
+      "descricao": "Pequena pinça de varal.",
+      "pistas": [
+        "Posso ser de madeira ou plástico.",
+        "Quando apertam um lado, abro o outro.",
+        "Seguro a camiseta no varal mesmo com vento."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0473",
+      "nome": "Chuveiro",
+      "aliases": [
+        "Ducha"
+      ],
+      "categoria": "objetos",
+      "descricao": "Saída de água para banho.",
+      "pistas": [
+        "Fico lá no alto.",
+        "Posso esquentar a água.",
+        "Faço chover dentro do banheiro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0474",
+      "nome": "Torneira",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Dispositivo que controla a saída de água.",
+      "pistas": [
+        "Posso pingar.",
+        "Tenho uma parte que gira ou levanta.",
+        "Abro e fecho a passagem de água na pia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0475",
+      "nome": "Papel higiênico",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Papel macio para higiene pessoal.",
+      "pistas": [
+        "Costumo vir em rolo.",
+        "Tenho quadradinhos destacáveis.",
+        "Fico ao alcance de quem usa o vaso sanitário."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0476",
+      "nome": "Pasta de dente",
+      "aliases": [
+        "Creme dental",
+        "Pasta de dentes"
+      ],
+      "categoria": "objetos",
+      "descricao": "Produto de higiene bucal.",
+      "pistas": [
+        "Posso ter gosto de menta.",
+        "Saio de um tubo quando apertam.",
+        "Faço espuma nas cerdas durante a escovação."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0477",
+      "nome": "Xampu",
+      "aliases": [
+        "Shampoo"
+      ],
+      "categoria": "objetos",
+      "descricao": "Produto de limpeza dos cabelos.",
+      "pistas": [
+        "Moro num frasco.",
+        "Faço espuma no banho.",
+        "Lavo os cabelos antes do condicionador."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0478",
+      "nome": "Secador de cabelo",
+      "aliases": [
+        "Secador de cabelos"
+      ],
+      "categoria": "objetos",
+      "descricao": "Aparelho que sopra ar nos cabelos.",
+      "pistas": [
+        "Faço bastante barulho.",
+        "Posso soprar ar quente ou frio.",
+        "Depois do banho tiro a umidade dos fios com vento."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0479",
+      "nome": "Bota",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Calçado que cobre o tornozelo ou parte da perna.",
+      "pistas": [
+        "Ando aos pares.",
+        "Posso ter cano alto.",
+        "Na versão de borracha, entro nas poças sem molhar as meias."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0480",
+      "nome": "Cachecol",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Faixa de tecido para aquecer o pescoço.",
+      "pistas": [
+        "Apareço no inverno.",
+        "Posso ser feito de tricô.",
+        "Dou voltas no pescoço e deixo as pontas penduradas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0481",
+      "nome": "Cinto",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Tira ajustável de vestuário.",
+      "pistas": [
+        "Posso ser de couro.",
+        "Tenho furos e fivela.",
+        "Passo pelas alças da calça para segurá-la na cintura."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0482",
+      "nome": "Zíper",
+      "aliases": [
+        "Fecho éclair"
+      ],
+      "categoria": "objetos",
+      "descricao": "Fecho de duas fileiras de dentes.",
+      "pistas": [
+        "Tenho um pequeno puxador.",
+        "Apareço em bolsas e jaquetas.",
+        "Meus dentes se encaixam quando o cursor sobe."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0483",
+      "nome": "Cabide",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Suporte de pendurar roupas.",
+      "pistas": [
+        "Tenho um gancho.",
+        "Imito o formato dos ombros.",
+        "Seguro camisas dentro do guarda-roupa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0484",
+      "nome": "Alfinete de segurança",
+      "aliases": [
+        "Alfinete de fralda"
+      ],
+      "categoria": "objetos",
+      "descricao": "Peça metálica de prender tecidos.",
+      "pistas": [
+        "Sou pequeno e curvo.",
+        "Tenho uma mola e uma ponta fina.",
+        "Minha ponta fica protegida ao fechar a fralda de pano."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0485",
+      "nome": "Botão de camisa",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Peça de vestuário que passa por uma casa.",
+      "pistas": [
+        "Sou pequeno e redondo.",
+        "Tenho dois ou quatro furos para a linha.",
+        "Passo por uma casinha para fechar a roupa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale a peça costurada."
+    },
+    {
+      "id": "quem-0486",
+      "nome": "Apontador de lápis",
+      "aliases": [
+        "Apontador"
+      ],
+      "categoria": "objetos",
+      "descricao": "Utensílio escolar de afiar.",
+      "pistas": [
+        "Moro no estojo.",
+        "Tenho uma lâmina e um furinho.",
+        "Faço uma espiral de madeira e deixo o grafite pontudo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0487",
+      "nome": "Grampeador",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Utensílio de unir folhas com metal.",
+      "pistas": [
+        "Trabalho na mesa do escritório.",
+        "Faço um estalo quando me apertam.",
+        "Dobro duas pontinhas de metal atrás das folhas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0488",
+      "nome": "Clipe de papel",
+      "aliases": [
+        "Clipe",
+        "Clip"
+      ],
+      "categoria": "objetos",
+      "descricao": "Arame curvado de prender papéis.",
+      "pistas": [
+        "Posso ser colorido.",
+        "Tenho voltas e caibo entre dois dedos.",
+        "Prendo folhas sem furar com meu arame dobrado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0489",
+      "nome": "Carimbo",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Utensílio de imprimir marcas por pressão.",
+      "pistas": [
+        "Posso repetir o mesmo desenho.",
+        "Gosto de almofada com tinta.",
+        "Deixo uma data ou um símbolo no papel quando me pressionam."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0490",
+      "nome": "Envelope",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Invólucro de correspondência.",
+      "pistas": [
+        "Posso ser de papel pardo.",
+        "Tenho uma aba que se cola.",
+        "Levo a carta por dentro e o selo por fora."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0491",
+      "nome": "Transferidor",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento graduado de medir ângulos.",
+      "pistas": [
+        "Apareço na aula de matemática.",
+        "Tenho números ao longo de uma curva.",
+        "Na forma de meia-lua, meço até 180 graus."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0492",
+      "nome": "Compasso",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de desenho com duas hastes.",
+      "pistas": [
+        "Ajudo na geometria.",
+        "Tenho duas pernas ligadas no alto.",
+        "Fixo uma ponta e giro a outra para traçar um círculo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Vale o instrumento de desenho."
+    },
+    {
+      "id": "quem-0493",
+      "nome": "Esquadro",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento triangular de desenho técnico.",
+      "pistas": [
+        "Ajudo a fazer projetos.",
+        "Pareço uma régua triangular.",
+        "Um dos meus cantos serve para traçar ângulos retos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0494",
+      "nome": "Paquímetro",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de medição de precisão.",
+      "pistas": [
+        "Sou útil numa oficina.",
+        "Tenho uma escala e partes que deslizam.",
+        "Minhas garras medem o diâmetro interno e externo de um tubo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0495",
+      "nome": "Prumo",
+      "aliases": [
+        "Fio de prumo"
+      ],
+      "categoria": "objetos",
+      "descricao": "Peso suspenso que indica a vertical.",
+      "pistas": [
+        "Trabalho na construção.",
+        "Dependo da gravidade.",
+        "Pendurado num fio, mostro se a parede está em pé sem inclinação."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0496",
+      "nome": "Formão",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Ferramenta cortante de entalhar madeira.",
+      "pistas": [
+        "Vivo na oficina.",
+        "Posso receber batidas no cabo.",
+        "Minha lâmina plana tira lascas para esculpir madeira."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0497",
+      "nome": "Morsa de bancada",
+      "aliases": [
+        "Torno de bancada"
+      ],
+      "categoria": "objetos",
+      "descricao": "Ferramenta de fixação de peças.",
+      "pistas": [
+        "Fico presa na oficina.",
+        "Tenho uma manivela e duas mandíbulas.",
+        "Aperto uma peça na mesa para que ela não escape durante o corte."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Aqui vale a ferramenta."
+    },
+    {
+      "id": "quem-0498",
+      "nome": "Dedal",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Protetor de dedo usado na costura.",
+      "pistas": [
+        "Pareço um copinho em miniatura.",
+        "Tenho pequenas covinhas.",
+        "Protejo a ponta do dedo ao empurrar a agulha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0499",
+      "nome": "Balança de precisão",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Instrumento de pesagem sensível a pequenas variações.",
+      "pistas": [
+        "Sou útil no laboratório.",
+        "Preciso ficar bem nivelada.",
+        "Consigo pesar até uma pitada de pó em miligramas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0500",
+      "nome": "Lamparina",
+      "aliases": [
+        "Candeia"
+      ],
+      "categoria": "objetos",
+      "descricao": "Luminária portátil a combustível.",
+      "pistas": [
+        "Já fui comum em casas sem eletricidade.",
+        "Tenho pavio e reservatório.",
+        "Ilumino a noite queimando óleo numa pequena chama."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "A vela usa cera."
+    }
+  ]
+}

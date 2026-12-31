@@ -1,11 +1,16 @@
 {
   "pato": [
-    "pato-lote-01.json"
+    "pato-lote-01.json",
+    "pato-lote-02.json"
   ],
   "quem": [
     "quem-lote-01a.json",
     "quem-lote-01b.json",
     "quem-lote-01c.json",
-    "quem-lote-01d.json"
+    "quem-lote-01d.json",
+    "quem-lote-02a.json",
+    "quem-lote-02b.json",
+    "quem-lote-02c.json",
+    "quem-lote-02d.json"
   ]
 }

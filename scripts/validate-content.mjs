@@ -27,7 +27,7 @@ export function validatePato(list = packs('pato')) {
       if (!c.tema?.trim()) errs.push(`${at}: sem tema`);
       if (!AREAS.has(c.area)) errs.push(`${at}: área inválida ${c.area}`);
       if (![1, 2, 3].includes(c.pontos)) errs.push(`${at}: pontos inválidos`);
-      if (!['rascunho', 'revisado'].includes(c.status)) errs.push(`${at}: status inválido`);
+      if (!['rascunho', 'revisado', 'descartado'].includes(c.status)) errs.push(`${at}: status inválido`);
       if (!Array.isArray(c.perguntas) || c.perguntas.length !== 6) { errs.push(`${at}: precisa de 6 perguntas`); continue; }
       c.perguntas.forEach((q, i) => {
         const qa = `${at}/${i + 1}`;

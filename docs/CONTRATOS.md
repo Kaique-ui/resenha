@@ -15,7 +15,7 @@ Validação automática: `node scripts/validate-content.mjs` (roda dentro de `np
       "tema": "Corpo humano",
       "area": "ciencia",
       "pontos": 2,
-      "status": "rascunho | revisado",
+      "status": "rascunho | revisado | descartado",
       "perguntas": [
         {
           "id": "pato-0001-1",

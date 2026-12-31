@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
-import { seed, state } from './helpers.js';
+import { seed, state, loaded } from './helpers.js';
 
 test('Palpite de Pato: partida clássica de 10 rodadas até o Pato da Mesa, com recarga no meio', async ({ page }) => {
   await seed(page);
-  await page.goto('/#/jogar/pato');
+  await page.goto('/#/jogar/pato'); await loaded(page);
   await expect(page.getByRole('heading', { name: 'Palpite de Pato' })).toBeVisible();
   // turma de 4
   for (const n of ['Edu', 'Fabi', 'Gil']) await page.locator(`[data-pick="${n}"]`).click();
@@ -38,7 +38,7 @@ test('Palpite de Pato: partida clássica de 10 rodadas até o Pato da Mesa, com 
 
 test('Palpite de Pato: módulos Quer Apostar? e desfazer', async ({ page }) => {
   await seed(page);
-  await page.goto('/#/jogar/pato');
+  await page.goto('/#/jogar/pato'); await loaded(page);
   await page.locator('input[name=mod-aposta]').check({ force: true });
   await page.locator('[data-act=start]').click();
   await page.locator('[data-act=choose]').first().click();

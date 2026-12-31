@@ -15,3 +15,7 @@ export async function noHorizontalScroll(page) {
   return page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1);
 }
 export const state = (page, game) => page.evaluate((g) => JSON.parse(localStorage.getItem('resenha:v1')).matches[g]?.state ?? null, game);
+/** Espera o conteúdo do jogo carregar (a tela de preparo re-renderiza quando o pacote chega). */
+export async function loaded(page) {
+  await page.waitForFunction(() => !document.querySelector('#app')?.textContent.includes('Carregando'));
+}

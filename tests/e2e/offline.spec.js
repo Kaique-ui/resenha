@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { seed } from './helpers.js';
+import { seed, loaded } from './helpers.js';
 test.use({ serviceWorkers: 'allow' });
 
 test('PWA: depois da primeira visita, abre e joga sem internet', async ({ page, context }, info) => {
@@ -11,7 +11,7 @@ test('PWA: depois da primeira visita, abre e joga sem internet', async ({ page, 
   await context.setOffline(true);
   await page.reload();
   await expect(page.getByRole('heading', { name: 'A mesa é de vocês.' })).toBeVisible();
-  await page.goto('/#/jogar/pato');
+  await page.goto('/#/jogar/pato'); await loaded(page);
   await expect(page.locator('.notice')).toContainText('cartas');
   await page.locator('[data-act=start]').click();
   await expect(page.locator('.patocard h2')).toBeVisible();

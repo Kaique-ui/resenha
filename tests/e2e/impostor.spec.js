@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
-import { seed, held, state } from './helpers.js';
+import { seed, held, state, loaded } from './helpers.js';
 
 test('O Impostor: cartas secretas, pistas, voto secreto, última chance e placar', async ({ page }) => {
   await seed(page);
-  await page.goto('/#/jogar/impostor');
+  await page.goto('/#/jogar/impostor'); await loaded(page);
   await page.locator('input[name=rounds][value="1"]').check({ force: true });
   await page.locator('[data-act=start]').click();
   const s0 = await state(page, 'impostor');
@@ -44,7 +44,7 @@ test('O Impostor: cartas secretas, pistas, voto secreto, última chance e placar
 
 test('O Impostor: voto aberto com empate vai para nova votação', async ({ page }) => {
   await seed(page, ['Ana', 'Beto', 'Caio', 'Duda']);
-  await page.goto('/#/jogar/impostor');
+  await page.goto('/#/jogar/impostor'); await loaded(page);
   await page.locator('input[name=vote][value=aberto]').check({ force: true });
   await page.locator('[data-act=start]').click();
   for (let i = 0; i < 4; i++) { await held(page, 'peek'); await held(page, 'hide'); }

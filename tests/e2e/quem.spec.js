@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
-import { seed, held, state } from './helpers.js';
+import { seed, held, state, loaded } from './helpers.js';
 
 test('Quem Sou Eu? clássico: tela neutra não revela, "não" passa a vez, recarga segura, fim', async ({ page }) => {
   await seed(page, ['Ana', 'Beto', 'Caio']);
-  await page.goto('/#/jogar/quem');
+  await page.goto('/#/jogar/quem'); await loaded(page);
   await page.locator('[data-act=start]').click();
   await expect(page.locator('.who')).toHaveText('Ana');
   const s0 = await state(page, 'quem');
@@ -34,7 +34,7 @@ test('Quem Sou Eu? clássico: tela neutra não revela, "não" passa a vez, recar
 
 test('Quem Sou Eu? com tempo: prazo real expira mesmo com a aba parada', async ({ page }) => {
   await seed(page, ['Ana', 'Beto']);
-  await page.goto('/#/jogar/quem');
+  await page.goto('/#/jogar/quem'); await loaded(page);
   await page.locator('label.segopt', { hasText: 'Rodadas com tempo' }).click();
   await page.locator('label.segopt', { hasText: '30 s' }).click();
   await page.locator('label.segopt', { hasText: '1 volta' }).click();

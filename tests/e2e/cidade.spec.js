@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
-import { seed, held, state } from './helpers.js';
+import { seed, held, state, loaded } from './helpers.js';
 
 test('Cidade Dorme: distribuição secreta, noites, votação e vitória', async ({ page }) => {
   await seed(page);
-  await page.goto('/#/jogar/cidade');
+  await page.goto('/#/jogar/cidade'); await loaded(page);
   await page.locator('[data-act=start]').click();
   for (let i = 0; i < 7; i++) {
     await expect(page.locator('.who')).toBeVisible();

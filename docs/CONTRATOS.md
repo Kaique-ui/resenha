@@ -96,3 +96,21 @@ Categorias: comidas, objetos, animais, lugares, profissoes, cotidiano, esportes,
   "desafios": [ { "id": "des-001", "texto": "Faça em câmera lenta", "requer": [] } ] }
 ```
 Categorias: acoes, animais, profissoes, objetos, situacoes, ditados, filmes, musicas, esportes, lugares. `pontos` 1–3 (= dificuldade). `acessibilidade` ⊂ {sentado, sem-som-ok, uma-mao}: indica que dá para fazer nessas condições. `desafios`: originais, seguros e confortáveis (nada humilhante, perigoso ou de contato físico obrigatório); `requer` ⊂ {dupla, de-pe}.
+
+## 7. Motores entregues pelo Codex (V3)
+
+Regras gerais: módulo ES puro em `app/src/games/<id>/engine.js`, sem DOM, sem `Math.random`, aleatoriedade só via `../../core/rng.js` (`int`, `shuffle`, `pick` sobre `state.rng`), toda ação pública retorna **novo** estado (`clone`) e lança `RegraError` em ação ilegal. Estado 100% JSON. Testes em `tests/unit/<id>.test.js` com `node:test`.
+
+### 7.1 Cofre (`cofre`) — dedução de código (referência de mecânica: Mastermind)
+- `setup(config, seed)` · config `{ mode: 'solo'|'duelo'|'coop', players: [nomes] (duelo: exatamente 2), length: 3–6 (padrão 4), colors: 4–8 (padrão 6), repeats: bool (padrão true), attempts: 8|10|12 (padrão 10), rounds: 2|4|6 (duelo, padrão 2; par → cada um cria o mesmo número de códigos) }`.
+- Fases: `set` (duelo: quem cria digita o código em segredo) → `play` → `round-end` → … → `end`. Solo/coop: código sorteado pelo motor, sem fase `set`.
+- `setCode(s, code)` (array de inteiros 0..colors−1; respeita `repeats`), `guess(s, code)` → registra `{code, exact, partial}` em `s.rows`. `feedback(secret, code)` exportada (algoritmo padrão: exatos + min por cor − exatos). `nextRound(s)`.
+- Pontuação duelo (regra clássica): quem criou ganha 1 ponto por tentativa usada pelo outro, +1 se o outro não decifrar. Vence o maior total após as rodadas; empate = dividida. Solo/coop: resultado = tentativas usadas (ou falha).
+- Papéis alternam a cada rodada (`s.maker`, `s.breaker`).
+
+### 7.2 Frota (`frota`) — batalha naval para 2
+- `setup(config, seed)` · config `{ players: [a, b], size: 8|10 (padrão 10), fleet: 'classica'|'rapida' (classica = [5,4,3,3,2]; rapida = [4,3,2,2] para 8×8), touching: bool (padrão false: navios não encostam nem na diagonal), mode: 'classico'|'salva'|'rajada' }`.
+  - classico: 1 tiro por vez. salva: tiros por vez = navios restantes do atirador. rajada: acertou, atira de novo.
+- Fases: `place` (jogador `s.placing` 0 depois 1) → `handoff` → `aim` → `result` → `handoff` … → `end`.
+- `place(s, ship, r, c, dir 'h'|'v')`, `unplace(s, ship)`, `autoPlace(s)` (do jogador atual, determinístico pela semente), `ready(s)`; `shoot(s, r, c)` (célula nova, dentro do tabuleiro) → resultado `agua|acerto|afundou`; em salva, `shoot` acumula até o número de tiros e `fire(s)` resolve todos; `endTurn(s)` passa a vez (vai para `handoff`). `view(s, p)` exportada: o que o jogador p pode ver (próprio mar completo; mar inimigo só com tiros).
+- Vitória ao afundar toda a frota adversária. Sem empate no clássico; na salva, se ambos afundarem tudo na mesma rodada não acontece (tiros resolvem em sequência por turno).

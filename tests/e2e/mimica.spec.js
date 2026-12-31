@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
-import { seed, held, state } from './helpers.js';
+import { seed, held, state, loaded } from './helpers.js';
 
 test('Mimicando: equipes, turnos com tempo, passe, correção e vitória', async ({ page }) => {
   await seed(page);
-  await page.goto('/#/jogar/mimica');
+  await page.goto('/#/jogar/mimica'); await loaded(page);
   await page.locator('input[name=rounds][value="2"]').check({ force: true });
   // troca manual de equipe
   const first = page.locator('[data-move]').first(); const name = await first.textContent();
@@ -27,7 +27,7 @@ test('Mimicando: equipes, turnos com tempo, passe, correção e vitória', async
 test('Mimicando: tempo esgotado não pontua, inclusive após recarregar', async ({ page }) => {
   await seed(page, ['Ana', 'Beto', 'Caio', 'Duda']);
   await page.clock.install();
-  await page.goto('/#/jogar/mimica');
+  await page.goto('/#/jogar/mimica'); await loaded(page);
   await page.locator('input[name=seconds][value="30"]').check({ force: true });
   await page.locator('[data-act=start]').click();
   await held(page, 'go');

@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
-import { seed, held, state } from './helpers.js';
+import { seed, held, state, loaded } from './helpers.js';
 
 test('Cidade Dorme+: composição, sorteio secreto, roteiro, morte, votação e fim', async ({ page }) => {
   await seed(page);
-  await page.goto('/#/jogar/cidade-plus');
+  await page.goto('/#/jogar/cidade-plus'); await loaded(page);
   await page.locator('[data-act=opencat]').click();
   await expect(page.locator('.pcard')).toHaveCount(56); // jogáveis = 60 − 4 descartados
   await page.locator('[data-act=closecat]').click();

@@ -1,0 +1,12 @@
+Auditoria 006 executada na branch `codex/m006-auditoria`.
+
+**Resultado: 78 testes, 73 aprovados e 5 falhas intencionais que reproduzem bugs.**
+
+- Cidade Dorme — revotação aceita terceiros e contagem permite autovoto.
+- Quem Sou Eu? — índices inexistentes em equipes e modo livre, além de mutação de estado em `expire`.
+
+O [relatório completo](reports/006-auditoria-quem-cidade.md) contém a pesquisa, fontes, gravidades e correções sugeridas.
+
+A comparação com `docs/REGRAS_E_FONTES.md` ficou limitada à versão preliminar disponível em `kit-original`.
+
+Apenas os três arquivos permitidos foram criados. Motores e views intactos. Nenhum commit realizado.

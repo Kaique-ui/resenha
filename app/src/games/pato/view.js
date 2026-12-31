@@ -83,7 +83,7 @@ export function create(ctx, game) {
     if (s.mode === 'mesa' && !s.bids.length) return mesaEntry(s);
     return `${header(s)}${questionBlock(s)}
       <section class="panel stack bidpanel">
-        <div class="lastbid"><span class="muted">${last ? `Último palpite · ${name(last.player)}` : 'Ninguém palpitou ainda'}</span><div class="big">${last ? fmt(last.value) : '?'}</div></div>
+        <div class="lastbid"><span class="muted">${last ? `Último palpite · ${name(last.player)}` : 'Ninguém palpitou ainda'}</span><div class="bignum">${last ? fmt(last.value) : '?'}</div></div>
         ${history}
         <div class="turn">Vez de <b>${name(s.turn)}</b>${s.mustBid ? ' — recuou da aposta, precisa aumentar' : ''}</div>
         <form class="bidform" data-act="bid"><label class="field"><span class="sr">Palpite de ${name(s.turn)}</span>

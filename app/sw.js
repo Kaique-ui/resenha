@@ -4,7 +4,7 @@ const CORE = ['./', 'index.html', 'manifest.webmanifest', 'src/styles.css', 'src
   'src/core/rng.js', 'src/core/store.js', 'src/core/platform.js', 'src/core/dom.js', 'src/core/content.js',
   'src/games/pato/engine.js', 'src/games/pato/view.js', 'src/games/quem/engine.js', 'src/games/quem/view.js',
   'src/games/cidade/engine.js', 'src/games/cidade/view.js', 'content/index.json',
-  'assets/logo.svg', 'assets/pato.svg', 'assets/quem.svg', 'assets/cidade.svg', 'assets/cidade-plus.svg', 'assets/cidade-dia.svg',
+  'assets/logo.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/pato.svg', 'assets/quem.svg', 'assets/cidade.svg', 'assets/cidade-plus.svg', 'assets/cidade-dia.svg',
   'assets/impostor.svg', 'assets/mimica.svg', 'assets/palavra.svg', 'assets/bomba.svg', 'assets/quiz.svg'];
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {

@@ -87,7 +87,7 @@ export function create(ctx, game) {
     const classic = s.mode === 'classico';
     const hints = showHints && s.hints ? `<ul class="hints">${id.pistas.slice(0, s.hints).map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
     return `<div class="testa-wrap">
-      <div class="row"><span class="pill">${nm(s.actor)} · ${s.questions} ${s.questions === 1 ? 'pergunta' : 'perguntas'}${s.config.maxQuestions ? `/${s.config.maxQuestions}` : ''}</span>
+      <div class="row">${hold('leave', 'Sair', 'small secondary', 'data-ms="700"')}<span class="pill">${nm(s.actor)} · ${s.questions} ${s.questions === 1 ? 'pergunta' : 'perguntas'}${s.config.maxQuestions ? `/${s.config.maxQuestions}` : ''}</span>
         ${rem !== null ? `<span class="timer" role="timer" aria-live="off">${fmtTime(rem)}</span><button class="icon" data-act="${s.paused !== null ? 'resume' : 'pause'}" aria-label="${s.paused !== null ? 'Continuar tempo' : 'Pausar tempo'}">${s.paused !== null ? '▶' : '❚❚'}</button>` : ''}</div>
       <div class="testa-name"><span class="cat">${esc(CATS[id.categoria] ?? id.categoria)}</span><div class="nm" lang="pt-BR">${esc(id.nome)}</div>
         ${id.ambiguidade ? `<p class="flipnote">Atenção mesa: ${esc(id.ambiguidade)}</p>` : ''}${hints}</div>
@@ -132,7 +132,7 @@ export function create(ctx, game) {
     if (peek !== null) return distributeAgain(s);
     return `<div class="row"><button class="back" data-act="leave">‹ Sair</button><span class="pill">Livre simultâneo</span></div>
       <h2>Perguntem à vontade!</h2><p class="muted">Respondam com sim, não ou não sei. Quando alguém disser o palpite certo, marque aqui.</p>
-      <ul class="tally">${s.players.map((p, i) => `<li><span class="grow ${s.done[i] ? 'dead' : ''}">${esc(p)}</span>${s.done[i] ? `<span class="pill">${s.done[i].result === 'acerto' ? `${s.finishOrder.indexOf(i) + 1}º` : 'desistiu'}</span>` : `${hold('freeok', 'Acertou', 'small', `data-i="${i}"`)}<button class="icon" data-act="freepeek" data-i="${i}" aria-label="Rever lista de ${esc(p)}">👁</button>`}</li>`).join('')}</ul>
+      <ul class="tally">${s.players.map((p, i) => `<li><span class="grow ${s.done[i] ? 'dead' : ''}">${esc(p)}</span>${s.done[i] ? `<span class="pill">${s.done[i].result === 'acerto' ? `${s.finishOrder.indexOf(i) + 1}º` : 'desistiu'}</span>` : `${hold('freeok', 'Acertou', 'small', `data-i="${i}"`)}${hold('freegive', 'Desistiu', 'small secondary', `data-i="${i}"`)}<button class="icon" data-act="freepeek" data-i="${i}" aria-label="Rever lista de ${esc(p)}">👁</button>`}</li>`).join('')}</ul>
       <button class="btn secondary wide" data-act="stop">Encerrar e revelar</button>`;
   }
   function distributeAgain(s) {
@@ -219,6 +219,7 @@ export function create(ctx, game) {
       freepeek: (b) => { peek = +b.dataset.i; ctx.rerender(); },
       hidepeek2: () => { peek = null; ctx.rerender(); },
       freeok: (b) => m.act(Q.markFree, +b.dataset.i, 'acerto'),
+      freegive: (b) => m.act(Q.markFree, +b.dataset.i, 'desistiu'),
       stop: async () => { if (await ctx.confirm('Encerrar agora e revelar todas as identidades?', { ok: 'Encerrar' })) m.act(Q.stop); },
       rematch: () => { const s = m.state; startMatch({ ...setup, mode: s.mode, players: s.players, seconds: s.config.seconds ?? 0, maxQuestions: s.config.maxQuestions ?? 0, rounds: s.config.rounds, passes: s.config.passes ?? -1, hintCost: s.config.hintCost }); },
       newsetup: () => { m.clear(); ctx.rerender(); },

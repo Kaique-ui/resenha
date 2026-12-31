@@ -46,7 +46,7 @@ export function create(ctx, game) {
       ${playerPicker(group, setup.players, { min: 4, max: 30 })}
       <fieldset class="panel stack"><legend>Papéis</legend>
         <div class="row"><span><b>Assassinos</b><br><small class="muted">sugestão para ${n}: ${C.suggestKillers(Math.max(n, 4))}</small></span>
-          <span class="row"><button class="icon" data-act="killers" data-d="-1" aria-label="Menos assassinos">−</button><b class="big" style="font-size:28px;min-width:32px">${setup.killers}</b><button class="icon" data-act="killers" data-d="1" aria-label="Mais assassinos">+</button></span></div>
+          <span class="row"><button class="icon" data-act="killers" data-d="-1" aria-label="Menos assassinos">−</button><b class="bignum" style="font-size:28px;min-width:32px">${setup.killers}</b><button class="icon" data-act="killers" data-d="1" aria-label="Mais assassinos">+</button></span></div>
         ${toggle('anjo', setup.anjo, 'Anjo', 'Protege alguém por noite.')}
         ${setup.anjo ? toggle('anjoSelf', setup.anjoSelf, 'Anjo pode se proteger', '') + toggle('anjoRepeat', setup.anjoRepeat, 'Anjo pode repetir a mesma pessoa em noites seguidas', '') : ''}
         ${toggle('detetive', setup.detetive, 'Detetive', 'Investiga alguém por noite; o narrador responde com um sinal.')}

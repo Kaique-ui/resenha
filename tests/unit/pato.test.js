@@ -204,13 +204,16 @@ test('Quer Apostar?: sem proposta, resolve normalmente; monte vazio leva só a c
 });
 
 test('modo mesa: registra último palpite e permite informar quem contestou', () => {
-  let s = P.choose(start({ mode: 'mesa', modules: { dobrei: true } }), 0); const a = ans(s);
+  assert.throws(() => P.mesa(P.choose(start({ mode: 'mesa', modules: { dobrei: true } }), 0), { bidder: 2, value: 9 }), /Dobrei/);
+  assert.throws(() => P.mesa(P.choose(start(), 0), { bidder: 2, value: 9 }), /modo mesa/);
+  let s = P.choose(start({ mode: 'mesa' }), 0); const a = ans(s);
+  assert.throws(() => P.mesa(s, { bidder: 2, value: 9, previous: 3, previousBidder: -1 }), /inválida/);
   s = P.mesa(s, { bidder: 2, value: a + 1, previous: Math.floor((a + 1) / 2) });
-  assert.equal(s.bids.length, 2); assert.equal(s.bids[1].dobrei, true);
+  assert.equal(s.bids.length, 2);
+  assert.throws(() => P.challenge(s, 'nem', 7), /Escolha quem contestou/);
   assert.throws(() => P.challenge(s, 'nem', 2), /próprio palpite/);
   s = P.challenge(s, 'nem', 1);
   assert.deepEqual(s.collections[2].length, 1); assert.equal(s.starter, 1);
-  assert.deepEqual(s.dobrei, [0, 0, 0]);
 });
 
 test('modo assistido não aceita desafiante fora da vez', () => {

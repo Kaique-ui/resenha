@@ -4,7 +4,10 @@ import { RegraError, shuffle, clone, int } from '../../core/rng.js';
 
 export const SCHEMA = 1;
 export const MODULOS = ['pontos', 'aposta', 'dobrei', 'mosca'];
+export const MAX_BID = 999_999_999_999; // limite prático: sempre existe um palpite maior possível
 const nextIdx = (s, i) => (i + 1) % s.players.length;
+const validIdx = (s, i) => Number.isInteger(i) && i >= 0 && i < s.players.length;
+const checkBid = (v) => { if (!Number.isSafeInteger(v) || v < 0 || v > MAX_BID) throw new RegraError('O palpite precisa ser um número inteiro de 0 a 999.999.999.999.'); };
 
 /**
  * @param {{players:string[], rounds?:number, deckSize?:number, modules?:Record<string,boolean>, mode?:'assistido'|'mesa', starter?:number|null}} config
@@ -29,6 +32,7 @@ export function setup(config, cards, seed) {
   const rng = { seed: seed >>> 0 };
   const deckCards = shuffle(rng, cards).slice(0, deckSize);
   const starter = config.starter ?? int(rng, players.length); // [D1] sorteio do primeiro jogador
+  if (!Number.isInteger(starter) || starter < 0 || starter >= players.length) throw new RegraError('Jogador inicial inválido.');
   const s = {
     schemaVersion: SCHEMA, game: 'pato', rng,
     players, rounds, modules, mode: config.mode === 'mesa' ? 'mesa' : 'assistido',
@@ -71,7 +75,7 @@ function isDouble(s, value) {
 /** Palpite da pessoa da vez (modo assistido). */
 export function bid(state, value) {
   const s = clone(state); need(s, 'bid');
-  if (!Number.isSafeInteger(value) || value < 0) throw new RegraError('O palpite precisa ser um número inteiro (0 ou mais).');
+  checkBid(value);
   const prev = lastBid(s);
   if (prev && value <= prev.value) throw new RegraError(`O palpite precisa ser maior que ${prev.value.toLocaleString('pt-BR')}.`);
   s.bids.push({ player: s.turn, value, dobrei: isDouble(s, value) });
@@ -81,12 +85,16 @@ export function bid(state, value) {
 /** Modo mesa: registra direto o último palpite dito em voz alta (e, opcionalmente, o anterior, para o Dobrei!). */
 export function mesa(state, { bidder, value, previous = null, previousBidder = null }) {
   const s = clone(state); need(s, 'bid');
+  if (s.mode !== 'mesa') throw new RegraError('O registro direto só existe no modo mesa.');
+  if (s.modules.dobrei) throw new RegraError('Com o Dobrei! ligado, registre cada palpite para não perder bônus.');
   if (s.bids.length) throw new RegraError('Já há palpites registrados nesta rodada.');
-  if (!Number.isInteger(bidder) || bidder < 0 || bidder >= s.players.length) throw new RegraError('Escolha quem deu o último palpite.');
-  if (!Number.isSafeInteger(value) || value < 0) throw new RegraError('O palpite precisa ser um número inteiro (0 ou mais).');
+  if (!validIdx(s, bidder)) throw new RegraError('Escolha quem deu o último palpite.');
+  checkBid(value);
   if (previous !== null) {
-    if (!Number.isSafeInteger(previous) || previous < 0 || previous >= value) throw new RegraError('O palpite anterior precisa ser menor que o último.');
+    checkBid(previous);
+    if (previous >= value) throw new RegraError('O palpite anterior precisa ser menor que o último.');
     const pb = previousBidder ?? (bidder - 1 + s.players.length) % s.players.length;
+    if (!validIdx(s, pb)) throw new RegraError('Pessoa do palpite anterior inválida.');
     if (pb === bidder) throw new RegraError('Os dois últimos palpites não podem ser da mesma pessoa.');
     s.bids.push({ player: pb, value: previous, dobrei: false, mesa: true });
   }
@@ -108,6 +116,7 @@ export function challenge(state, type = 'nem', challenger = null) {
   let who = s.turn;
   if (challenger !== null && challenger !== s.turn) {
     if (s.mode !== 'mesa') throw new RegraError('Só a pessoa da vez pode contestar.');
+    if (!validIdx(s, challenger)) throw new RegraError('Escolha quem contestou.');
     who = challenger;
   }
   if (who === last.player) throw new RegraError('Ninguém contesta o próprio palpite.');
@@ -127,6 +136,7 @@ export function offerBet(state, offer) {
 export function answerBet(state, keep) {
   const s = clone(state); need(s, 'bet-choice');
   if (keep) { s.challenge.bet = true; return resolve(s); }
+  if (s.challenge.value >= MAX_BID) throw new RegraError('Não há palpite maior possível: a aposta precisa ser mantida.');
   s.turn = s.challenge.challenger; s.challenge = null; s.mustBid = true; s.phase = 'bid';
   s.history.push({ round: s.round, event: 'aposta-recusada' });
   return s;
@@ -207,5 +217,5 @@ function finish(s, reason) {
 export function checkPartition(s) {
   const all = [...s.monte, ...(s.current ? [s.current] : []), ...s.collections.flat(), ...s.discard];
   const set = new Set(all);
-  return set.size === all.length && set.size === Object.keys(s.cards).length;
+  return set.size === all.length && set.size === Object.keys(s.cards).length && all.every((id) => id in s.cards);
 }

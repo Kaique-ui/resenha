@@ -1,0 +1,10 @@
+Missão 007 concluída na branch `codex/m007-impostor`.
+
+- **600 palavras** — 50 por categoria.
+- **150 pares** do Infiltrado.
+- Validador ampliado conforme o contrato.
+- [Relatório da missão](reports/007-impostor-palavras.md) com contagens e pontos para revisão.
+
+**Validação:** `npm test` passou nos seis testes, e o validador retornou zero erros.
+
+Apenas os três arquivos permitidos foram alterados. Sem commit. A jogabilidade ainda precisa ser avaliada em partida real.

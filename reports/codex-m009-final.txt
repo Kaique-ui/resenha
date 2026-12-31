@@ -1,0 +1,10 @@
+Missão 009 concluída na branch `codex/m009-papeis`.
+
+- [PAPEIS_CIDADE.md](docs/PAPEIS_CIDADE.md) — 60 fichas, tabela-resumo e regras propostas de resolução de conflitos.
+- [Relatório 009](reports/009-papeis-cidade.md) — auditoria dos quatro repositórios, licenças, commits e possibilidades de reutilização.
+
+**Classificação:** 13 família, 26 avançados, 17 experimentais e 4 descartes.
+
+A validação estrutural das 60 fichas passou. O balanceamento permanece pendente de testes.
+
+Somente os dois arquivos permitidos foram criados. Nenhum commit foi tentado.

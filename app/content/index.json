@@ -12,5 +12,11 @@
     "quem-lote-02b.json",
     "quem-lote-02c.json",
     "quem-lote-02d.json"
+  ],
+  "impostor": [
+    "impostor-lote-01.json"
+  ],
+  "mimica": [
+    "mimica-lote-01.json"
   ]
 }

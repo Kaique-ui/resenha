@@ -74,15 +74,88 @@ export function validateQuem(list = packs('quem')) {
   return { errs, total };
 }
 
+export function validateImpostor(list = packs('impostor')) {
+  const categorias = new Set('comidas objetos animais lugares profissoes cotidiano esportes festas natureza transporte brasil fantasia'.split(' '));
+  const errs = [], nomes = new Set(), ids = new Set();
+  const totais = { palavras: 0, pares: 0 };
+  const normalizar = (s) => typeof s === 'string' ? norm(s) : '';
+  for (const { file, data } of list) {
+    for (const campo of ['palavras', 'pares']) {
+      const itens = data?.[campo];
+      if (!Array.isArray(itens)) {
+        errs.push(`${file}: lista ${campo} ausente ou inválida`);
+        continue;
+      }
+      const palavra = campo === 'palavras';
+      for (const item of itens) {
+        const x = item ?? {};
+        const esperado = (palavra ? 'imp-' : 'par-') + String(++totais[campo]).padStart(4, '0');
+        const at = `${file}:${esperado}`;
+        if (x.id !== esperado || ids.has(x.id)) errs.push(`${at}: id inválido ou duplicado`);
+        ids.add(x.id);
+        if (!categorias.has(x.categoria)) errs.push(`${at}: categoria inválida`);
+        if (!FAIXAS.has(x.faixaEtaria)) errs.push(`${at}: faixaEtaria inválida`);
+        if (palavra) {
+          const nome = normalizar(x.palavra);
+          if (!nome || nomes.has(nome)) errs.push(`${at}: palavra vazia ou duplicada`);
+          nomes.add(nome);
+          if (![1, 2, 3].includes(x.dificuldade)) errs.push(`${at}: dificuldade 1-3`);
+          if (x.ambiguidade !== null && !normalizar(x.ambiguidade)) errs.push(`${at}: ambiguidade inválida`);
+        } else {
+          const a = normalizar(x.a), b = normalizar(x.b);
+          if (!a || !b || a === b) errs.push(`${at}: par vazio ou igual`);
+        }
+      }
+    }
+  }
+  return { errs, ...totais };
+}
+
+export function validateMimica(list = packs('mimica')) {
+  const errs = [], ids = new Set(), textos = new Set();
+  const categorias = new Set('acoes animais profissoes objetos situacoes ditados filmes musicas esportes lugares'.split(' '));
+  let total = 0, desafios = 0;
+  for (const { file, data } of list) {
+    if (typeof data?.pacote !== 'string' || !data.pacote.trim() || data.versao !== 1)
+      errs.push(`${file}: pacote ou versão inválida`);
+    for (const campo of ['cartas', 'desafios']) {
+      const carta = campo === 'cartas';
+      if (!Array.isArray(data?.[campo])) { errs.push(`${file}: falta lista de ${campo}`); continue; }
+      for (const [i, item] of data[campo].entries()) {
+        const x = item ?? {}, at = `${file}#${campo}[${i}]`;
+        const formato = carta ? /^mim-\d{4}$/ : /^des-\d{3}$/;
+        if (typeof x.id !== 'string' || !formato.test(x.id) || ids.has(x.id)) errs.push(`${at}: id inválido ou duplicado`);
+        ids.add(x.id);
+        const texto = typeof x.texto === 'string' && norm(x.texto);
+        if (!texto || textos.has(texto)) errs.push(`${at}: texto vazio ou duplicado`);
+        textos.add(texto);
+        const chave = carta ? 'acessibilidade' : 'requer';
+        const opcoes = carta ? ['sentado', 'sem-som-ok', 'uma-mao'] : ['dupla', 'de-pe'];
+        const valores = x[chave];
+        if (!Array.isArray(valores) || valores.some(v => !opcoes.includes(v)) || new Set(valores).size !== valores.length)
+          errs.push(`${at}: valores inválidos em ${chave}`);
+        if (!carta) { desafios++; continue; }
+        total++;
+        if (!categorias.has(x.categoria)) errs.push(`${at}: categoria inválida`);
+        if (!FAIXAS.has(x.faixaEtaria)) errs.push(`${at}: faixaEtaria inválida`);
+        if (![1, 2, 3].includes(x.pontos) || x.pontos !== x.dificuldade)
+          errs.push(`${at}: pontos e dificuldade devem coincidir entre 1 e 3`);
+      }
+    }
+  }
+  return { errs, total, desafios };
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const p = validatePato(), q = validateQuem();
-  for (const e of [...p.errs, ...q.errs]) console.error('✗', e);
-  console.log(`Pato: ${p.cards} cartas (${p.revisadas} revisadas) · Quem Sou Eu: ${q.total} identidades · erros: ${p.errs.length + q.errs.length}`);
+  const p = validatePato(), q = validateQuem(), imp = validateImpostor(), mim = validateMimica();
+  const erros = [...p.errs, ...q.errs, ...imp.errs, ...mim.errs];
+  for (const e of erros) console.error('✗', e);
+  console.log(`Pato: ${p.cards} cartas (${p.revisadas} revisadas) · Quem Sou Eu: ${q.total} identidades · Impostor: ${imp.palavras} palavras e ${imp.pares} pares · Mimicando: ${mim.total} cartas e ${mim.desafios} desafios · erros: ${erros.length}`);
   if (process.argv.includes('--write')) {
     const { writeFileSync } = await import('node:fs');
     const ls = (d) => { try { return readdirSync(join(root, d)).filter((f) => f.endsWith('.json')).sort(); } catch { return []; } };
-    writeFileSync(join(root, 'index.json'), JSON.stringify({ pato: ls('pato'), quem: ls('quem') }, null, 2) + '\n');
+    writeFileSync(join(root, 'index.json'), JSON.stringify(Object.fromEntries(['pato', 'quem', 'impostor', 'mimica'].map((g) => [g, ls(g)])), null, 2) + '\n');
     console.log('content/index.json atualizado');
   }
-  process.exit(p.errs.length + q.errs.length ? 1 : 0);
+  process.exit(erros.length ? 1 : 0);
 }

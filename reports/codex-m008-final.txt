@@ -1,0 +1,12 @@
+Missão 008 concluída na branch `codex/m008-mimica`.
+
+- **600 cartas** originais em 10 categorias, com pelo menos 40 por categoria.
+- **30 desafios** opcionais e seguros.
+- `validateMimica` implementada.
+- [Relatório de pesquisa e validação](reports/008-mimicando.md) concluído.
+
+**Testes:** 6 aprovados, zero erros de validação e 8 casos inválidos rejeitados corretamente.
+
+O manual oficial de Mimicando não foi localizado. As regras sem confirmação estão documentadas no relatório.
+
+Somente os três arquivos permitidos foram alterados. Nenhum commit realizado.

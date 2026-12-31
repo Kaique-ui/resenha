@@ -1,0 +1,10 @@
+A missão 002 está concluída quanto ao conteúdo.
+
+- [40 cartas e 240 perguntas em rascunho](app/content/pato/pato-lote-01.json)
+- [Relatório de fontes e confiança](reports/002-pato-conteudo.md)
+- Validador executado com **zero erros**.
+- Gitleaks executado sem encontrar segredos.
+
+**Commit bloqueado.** O índice Git da worktree está fora da área gravável, e a aprovação para executar `git add` foi rejeitada. Os dois arquivos permanecem criados, sem stage e sem commit.
+
+Nenhum push foi realizado.

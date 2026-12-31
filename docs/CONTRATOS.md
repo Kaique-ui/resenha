@@ -114,3 +114,12 @@ Regras gerais: módulo ES puro em `app/src/games/<id>/engine.js`, sem DOM, sem `
 - Fases: `place` (jogador `s.placing` 0 depois 1) → `handoff` → `aim` → `result` → `handoff` … → `end`.
 - `place(s, ship, r, c, dir 'h'|'v')`, `unplace(s, ship)`, `autoPlace(s)` (do jogador atual, determinístico pela semente), `ready(s)`; `shoot(s, r, c)` (célula nova, dentro do tabuleiro) → resultado `agua|acerto|afundou`; em salva, `shoot` acumula até o número de tiros e `fire(s)` resolve todos; `endTurn(s)` passa a vez (vai para `handoff`). `view(s, p)` exportada: o que o jogador p pode ver (próprio mar completo; mar inimigo só com tiros).
 - Vitória ao afundar toda a frota adversária. Sem empate no clássico; na salva, se ambos afundarem tudo na mesma rodada não acontece (tiros resolvem em sequência por turno).
+
+### 7.3 Noite Única (`noite`) — modo separado do Cidade Dorme+
+Especificação: `docs/PESQUISA_V3.md`, seção "Proposta original para teste com 12 papéis" (fonte única; implementar exatamente, incluindo os 4 casos de aceitação).
+- `setup(players 3–7, comp?: {roleId: q} (padrão = composição cumulativa por tamanho), seed)` → `initial` (imutável: assento→papel e centro A/B/C), `cards` (cópia de trabalho), `phase: 'act'`.
+- `ROLES` (12 ids: cidadao, bobo-da-corte, lobisomem, gemeos, detetive, oraculo, bibliotecario, cartografo, ilusionista, amnesico, vigia, fotografo) com `ordem`, `faccao`, `alvo` (tipo de escolha).
+- 1ª passagem: `actPrompt(s, seat)` (o que perguntar) → `act(s, seat, choice)` registra a escolha (valida alvo; papéis sem escolha confirmam com `null`). Quando todos agiram, o motor resolve as etapas em ordem interna (0→5) e vai para `phase: 'receipt'`.
+- 2ª passagem: `receiptFor(s, seat)` (texto/dados privados do resultado), `confirmReceipt(s, seat)`; depois `phase: 'day'`.
+- `vote(s, votes: {seat: alvo|null})` → aplica a regra de eliminação e resultado; `phase: 'end'` com `{ eliminated, winners: 'cidade'|'lobos'|null, boboWins, finalCards, swaps }`.
+- Puro, serializável, RNG do projeto. Retomar não reaplica trocas.

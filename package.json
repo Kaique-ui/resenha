@@ -1,0 +1,14 @@
+{
+  "name": "resenha",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Resenha! — caixa de jogos presenciais para a família (PWA estático, local-first).",
+  "scripts": {
+    "test": "node --test tests/unit/ && node scripts/validate-content.mjs",
+    "content": "node scripts/validate-content.mjs",
+    "serve": "node scripts/serve.mjs",
+    "e2e": "playwright test"
+  },
+  "license": "UNLICENSED"
+}

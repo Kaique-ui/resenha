@@ -1,0 +1,1625 @@
+{
+  "pacote": "quem-lote-01c",
+  "versao": 1,
+  "identidades": [
+    {
+      "id": "quem-0201",
+      "nome": "Professor",
+      "aliases": [
+        "Professora"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Ensina uma turma.",
+      "pistas": [
+        "Prepara atividades.",
+        "Pode usar um quadro.",
+        "Explica a matéria e corrige provas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0202",
+      "nome": "Bombeiro",
+      "aliases": [
+        "Bombeira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Combate incêndios e faz resgates.",
+      "pistas": [
+        "Atende emergências.",
+        "Pode subir em escadas enormes.",
+        "Usa uma mangueira contra as chamas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0203",
+      "nome": "Médica",
+      "aliases": [
+        "Médico"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Diagnostica e trata doenças.",
+      "pistas": [
+        "Atende pessoas.",
+        "Pergunta onde dói.",
+        "Pode ouvir o coração e receitar remédios."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0204",
+      "nome": "Dentista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Cuida da saúde da boca.",
+      "pistas": [
+        "Usa luvas.",
+        "Pede para abrir bem a boca.",
+        "Trata cáries nos dentes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0205",
+      "nome": "Veterinário",
+      "aliases": [
+        "Veterinária"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Cuida da saúde dos animais.",
+      "pistas": [
+        "Pode usar jaleco.",
+        "Atende pacientes que não falam.",
+        "Vacina cães e gatos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0206",
+      "nome": "Padeiro",
+      "aliases": [
+        "Padeira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Prepara pães.",
+      "pistas": [
+        "Costuma acordar cedo.",
+        "Sova massa com farinha e fermento.",
+        "Tira fornadas de pão francês."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0207",
+      "nome": "Cozinheira",
+      "aliases": [
+        "Cozinheiro"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Prepara refeições.",
+      "pistas": [
+        "Trabalha de avental.",
+        "Combina temperos.",
+        "Comanda várias panelas no fogão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0208",
+      "nome": "Motorista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Conduz veículos.",
+      "pistas": [
+        "Trabalha sentado.",
+        "Precisa conhecer as placas de trânsito.",
+        "Pode levar passageiros ao volante de um ônibus."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0209",
+      "nome": "Carteiro",
+      "aliases": [
+        "Carteira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Entrega correspondência.",
+      "pistas": [
+        "Percorre muitos bairros.",
+        "Confere endereços nos envelopes.",
+        "Leva cartas dos Correios até sua casa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui, carteira é a profissional que entrega cartas."
+    },
+    {
+      "id": "quem-0210",
+      "nome": "Palhaço",
+      "aliases": [
+        "Palhaça"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Artista que faz rir.",
+      "pistas": [
+        "Trabalha com plateia.",
+        "Pode fazer trapalhadas no circo.",
+        "Costuma usar um nariz vermelho de bolinha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0211",
+      "nome": "Cantora",
+      "aliases": [
+        "Cantor"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Interpreta músicas com a voz.",
+      "pistas": [
+        "Pode subir ao palco.",
+        "Ensaia com uma banda.",
+        "Solta a voz no refrão ao microfone."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0212",
+      "nome": "Jogador de futebol",
+      "aliases": [
+        "Jogadora de futebol",
+        "Futebolista"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Disputa partidas no campo.",
+      "pistas": [
+        "Treina em equipe.",
+        "Usa chuteiras.",
+        "Pode marcar gol de cabeça ou de bicicleta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0213",
+      "nome": "Astronauta",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Viaja pelo espaço.",
+      "pistas": [
+        "Passa por muito treinamento.",
+        "Pode flutuar no trabalho.",
+        "Viaja de foguete para fora da Terra."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0214",
+      "nome": "Cabeleireiro",
+      "aliases": [
+        "Cabeleireira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Corta e penteia cabelos.",
+      "pistas": [
+        "Atende diante de um espelho.",
+        "Usa pente e tesoura.",
+        "Faz escova e corta a franja no salão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0215",
+      "nome": "Pescador",
+      "aliases": [
+        "Pescadora"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Captura peixes.",
+      "pistas": [
+        "Precisa de paciência.",
+        "Pode trabalhar num barco.",
+        "Lança redes ou usa isca e anzol."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0216",
+      "nome": "Costureira",
+      "aliases": [
+        "Costureiro"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Confecciona e ajusta roupas.",
+      "pistas": [
+        "Tira medidas.",
+        "Usa linhas de várias cores.",
+        "Faz bainhas e prega botões."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0217",
+      "nome": "Pedreiro",
+      "aliases": [
+        "Pedreira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Constrói paredes e outras estruturas.",
+      "pistas": [
+        "Trabalha em obras.",
+        "Usa areia e cimento.",
+        "Assenta tijolos com argamassa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Pedreira aqui designa a profissional da construção."
+    },
+    {
+      "id": "quem-0218",
+      "nome": "Eletricista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Instala e repara circuitos elétricos.",
+      "pistas": [
+        "Pode trabalhar em casas.",
+        "Lida com fios.",
+        "Instala tomadas e disjuntores."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0219",
+      "nome": "Encanador",
+      "aliases": [
+        "Encanadora",
+        "Bombeiro hidráulico"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Conserta tubulações.",
+      "pistas": [
+        "Faz reparos domésticos.",
+        "Pode trabalhar debaixo da pia.",
+        "Resolve vazamentos nos canos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0220",
+      "nome": "Mecânica",
+      "aliases": [
+        "Mecânico"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Conserta veículos.",
+      "pistas": [
+        "Usa ferramentas.",
+        "Pode sujar as mãos de graxa.",
+        "Abre o capô para consertar o motor."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0221",
+      "nome": "Jardineiro",
+      "aliases": [
+        "Jardineira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Cuida de jardins.",
+      "pistas": [
+        "Trabalha ao ar livre.",
+        "Usa regador e tesoura.",
+        "Poda arbustos e cuida dos canteiros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0222",
+      "nome": "Agricultora",
+      "aliases": [
+        "Agricultor",
+        "Lavrador",
+        "Lavradora"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Cultiva a terra.",
+      "pistas": [
+        "Depende das chuvas.",
+        "Pode dirigir um trator.",
+        "Prepara a terra para plantar e colher."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0223",
+      "nome": "Fotógrafa",
+      "aliases": [
+        "Fotógrafo"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Registra imagens com uma câmera.",
+      "pistas": [
+        "Pode trabalhar em festas.",
+        "Escolhe a luz e o enquadramento.",
+        "Pede um sorriso antes do clique."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0224",
+      "nome": "Atriz",
+      "aliases": [
+        "Ator"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Interpreta personagens.",
+      "pistas": [
+        "Participa de ensaios.",
+        "Decora falas.",
+        "Representa um papel em novelas ou no teatro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0225",
+      "nome": "Bailarina",
+      "aliases": [
+        "Bailarino"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Dança balé.",
+      "pistas": [
+        "Treina com música.",
+        "Faz giros e saltos no palco.",
+        "Pode dançar na ponta das sapatilhas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0226",
+      "nome": "Mágico",
+      "aliases": [
+        "Mágica",
+        "Ilusionista"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Apresenta truques de ilusão.",
+      "pistas": [
+        "Surpreende a plateia.",
+        "Faz objetos sumirem.",
+        "Pode tirar um coelho da cartola."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0227",
+      "nome": "Pirata",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Saqueador dos mares.",
+      "pistas": [
+        "Aparece em aventuras.",
+        "Navega em busca de tesouros.",
+        "Nos contos, ataca navios sob uma bandeira de caveira."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0228",
+      "nome": "Piloto de avião",
+      "aliases": [
+        "Pilota de avião",
+        "Aviador",
+        "Aviadora"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Comanda aeronaves.",
+      "pistas": [
+        "Viaja a trabalho.",
+        "Conversa com a torre de controle.",
+        "Faz decolagens e pousos na pista."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0229",
+      "nome": "Garçom",
+      "aliases": [
+        "Garçonete",
+        "Garção"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Serve clientes à mesa.",
+      "pistas": [
+        "Passa muito tempo de pé.",
+        "Equilibra uma bandeja.",
+        "Anota os pedidos e traz a conta no restaurante."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0230",
+      "nome": "Confeiteira",
+      "aliases": [
+        "Confeiteiro"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Prepara bolos e doces.",
+      "pistas": [
+        "Trabalha com receitas.",
+        "Usa chocolate e açúcar.",
+        "Decora bolos de festa com glacê."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0231",
+      "nome": "Bibliotecária",
+      "aliases": [
+        "Bibliotecário"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Organiza acervos e orienta leitores.",
+      "pistas": [
+        "Trabalha entre estantes.",
+        "Conhece sistemas de classificação.",
+        "Ajuda a localizar livros para empréstimo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0232",
+      "nome": "Jornalista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Apura e comunica notícias.",
+      "pistas": [
+        "Faz muitas perguntas.",
+        "Confere informações com fontes.",
+        "Pode entrevistar pessoas para o telejornal."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0233",
+      "nome": "Enfermeiro",
+      "aliases": [
+        "Enfermeira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Planeja e presta cuidados de enfermagem.",
+      "pistas": [
+        "Pode trabalhar em plantões.",
+        "Acompanha pacientes internados.",
+        "Faz curativos e supervisiona técnicos no hospital."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A função inclui coordenar o trabalho dos técnicos de enfermagem."
+    },
+    {
+      "id": "quem-0234",
+      "nome": "Arquiteta",
+      "aliases": [
+        "Arquiteto"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Projeta espaços e edifícios.",
+      "pistas": [
+        "Trabalha com medidas.",
+        "Desenha plantas em escala.",
+        "Projeta a fachada e a divisão dos cômodos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0235",
+      "nome": "Apicultor",
+      "aliases": [
+        "Apicultora"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Cria abelhas.",
+      "pistas": [
+        "Usa roupa de proteção.",
+        "Trabalha perto de muitos insetos.",
+        "Cuida de colmeias para colher mel."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0236",
+      "nome": "Maestro",
+      "aliases": [
+        "Maestrina",
+        "Regente"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Dirige um conjunto musical.",
+      "pistas": [
+        "Orienta um grupo.",
+        "Lê partituras.",
+        "Conduz a orquestra com uma batuta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0237",
+      "nome": "Marceneiro",
+      "aliases": [
+        "Marceneira"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Fabrica móveis de madeira.",
+      "pistas": [
+        "Trabalha numa oficina.",
+        "Usa lixa e serrote.",
+        "Monta armários de madeira sob medida."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "O foco são móveis, enquanto o carpinteiro também trabalha em estruturas de obras."
+    },
+    {
+      "id": "quem-0238",
+      "nome": "Ourives",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Produz e repara joias de metais preciosos.",
+      "pistas": [
+        "Faz trabalhos delicados.",
+        "Molda metais preciosos.",
+        "Pode soldar um cordão de ouro e ajustar alianças."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0239",
+      "nome": "Arqueóloga",
+      "aliases": [
+        "Arqueólogo"
+      ],
+      "categoria": "profissoes",
+      "descricao": "Estuda sociedades por seus vestígios materiais.",
+      "pistas": [
+        "Pesquisa o passado.",
+        "Participa de escavações.",
+        "Estuda potes e ferramentas de povos antigos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "A pista trata da história humana, não da pesquisa de fósseis de dinossauros."
+    },
+    {
+      "id": "quem-0240",
+      "nome": "Meteorologista",
+      "aliases": [],
+      "categoria": "profissoes",
+      "descricao": "Estuda a atmosfera.",
+      "pistas": [
+        "Analisa dados.",
+        "Observa nuvens por satélite.",
+        "Prevê chuva e temperatura para amanhã."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0241",
+      "nome": "Escola",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Lugar de aprender em turma.",
+      "pistas": [
+        "Tem horário de entrada.",
+        "O recreio anima o pátio.",
+        "Tem salas de aula e professores."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0242",
+      "nome": "Hospital",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Local de atendimento e internação.",
+      "pistas": [
+        "Funciona de madrugada.",
+        "Recebe ambulâncias.",
+        "Tem leitos para internar pacientes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0243",
+      "nome": "Praia",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Faixa de areia à beira da água.",
+      "pistas": [
+        "Muita gente vai de férias.",
+        "É comum levar guarda-sol.",
+        "Dá para fazer castelos de areia junto às ondas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0244",
+      "nome": "Cinema",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Local de exibição de filmes.",
+      "pistas": [
+        "Costuma cobrar ingresso.",
+        "A sala escurece e a pipoca aparece.",
+        "Exibe filmes numa tela gigante."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0245",
+      "nome": "Supermercado",
+      "aliases": [
+        "Mercado"
+      ],
+      "categoria": "lugares",
+      "descricao": "Loja de alimentos e produtos domésticos.",
+      "pistas": [
+        "É bom levar uma lista.",
+        "Tem corredores e caixas.",
+        "Dá para encher o carrinho com arroz, sabão e frutas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0246",
+      "nome": "Zoológico",
+      "aliases": [
+        "Zoo"
+      ],
+      "categoria": "lugares",
+      "descricao": "Local de visitação de animais.",
+      "pistas": [
+        "Recebe passeios de turmas.",
+        "Tem recintos que imitam ambientes naturais.",
+        "Pode ter girafas e leões para o público observar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0247",
+      "nome": "Circo",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Espaço de espetáculos no picadeiro.",
+      "pistas": [
+        "Pode viajar de cidade em cidade.",
+        "O público entra debaixo de uma lona.",
+        "Tem palhaços e acrobatas no picadeiro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0248",
+      "nome": "Padaria",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Comércio de pães.",
+      "pistas": [
+        "Abre bem cedo.",
+        "Tem cheiro bom vindo do forno.",
+        "Vende pão francês quentinho no balcão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0249",
+      "nome": "Farmácia",
+      "aliases": [
+        "Drogaria"
+      ],
+      "categoria": "lugares",
+      "descricao": "Estabelecimento que vende medicamentos.",
+      "pistas": [
+        "Tem balcão e prateleiras.",
+        "Às vezes exige uma receita.",
+        "Vende remédios em caixas e frascos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0250",
+      "nome": "Biblioteca",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Espaço de leitura e empréstimo de livros.",
+      "pistas": [
+        "Costuma ser silencioso.",
+        "Tem mesas entre estantes.",
+        "Você pode pegar livros emprestados."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0251",
+      "nome": "Aeroporto",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Local de chegada e partida de aviões.",
+      "pistas": [
+        "Muita gente leva malas.",
+        "Tem portões de embarque.",
+        "Os aviões decolam e pousam ali."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0252",
+      "nome": "Fazenda",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Propriedade rural de produção.",
+      "pistas": [
+        "Fica longe do centro urbano.",
+        "Pode ter pasto e galinheiro.",
+        "É uma propriedade no campo com lavouras ou criação de gado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Pode ser confundida com sítio ou chácara, em geral menores."
+    },
+    {
+      "id": "quem-0253",
+      "nome": "Parque de diversões",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Lugar de brinquedos e atrações.",
+      "pistas": [
+        "Atrai famílias nos fins de semana.",
+        "Pode ter filas para os brinquedos.",
+        "Tem atrações como roda-gigante e montanha-russa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0254",
+      "nome": "Estádio de futebol",
+      "aliases": [
+        "Estádio"
+      ],
+      "categoria": "lugares",
+      "descricao": "Arena de partidas de futebol.",
+      "pistas": [
+        "Reúne multidões.",
+        "Tem arquibancadas e placar.",
+        "A torcida comemora os gols ao redor do gramado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0255",
+      "nome": "Restaurante",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Estabelecimento que serve refeições.",
+      "pistas": [
+        "Recebe grupos de amigos.",
+        "Tem mesas e cardápio.",
+        "Pode servir almoço por quilo ou à la carte."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0256",
+      "nome": "Brasil",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País sul-americano de língua portuguesa.",
+      "pistas": [
+        "Tem litoral no Atlântico.",
+        "A bandeira tem um losango amarelo.",
+        "É o país do Rio de Janeiro e de São Paulo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0257",
+      "nome": "Rio de Janeiro",
+      "aliases": [
+        "Rio",
+        "Cidade Maravilhosa"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital fluminense.",
+      "pistas": [
+        "É uma cidade litorânea.",
+        "Tem o Pão de Açúcar.",
+        "Copacabana e Ipanema são bairros dessa capital."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A resposta é a cidade, que também dá nome ao estado."
+    },
+    {
+      "id": "quem-0258",
+      "nome": "São Paulo",
+      "aliases": [
+        "Sampa"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital paulista.",
+      "pistas": [
+        "É uma grande cidade brasileira.",
+        "Tem o Parque Ibirapuera.",
+        "A Avenida Paulista fica nessa capital."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A cidade tem o mesmo nome do estado."
+    },
+    {
+      "id": "quem-0259",
+      "nome": "Brasília",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital federal do Brasil.",
+      "pistas": [
+        "É uma cidade planejada.",
+        "Seu Plano Piloto lembra um avião.",
+        "Abriga o Congresso Nacional no Distrito Federal."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0260",
+      "nome": "Salvador",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital baiana.",
+      "pistas": [
+        "Fica no litoral nordestino.",
+        "Tem o Elevador Lacerda.",
+        "O Pelourinho fica nessa capital da Bahia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0261",
+      "nome": "Recife",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital pernambucana.",
+      "pistas": [
+        "É uma cidade cheia de pontes.",
+        "O frevo toma as ruas no carnaval.",
+        "É a capital de Pernambuco, vizinha de Olinda."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0262",
+      "nome": "Manaus",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital amazonense.",
+      "pistas": [
+        "É uma cidade da Região Norte.",
+        "Fica às margens do Rio Negro.",
+        "Abriga o Teatro Amazonas e é a capital do estado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0263",
+      "nome": "Belo Horizonte",
+      "aliases": [
+        "BH",
+        "Beagá"
+      ],
+      "categoria": "lugares",
+      "descricao": "Capital mineira.",
+      "pistas": [
+        "É uma cidade sem praia de mar.",
+        "Tem a Lagoa da Pampulha.",
+        "É a capital de Minas Gerais."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0264",
+      "nome": "Curitiba",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Capital paranaense.",
+      "pistas": [
+        "Fica no Sul do Brasil.",
+        "Tem ônibus que param em estações em forma de tubo.",
+        "É a capital do Paraná."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0265",
+      "nome": "Ouro Preto",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Cidade histórica mineira.",
+      "pistas": [
+        "Tem ladeiras de pedra.",
+        "Ficou famosa pela mineração em Minas Gerais.",
+        "Já se chamou Vila Rica."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0266",
+      "nome": "Olinda",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Cidade pernambucana das ladeiras e bonecos gigantes.",
+      "pistas": [
+        "Fica no Nordeste.",
+        "Tem um centro histórico com muitas ladeiras.",
+        "Seus bonecos gigantes desfilam no carnaval nas ladeiras perto de Recife."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0267",
+      "nome": "Argentina",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País sul-americano com capital em Buenos Aires.",
+      "pistas": [
+        "Faz fronteira com o Brasil.",
+        "É famoso pelo tango.",
+        "Sua capital é Buenos Aires."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0268",
+      "nome": "Portugal",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País europeu com capital em Lisboa.",
+      "pistas": [
+        "Tem praias no Atlântico.",
+        "É famoso pelos pastéis de nata.",
+        "É o país de Lisboa e do Porto."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0269",
+      "nome": "Itália",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País europeu em forma de bota.",
+      "pistas": [
+        "Fica na Europa.",
+        "É famoso por massas e pizzas.",
+        "Parece uma bota no mapa e tem Roma como capital."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0270",
+      "nome": "Japão",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País asiático com capital em Tóquio.",
+      "pistas": [
+        "É formado por ilhas.",
+        "Tem cerejeiras famosas e trens-bala.",
+        "Sua bandeira é branca com um círculo vermelho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0271",
+      "nome": "Egito",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País africano atravessado pelo Nilo.",
+      "pistas": [
+        "Tem grandes áreas de deserto.",
+        "Foi governado por faraós.",
+        "É o país das pirâmides de Gizé."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0272",
+      "nome": "Austrália",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País da Oceania conhecido pelos cangurus.",
+      "pistas": [
+        "Fica no hemisfério sul.",
+        "Tem uma famosa casa de ópera em Sydney.",
+        "É o país dos cangurus e coalas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0273",
+      "nome": "França",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País europeu com capital em Paris.",
+      "pistas": [
+        "Recebe muitos turistas.",
+        "É famoso por queijos e croissants.",
+        "Sua capital é Paris."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0274",
+      "nome": "China",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País asiático com capital em Pequim.",
+      "pistas": [
+        "Fica na Ásia.",
+        "É a terra dos pandas gigantes.",
+        "É o país da Grande Muralha e de Pequim."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A pista indica o país onde fica o monumento."
+    },
+    {
+      "id": "quem-0275",
+      "nome": "México",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "País norte-americano conhecido pelos tacos.",
+      "pistas": [
+        "Tem praias no Caribe.",
+        "Celebra o Dia dos Mortos.",
+        "É o país dos tacos ao sul dos Estados Unidos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0276",
+      "nome": "Cristo Redentor",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Estátua no alto do Corcovado.",
+      "pistas": [
+        "Fica num lugar alto.",
+        "Olha para a cidade do Rio de Janeiro.",
+        "É a estátua de braços abertos no Corcovado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0277",
+      "nome": "Torre Eiffel",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Monumento metálico de Paris.",
+      "pistas": [
+        "É um ponto turístico europeu.",
+        "Tem uma estrutura de ferro.",
+        "Fica em Paris e parece um A gigante."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0278",
+      "nome": "Estátua da Liberdade",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Monumento de Nova York com uma tocha.",
+      "pistas": [
+        "Fica numa ilha.",
+        "Recebe quem chega a Nova York pelo mar.",
+        "É uma mulher de coroa com uma tocha erguida."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0279",
+      "nome": "Coliseu",
+      "aliases": [
+        "Colosseum"
+      ],
+      "categoria": "lugares",
+      "descricao": "Anfiteatro da Roma Antiga.",
+      "pistas": [
+        "É uma construção antiga.",
+        "Tem fileiras de arcos em volta da arena.",
+        "Recebia lutas de gladiadores em Roma."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0280",
+      "nome": "Cataratas do Iguaçu",
+      "aliases": [
+        "Cataratas de Iguaçu"
+      ],
+      "categoria": "lugares",
+      "descricao": "Conjunto de quedas na fronteira entre Brasil e Argentina.",
+      "pistas": [
+        "O passeio pode molhar a roupa.",
+        "São muitas quedas de água.",
+        "Ficam entre o Paraná e a Argentina e incluem a Garganta do Diabo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0281",
+      "nome": "Monte Everest",
+      "aliases": [
+        "Everest"
+      ],
+      "categoria": "lugares",
+      "descricao": "Montanha mais alta acima do nível do mar.",
+      "pistas": [
+        "É um destino de aventura.",
+        "Seu pico fica no Himalaia.",
+        "Tem o cume mais alto do mundo acima do nível do mar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0282",
+      "nome": "Deserto do Saara",
+      "aliases": [
+        "Saara"
+      ],
+      "categoria": "lugares",
+      "descricao": "Imensa região árida do norte africano.",
+      "pistas": [
+        "Ocupa partes de vários países.",
+        "Tem dunas e oásis.",
+        "É a enorme região seca que atravessa o norte da África."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0283",
+      "nome": "Floresta Amazônica",
+      "aliases": [
+        "Amazônia"
+      ],
+      "categoria": "lugares",
+      "descricao": "Grande floresta tropical da América do Sul.",
+      "pistas": [
+        "Abriga enorme variedade de vida.",
+        "Tem árvores altas e rios muito largos.",
+        "É a mata tropical do Norte do Brasil por onde passa o Rio Amazonas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A região é mais ampla que a mata em si."
+    },
+    {
+      "id": "quem-0284",
+      "nome": "Pantanal",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Planície inundável do Centro-Oeste.",
+      "pistas": [
+        "Atrai observadores de animais.",
+        "Passa por épocas de cheia e seca.",
+        "É a planície alagável de Mato Grosso e Mato Grosso do Sul famosa pelos tuiuiús."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0285",
+      "nome": "Machu Picchu",
+      "aliases": [],
+      "categoria": "lugares",
+      "descricao": "Cidade inca nas montanhas do Peru.",
+      "pistas": [
+        "É um sítio histórico.",
+        "Tem terraços de pedra nos Andes.",
+        "É a famosa cidade inca no alto das montanhas do Peru."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0286",
+      "nome": "Saci",
+      "aliases": [
+        "Saci-Pererê"
+      ],
+      "categoria": "personagens",
+      "descricao": "Menino travesso de uma perna só.",
+      "pistas": [
+        "Adora fazer travessuras.",
+        "Viaja em redemoinhos.",
+        "Usa gorro vermelho e pula numa perna só."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0287",
+      "nome": "Curupira",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Guardião da mata de pés virados.",
+      "pistas": [
+        "Vive entre as árvores.",
+        "Engana caçadores com suas pegadas.",
+        "Tem cabelos de fogo e pés virados para trás."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Os pés invertidos ajudam a distinguir da Caipora."
+    },
+    {
+      "id": "quem-0288",
+      "nome": "Iara",
+      "aliases": [
+        "Uiara",
+        "Mãe-d'água"
+      ],
+      "categoria": "personagens",
+      "descricao": "Sereia dos rios brasileiros.",
+      "pistas": [
+        "Aparece em histórias da Amazônia.",
+        "Encanta pessoas com sua voz.",
+        "É uma sereia de água doce que canta no rio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0289",
+      "nome": "Boto-cor-de-rosa",
+      "aliases": [
+        "Boto",
+        "Boto-rosa"
+      ],
+      "categoria": "personagens",
+      "descricao": "Encantado que vai às festas em forma humana.",
+      "pistas": [
+        "Vem das águas da Amazônia.",
+        "Vai a festas de branco e de chapéu.",
+        "Ao voltar ao rio, assume a forma de um golfinho rosado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Vale a figura da lenda, não apenas o animal."
+    },
+    {
+      "id": "quem-0290",
+      "nome": "Boitatá",
+      "aliases": [
+        "Boi-tatá"
+      ],
+      "categoria": "personagens",
+      "descricao": "Serpente de fogo protetora da mata.",
+      "pistas": [
+        "Protege a natureza.",
+        "Brilha na escuridão.",
+        "É uma cobra de fogo que enfrenta quem incendeia a mata."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0291",
+      "nome": "Mula sem cabeça",
+      "aliases": [
+        "Mula-sem-cabeça"
+      ],
+      "categoria": "personagens",
+      "descricao": "Assombração que galopa soltando fogo.",
+      "pistas": [
+        "Aparece em noites de assombração.",
+        "Faz barulho de cascos ao galopar.",
+        "No lugar do rosto, saem chamas do pescoço."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0292",
+      "nome": "Cuca",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Bruxa das cantigas de ninar.",
+      "pistas": [
+        "Aparece em histórias para crianças.",
+        "É temida por quem demora a dormir.",
+        "É a bruxa que pode vir pegar o bebê nas cantigas de ninar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "A referência é a cantiga popular."
+    },
+    {
+      "id": "quem-0293",
+      "nome": "Lobisomem",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Pessoa que vira fera em noites de lua cheia.",
+      "pistas": [
+        "Guarda um segredo durante o dia.",
+        "Muda de forma em noites de lua cheia.",
+        "É gente que vira lobo e sai uivando."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0294",
+      "nome": "Caipora",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Protetora dos bichos que cavalga um porco-do-mato.",
+      "pistas": [
+        "Vive na floresta.",
+        "Atrapalha a caça.",
+        "Em muitas histórias, anda montada num porco-do-mato."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Pode lembrar o Curupira, mas a pista destaca a montaria."
+    },
+    {
+      "id": "quem-0295",
+      "nome": "Negrinho do Pastoreio",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Menino da lenda gaúcha que ajuda a achar objetos.",
+      "pistas": [
+        "Sua história vem do Sul.",
+        "Cuidava de cavalos nas fazendas.",
+        "Na tradição gaúcha, acendem uma vela para ele ajudar a achar coisas perdidas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0296",
+      "nome": "Vitória-régia",
+      "aliases": [
+        "Naiá"
+      ],
+      "categoria": "personagens",
+      "descricao": "Jovem que vira planta aquática na lenda amazônica.",
+      "pistas": [
+        "Sonhava com o céu.",
+        "Seguiu o reflexo da Lua na água.",
+        "Virou uma planta de folhas redondas gigantes que flutuam no rio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Aceita-se o nome da jovem ou o da planta em que se transforma."
+    },
+    {
+      "id": "quem-0297",
+      "nome": "Cobra Grande",
+      "aliases": [
+        "Boiúna",
+        "Cobra-Grande"
+      ],
+      "categoria": "personagens",
+      "descricao": "Serpente gigantesca das águas amazônicas.",
+      "pistas": [
+        "Vive nas profundezas.",
+        "É temida por quem navega na Amazônia.",
+        "É uma serpente tão enorme que pode virar embarcações."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Diferente do Boitatá, está ligada às águas."
+    },
+    {
+      "id": "quem-0298",
+      "nome": "Mapinguari",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Gigante peludo das lendas da Amazônia.",
+      "pistas": [
+        "Habita a mata fechada.",
+        "É um gigante peludo de cheiro forte.",
+        "Em algumas versões amazônicas, tem uma boca na barriga."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0299",
+      "nome": "Uirapuru",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Pássaro encantado de canto especial.",
+      "pistas": [
+        "Sua lenda vem da Amazônia.",
+        "É uma ave de canto encantador.",
+        "Dizem que todos os outros pássaros se calam para ouvir sua canção."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0300",
+      "nome": "Boi-bumbá",
+      "aliases": [
+        "Bumba meu boi",
+        "Bumba-meu-boi"
+      ],
+      "categoria": "personagens",
+      "descricao": "Animal que volta à vida no festejo popular.",
+      "pistas": [
+        "É o centro de uma festa popular.",
+        "Na história de Pai Francisco e Catirina, morre e volta à vida.",
+        "Em Parintins, tem chifres e aparece como Garantido ou Caprichoso."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A resposta é o personagem central do folguedo."
+    }
+  ]
+}

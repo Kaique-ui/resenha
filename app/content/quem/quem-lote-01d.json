@@ -1,0 +1,1695 @@
+{
+  "pacote": "quem-lote-01d",
+  "versao": 1,
+  "identidades": [
+    {
+      "id": "quem-0301",
+      "nome": "Cinderela",
+      "aliases": [
+        "Gata Borralheira",
+        "A Gata Borralheira"
+      ],
+      "categoria": "personagens",
+      "descricao": "Jovem que perde um sapatinho no baile.",
+      "pistas": [
+        "Mora com a madrasta.",
+        "Precisa voltar antes da meia-noite.",
+        "O príncipe procura a dona de um sapatinho de cristal."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0302",
+      "nome": "Chapeuzinho Vermelho",
+      "aliases": [
+        "Capuchinho Vermelho"
+      ],
+      "categoria": "personagens",
+      "descricao": "Menina que leva comida à avó.",
+      "pistas": [
+        "Atravessa a floresta.",
+        "Carrega uma cesta.",
+        "Estranha o tamanho dos dentes da suposta vovó."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0303",
+      "nome": "Branca de Neve",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Princesa acolhida por sete anões.",
+      "pistas": [
+        "É alvo da inveja de uma rainha.",
+        "Encontra sete caminhas numa casa.",
+        "Come uma maçã envenenada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0304",
+      "nome": "Rapunzel",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Moça de tranças compridas presa numa torre.",
+      "pistas": [
+        "Vive longe de todos.",
+        "Sua morada não tem escada.",
+        "Solta o cabelo pela janela para alguém subir."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0305",
+      "nome": "Bela Adormecida",
+      "aliases": [
+        "A Bela Adormecida"
+      ],
+      "categoria": "personagens",
+      "descricao": "Princesa que dorme por cem anos.",
+      "pistas": [
+        "Recebe uma maldição.",
+        "Fere o dedo num fuso.",
+        "Passa um século dormindo no castelo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0306",
+      "nome": "Pinóquio",
+      "aliases": [
+        "Pinocchio"
+      ],
+      "categoria": "personagens",
+      "descricao": "Boneco de madeira criado por Gepeto.",
+      "pistas": [
+        "Sonha em ser um menino de verdade.",
+        "Seu pai trabalha com madeira.",
+        "Seu nariz cresce quando conta mentiras."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0307",
+      "nome": "Gato de Botas",
+      "aliases": [
+        "O Gato de Botas"
+      ],
+      "categoria": "personagens",
+      "descricao": "Felino esperto que faz fortuna para o dono.",
+      "pistas": [
+        "É a herança de um filho de moleiro.",
+        "Apresenta o dono como marquês de Carabás.",
+        "Usa calçados de cano alto nas patas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0308",
+      "nome": "Patinho Feio",
+      "aliases": [
+        "O Patinho Feio"
+      ],
+      "categoria": "personagens",
+      "descricao": "Filhote de cisne criado entre patos.",
+      "pistas": [
+        "Nasce de um ovo.",
+        "Sofre por ser diferente dos irmãos.",
+        "Descobre na água que é um belo cisne."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0309",
+      "nome": "Pequena Sereia",
+      "aliases": [
+        "A Pequena Sereia"
+      ],
+      "categoria": "personagens",
+      "descricao": "Jovem do conto de Andersen que deseja viver em terra.",
+      "pistas": [
+        "Seu pai é um rei.",
+        "Salva um príncipe de um naufrágio.",
+        "Entrega a voz para trocar a cauda por pernas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0310",
+      "nome": "João do Pé de Feijão",
+      "aliases": [
+        "João e o Pé de Feijão",
+        "João"
+      ],
+      "categoria": "personagens",
+      "descricao": "Menino que sobe até o reino de um gigante.",
+      "pistas": [
+        "Sai de casa para vender uma vaca.",
+        "Volta com grãos mágicos.",
+        "Escala uma planta que chega às nuvens."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "É o menino da troca da vaca, não o irmão de Maria."
+    },
+    {
+      "id": "quem-0311",
+      "nome": "Aladim",
+      "aliases": [
+        "Aladdin"
+      ],
+      "categoria": "personagens",
+      "descricao": "Rapaz que encontra uma lâmpada mágica.",
+      "pistas": [
+        "É um jovem de origem humilde.",
+        "Entra numa caverna em busca de um tesouro.",
+        "Consegue a ajuda de um gênio ao esfregar uma lâmpada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O rapaz é o dono da lâmpada, não o gênio."
+    },
+    {
+      "id": "quem-0312",
+      "nome": "Ali Babá",
+      "aliases": [
+        "Ali Baba e os Quarenta Ladrões"
+      ],
+      "categoria": "personagens",
+      "descricao": "Lenhador que descobre o segredo de quarenta ladrões.",
+      "pistas": [
+        "Trabalha cortando madeira.",
+        "Espia um bando esconder um tesouro.",
+        "Repete “Abre-te, sésamo!” para entrar na caverna."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0313",
+      "nome": "Papai Noel",
+      "aliases": [
+        "Bom Velhinho"
+      ],
+      "categoria": "personagens",
+      "descricao": "Figura natalina que distribui presentes.",
+      "pistas": [
+        "Recebe muitas cartas.",
+        "Viaja de trenó puxado por renas.",
+        "Deixa presentes na noite de Natal."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0314",
+      "nome": "Coelhinho da Páscoa",
+      "aliases": [
+        "Coelho da Páscoa"
+      ],
+      "categoria": "personagens",
+      "descricao": "Visitante de orelhas compridas da tradição pascal.",
+      "pistas": [
+        "Costuma deixar surpresas escondidas.",
+        "Tem orelhas longas e anda aos saltos.",
+        "Entrega ovos de chocolate."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0315",
+      "nome": "Zeus",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Soberano dos deuses gregos.",
+      "pistas": [
+        "Faz parte de uma grande família divina.",
+        "Comanda o Olimpo.",
+        "Lança raios e é irmão de Poseidon."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Júpiter é o equivalente romano. A pergunta pede o nome grego."
+    },
+    {
+      "id": "quem-0316",
+      "nome": "Poseidon",
+      "aliases": [
+        "Posêidon"
+      ],
+      "categoria": "personagens",
+      "descricao": "Deus grego dos mares.",
+      "pistas": [
+        "É irmão de dois grandes deuses.",
+        "Pode provocar terremotos.",
+        "Reina sobre as ondas com um tridente."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Netuno é o equivalente romano."
+    },
+    {
+      "id": "quem-0317",
+      "nome": "Medusa",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Górgona derrotada por Perseu.",
+      "pistas": [
+        "Aparece num mito grego.",
+        "Tem serpentes no lugar dos cabelos.",
+        "Quem olha para seu rosto vira pedra."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0318",
+      "nome": "Minotauro",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Criatura do labirinto de Creta.",
+      "pistas": [
+        "Vive numa ilha grega.",
+        "Teseu o enfrenta em um labirinto.",
+        "Tem corpo humano e cabeça de touro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0319",
+      "nome": "Hércules",
+      "aliases": [
+        "Héracles"
+      ],
+      "categoria": "personagens",
+      "descricao": "Herói mitológico dos doze trabalhos.",
+      "pistas": [
+        "É filho de um deus.",
+        "Tem força extraordinária.",
+        "Entre seus doze trabalhos está derrotar o leão de Nemeia."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Valem os nomes romano e grego."
+    },
+    {
+      "id": "quem-0320",
+      "nome": "Ícaro",
+      "aliases": [],
+      "categoria": "personagens",
+      "descricao": "Jovem que voou perto demais do Sol.",
+      "pistas": [
+        "Tenta fugir de uma ilha com o pai.",
+        "Usa asas de penas unidas com cera.",
+        "Voa tão alto que o calor do Sol derrete a cera."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0321",
+      "nome": "Futebol",
+      "aliases": [
+        "Futebol de campo"
+      ],
+      "categoria": "esportes",
+      "descricao": "Jogo de campo com onze por equipe.",
+      "pistas": [
+        "É disputado em equipes.",
+        "Tem escanteio e impedimento.",
+        "Cada lado começa com onze e tenta marcar gols com os pés."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui vale a modalidade de campo com onze jogadores."
+    },
+    {
+      "id": "quem-0322",
+      "nome": "Basquete",
+      "aliases": [
+        "Basquetebol"
+      ],
+      "categoria": "esportes",
+      "descricao": "Esporte de quadra com aros elevados.",
+      "pistas": [
+        "Duas equipes disputam uma bola.",
+        "É preciso quicá-la para avançar com ela.",
+        "Um arremesso de longe pode valer três pontos na cesta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0323",
+      "nome": "Vôlei",
+      "aliases": [
+        "Voleibol",
+        "Vôlei de quadra"
+      ],
+      "categoria": "esportes",
+      "descricao": "Jogo de rede com seis por equipe em quadra.",
+      "pistas": [
+        "A bola precisa ficar no ar.",
+        "Cada lado pode dar até três toques além do bloqueio.",
+        "Seis de cada lado da rede fazem saques, levantamentos e cortadas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Na praia, a versão em duplas é outra modalidade."
+    },
+    {
+      "id": "quem-0324",
+      "nome": "Handebol",
+      "aliases": [
+        "Andebol"
+      ],
+      "categoria": "esportes",
+      "descricao": "Jogo de quadra com gols e arremessos manuais.",
+      "pistas": [
+        "Há um goleiro de cada lado.",
+        "Quem segura a bola pode dar até três passos sem quicar.",
+        "Sete por equipe tentam marcar gols com as mãos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0325",
+      "nome": "Futsal",
+      "aliases": [
+        "Futebol de salão"
+      ],
+      "categoria": "esportes",
+      "descricao": "Modalidade de quadra com cinco por equipe.",
+      "pistas": [
+        "Tem gols e substituições.",
+        "A cobrança lateral é feita com os pés.",
+        "São quatro na linha e um no gol de cada lado."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Diferenciar do jogo de campo com onze."
+    },
+    {
+      "id": "quem-0326",
+      "nome": "Tênis",
+      "aliases": [
+        "Tênis de campo"
+      ],
+      "categoria": "esportes",
+      "descricao": "Esporte de raquete com games e sets.",
+      "pistas": [
+        "Pode ser jogado em duplas.",
+        "A bola passa sobre uma rede e pode quicar uma vez.",
+        "Os primeiros pontos de um game são 15, 30 e 40."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "É o jogo em quadra, não o calçado."
+    },
+    {
+      "id": "quem-0327",
+      "nome": "Tênis de mesa",
+      "aliases": [
+        "Pingue-pongue",
+        "Ping pong"
+      ],
+      "categoria": "esportes",
+      "descricao": "Disputa com raquetes pequenas sobre uma mesa.",
+      "pistas": [
+        "Exige reflexos rápidos.",
+        "Usa uma bolinha leve e uma rede baixa.",
+        "No saque, a bolinha quica nos dois lados de um tampo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0328",
+      "nome": "Badminton",
+      "aliases": [
+        "Badmínton"
+      ],
+      "categoria": "esportes",
+      "descricao": "Esporte de raquetes com peteca.",
+      "pistas": [
+        "Pode ser individual ou em duplas.",
+        "Usa rede e raquetes leves.",
+        "Em vez de bola, rebate-se uma peteca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0329",
+      "nome": "Natação",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Esporte de percorrer distâncias na água.",
+      "pistas": [
+        "O tempo decide muitas provas.",
+        "Há disputas em raias.",
+        "Crawl, peito e borboleta são estilos de piscina."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0330",
+      "nome": "Surfe",
+      "aliases": [
+        "Surf"
+      ],
+      "categoria": "esportes",
+      "descricao": "Esporte de deslizar nas ondas.",
+      "pistas": [
+        "Depende das condições da natureza.",
+        "Exige equilíbrio sobre uma prancha.",
+        "O atleta rema com os braços e se levanta para pegar uma onda."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0331",
+      "nome": "Ciclismo",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Esporte disputado em bicicletas.",
+      "pistas": [
+        "Pode acontecer em estradas.",
+        "Os atletas usam capacetes e disputam provas em pelotão.",
+        "A velocidade vem da força aplicada nos pedais."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0332",
+      "nome": "Judô",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Luta japonesa de projeções e imobilizações.",
+      "pistas": [
+        "Os adversários competem por peso.",
+        "Usam quimono e lutam no tatame.",
+        "Uma queda perfeita de costas pode render um ippon."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0333",
+      "nome": "Capoeira",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Prática afro-brasileira que reúne luta, música e jogo.",
+      "pistas": [
+        "Costuma reunir gente em roda.",
+        "Dois participantes gingam no centro.",
+        "O berimbau marca o ritmo das esquivas e dos chutes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0334",
+      "nome": "Boxe",
+      "aliases": [
+        "Pugilismo"
+      ],
+      "categoria": "esportes",
+      "descricao": "Luta de punhos com luvas.",
+      "pistas": [
+        "Há categorias de peso.",
+        "Os assaltos acontecem num ringue.",
+        "Os golpes são socos como o direto e o gancho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0335",
+      "nome": "Golfe",
+      "aliases": [
+        "Golf"
+      ],
+      "categoria": "esportes",
+      "descricao": "Esporte de acertar buracos com poucas tacadas.",
+      "pistas": [
+        "Costuma acontecer ao ar livre.",
+        "O jogador escolhe entre vários tacos.",
+        "O objetivo é pôr a bolinha no buraco com o menor número de tacadas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0336",
+      "nome": "Boliche",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Jogo de derrubar pinos com uma bola.",
+      "pistas": [
+        "É comum jogar em grupos.",
+        "Há canaletas nas laterais da pista.",
+        "Derrubar os dez pinos na primeira bola rende um strike."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0337",
+      "nome": "Esgrima",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Duelo esportivo com armas brancas.",
+      "pistas": [
+        "Os competidores usam proteção.",
+        "Uma máscara de tela cobre o rosto.",
+        "Pode ser disputada com florete, sabre ou espada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0338",
+      "nome": "Salto em altura",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Prova de transpor uma barra sem vara.",
+      "pistas": [
+        "É uma prova de atletismo.",
+        "O atleta cai num colchão.",
+        "Precisa passar por cima de uma barra sem derrubá-la e sem usar vara."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Na prova com vara, o atleta usa um apoio para subir."
+    },
+    {
+      "id": "quem-0339",
+      "nome": "Maratona",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Corrida de rua de 42,195 km.",
+      "pistas": [
+        "Exige resistência.",
+        "É uma corrida longa com postos de água.",
+        "O percurso oficial tem 42 quilômetros e 195 metros."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A meia tem metade dessa distância."
+    },
+    {
+      "id": "quem-0340",
+      "nome": "Ginástica rítmica",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Modalidade com séries ao som de música e uso de aparelhos.",
+      "pistas": [
+        "Há notas para a apresentação.",
+        "As atletas se apresentam num tapete com música.",
+        "Fita, arco, bola e maças são aparelhos dessa modalidade."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Trave e barras são da artística."
+    },
+    {
+      "id": "quem-0341",
+      "nome": "Polo aquático",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Jogo coletivo de piscina com gols.",
+      "pistas": [
+        "Duas equipes disputam uma bola.",
+        "Os jogadores usam toucas numeradas.",
+        "É preciso nadar e arremessar a bola ao gol adversário."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0342",
+      "nome": "Tiro com arco",
+      "aliases": [
+        "Arco e flecha",
+        "Arqueria"
+      ],
+      "categoria": "esportes",
+      "descricao": "Prova de precisão com flechas.",
+      "pistas": [
+        "A pontuação depende da precisão.",
+        "O alvo tem círculos coloridos.",
+        "O atleta puxa uma corda e solta uma flecha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0343",
+      "nome": "Skate",
+      "aliases": [
+        "Skateboard"
+      ],
+      "categoria": "esportes",
+      "descricao": "Prancha com quatro rodas para manobras.",
+      "pistas": [
+        "É usado ao ar livre.",
+        "Rola em pistas com rampas.",
+        "Os dois pés ficam sobre uma única prancha de quatro rodinhas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Vale o equipamento ou a modalidade."
+    },
+    {
+      "id": "quem-0344",
+      "nome": "Patins",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Calçado com rodas para deslizar.",
+      "pistas": [
+        "Costuma vir em par.",
+        "Pode ser usado com joelheiras.",
+        "Cada pé calça uma bota com rodinhas na sola."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0345",
+      "nome": "Chuteira",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Calçado esportivo com travas.",
+      "pistas": [
+        "Faz parte do uniforme.",
+        "Pode ficar cheia de grama depois da partida.",
+        "Tem travas na sola para correr atrás da bola no campo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0346",
+      "nome": "Bola de futebol",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Esfera usada para fazer gols no gramado.",
+      "pistas": [
+        "Rola pelo chão.",
+        "Pode ser passada de cabeça.",
+        "É colocada na marca do pênalti para ser chutada ao gol."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Pedir o esporte se a resposta for só “bola”."
+    },
+    {
+      "id": "quem-0347",
+      "nome": "Luva de goleiro",
+      "aliases": [
+        "Luvas de goleiro"
+      ],
+      "categoria": "esportes",
+      "descricao": "Proteção para as mãos de quem defende o gol.",
+      "pistas": [
+        "Costuma ser usada em par.",
+        "Ajuda a segurar uma bola molhada.",
+        "Cobre os dedos de quem defende pênaltis."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0348",
+      "nome": "Raquete",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Instrumento com cabo usado para rebater.",
+      "pistas": [
+        "É segurada com uma mão ou duas.",
+        "Pode ter uma trama de cordas.",
+        "Serve para sacar e rebater no tênis."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Aceitar versões específicas de tênis ou de mesa."
+    },
+    {
+      "id": "quem-0349",
+      "nome": "Disco de hóquei",
+      "aliases": [
+        "Puck"
+      ],
+      "categoria": "esportes",
+      "descricao": "Peça achatada que desliza no gelo.",
+      "pistas": [
+        "É disputado por duas equipes.",
+        "Recebe golpes de tacos.",
+        "É uma peça redonda de borracha preta que desliza no gelo rumo ao gol."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0350",
+      "nome": "Peteca",
+      "aliases": [],
+      "categoria": "esportes",
+      "descricao": "Brinquedo de base pesada e penas usado em jogos.",
+      "pistas": [
+        "Precisa ficar no ar.",
+        "Pode passar sobre uma rede.",
+        "Bate-se com a palma da mão na base que sustenta as penas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Aqui vale o objeto batido com a mão. No badminton, usa-se uma versão própria para raquetes."
+    },
+    {
+      "id": "quem-0351",
+      "nome": "Santos Dumont",
+      "aliases": [
+        "Alberto Santos Dumont",
+        "Santos-Dumont"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Pioneiro brasileiro da aviação.",
+      "pistas": [
+        "Nasceu em Minas Gerais.",
+        "Fez experiências com dirigíveis em Paris.",
+        "Pilotou o 14-Bis."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0352",
+      "nome": "Tiradentes",
+      "aliases": [
+        "Joaquim José da Silva Xavier"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Participante da Inconfidência Mineira.",
+      "pistas": [
+        "Viveu no Brasil colonial.",
+        "Participou da Inconfidência Mineira.",
+        "Seu apelido lembra o ofício de dentista e seu feriado cai em abril."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0353",
+      "nome": "Dom Pedro I",
+      "aliases": [
+        "Pedro I",
+        "Dom Pedro Primeiro",
+        "D. Pedro I"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Primeiro imperador do Brasil.",
+      "pistas": [
+        "Nasceu em Portugal.",
+        "Foi imperador do Brasil.",
+        "É lembrado pelo grito de independência às margens do Ipiranga."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Seu filho foi o segundo imperador."
+    },
+    {
+      "id": "quem-0354",
+      "nome": "Princesa Isabel",
+      "aliases": [
+        "Isabel do Brasil"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Regente brasileira que assinou a Lei Áurea.",
+      "pistas": [
+        "Pertenceu à família imperial brasileira.",
+        "Governou como regente na ausência do pai, Pedro II.",
+        "Assinou a Lei Áurea em 13 de maio de 1888."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0355",
+      "nome": "Zumbi dos Palmares",
+      "aliases": [
+        "Zumbi"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Líder da resistência negra em Palmares.",
+      "pistas": [
+        "Viveu no século XVII.",
+        "Liderou a resistência de um grande quilombo na Serra da Barriga.",
+        "A data de sua morte marca o Dia da Consciência Negra no Brasil."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0356",
+      "nome": "Machado de Assis",
+      "aliases": [
+        "Joaquim Maria Machado de Assis"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Escritor carioca autor de Dom Casmurro.",
+      "pistas": [
+        "Escreveu romances e contos.",
+        "Foi o primeiro presidente da Academia Brasileira de Letras.",
+        "Criou os personagens Capitu e Bentinho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0357",
+      "nome": "Cecília Meireles",
+      "aliases": [],
+      "categoria": "pessoas",
+      "descricao": "Poeta brasileira autora de Ou isto ou aquilo.",
+      "pistas": [
+        "Nasceu no Rio de Janeiro.",
+        "Escreveu poemas para crianças e adultos.",
+        "É autora de Ou isto ou aquilo e Romanceiro da Inconfidência."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0358",
+      "nome": "Carolina Maria de Jesus",
+      "aliases": [
+        "Carolina de Jesus"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Escritora brasileira autora de Quarto de despejo.",
+      "pistas": [
+        "Nasceu em Minas Gerais.",
+        "Registrou o cotidiano da favela do Canindé em cadernos.",
+        "Seu diário virou o livro Quarto de despejo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0359",
+      "nome": "Tarsila do Amaral",
+      "aliases": [
+        "Tarsila"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Pintora modernista brasileira.",
+      "pistas": [
+        "Nasceu no interior paulista.",
+        "Usou cores fortes para pintar paisagens e figuras brasileiras.",
+        "Pintou o grande pé e a cabeça pequena de Abaporu."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0360",
+      "nome": "Candido Portinari",
+      "aliases": [
+        "Portinari"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Pintor brasileiro autor dos painéis Guerra e Paz.",
+      "pistas": [
+        "Cresceu numa região de fazendas de café.",
+        "Pintou crianças brincando e famílias de retirantes.",
+        "Seus painéis Guerra e Paz foram feitos para a sede da ONU."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0361",
+      "nome": "Luiz Gonzaga",
+      "aliases": [
+        "Gonzagão",
+        "Rei do Baião"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Sanfoneiro pernambucano que popularizou o baião.",
+      "pistas": [
+        "Nasceu em Exu, Pernambuco.",
+        "Apresentava-se com chapéu de couro e sanfona.",
+        "Gravou Asa Branca e popularizou o baião pelo Brasil."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "É o pai de Gonzaguinha."
+    },
+    {
+      "id": "quem-0362",
+      "nome": "Carmen Miranda",
+      "aliases": [
+        "Carmem Miranda"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Cantora e atriz conhecida como Pequena Notável.",
+      "pistas": [
+        "Nasceu em Portugal e cresceu no Brasil.",
+        "Cantou marchinhas e atuou em Hollywood.",
+        "Ficou famosa pelos turbantes enfeitados com frutas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0363",
+      "nome": "Pelé",
+      "aliases": [
+        "Edson Arantes do Nascimento",
+        "Rei do Futebol"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Camisa dez brasileiro tricampeão mundial.",
+      "pistas": [
+        "Nasceu em Minas Gerais.",
+        "Vestiu a camisa 10 do Santos.",
+        "Ganhou três Copas do Mundo como jogador do Brasil."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0364",
+      "nome": "Ayrton Senna",
+      "aliases": [
+        "Senna",
+        "Ayrton Senna da Silva"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Piloto brasileiro tricampeão de Fórmula 1.",
+      "pistas": [
+        "Começou no kart.",
+        "Usava capacete amarelo com faixas verde e azul.",
+        "Foi campeão da Fórmula 1 em 1988, 1990 e 1991."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0365",
+      "nome": "Albert Einstein",
+      "aliases": [
+        "Einstein"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Físico que desenvolveu a teoria da relatividade.",
+      "pistas": [
+        "Nasceu na Alemanha.",
+        "Ficou famoso também pelos cabelos brancos arrepiados.",
+        "Propôs a teoria da relatividade e a equação E = mc²."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0366",
+      "nome": "Marie Curie",
+      "aliases": [
+        "Madame Curie",
+        "Maria Skłodowska-Curie"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Cientista pioneira no estudo da radioatividade.",
+      "pistas": [
+        "Nasceu em Varsóvia e trabalhou em Paris.",
+        "Participou da descoberta do polônio e do rádio.",
+        "Foi a primeira mulher a receber um Nobel e ganhou outro em Química."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Pierre participou das pesquisas, mas a resposta é a cientista."
+    },
+    {
+      "id": "quem-0367",
+      "nome": "Isaac Newton",
+      "aliases": [
+        "Newton",
+        "Sir Isaac Newton"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Cientista inglês que formulou a lei da gravitação universal.",
+      "pistas": [
+        "Estudou a luz.",
+        "Formulou três leis do movimento.",
+        "Uma história famosa liga uma maçã caindo a seus estudos da gravidade."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0368",
+      "nome": "Leonardo da Vinci",
+      "aliases": [
+        "Da Vinci"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Artista e inventor do Renascimento italiano.",
+      "pistas": [
+        "Encheu cadernos com desenhos e anotações.",
+        "Projetou máquinas voadoras séculos antes do avião.",
+        "Pintou a Mona Lisa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0369",
+      "nome": "Vincent van Gogh",
+      "aliases": [
+        "Van Gogh"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Pintor holandês de A Noite Estrelada.",
+      "pistas": [
+        "Escreveu muitas cartas ao irmão.",
+        "Pintou uma série de girassóis.",
+        "Criou o céu cheio de espirais de A Noite Estrelada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0370",
+      "nome": "Frida Kahlo",
+      "aliases": [
+        "Frida"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Pintora mexicana conhecida pelos autorretratos.",
+      "pistas": [
+        "Sua casa azul virou museu.",
+        "Retratou a si mesma em muitas telas no México.",
+        "Pintava as próprias sobrancelhas unidas e às vezes usava flores no cabelo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0371",
+      "nome": "Charles Chaplin",
+      "aliases": [
+        "Charlie Chaplin",
+        "Chaplin"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Ator e diretor britânico que interpretou Carlitos.",
+      "pistas": [
+        "Nasceu em Londres.",
+        "Fez o público rir na época do cinema mudo.",
+        "Interpretou Carlitos com bengala, bigodinho e chapéu-coco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Carlitos é o personagem. Pedir o nome do ator."
+    },
+    {
+      "id": "quem-0372",
+      "nome": "Cleópatra",
+      "aliases": [
+        "Cleópatra VII"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Rainha do Egito da dinastia ptolemaica.",
+      "pistas": [
+        "Governou na Antiguidade.",
+        "Reinou no Egito e viveu em Alexandria.",
+        "Fez alianças com Júlio César e Marco Antônio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0373",
+      "nome": "Nelson Mandela",
+      "aliases": [
+        "Mandela",
+        "Madiba"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Líder sul-africano que combateu o apartheid.",
+      "pistas": [
+        "Recebeu o Nobel da Paz.",
+        "Passou 27 anos preso por lutar contra o apartheid.",
+        "Tornou-se o primeiro presidente negro da África do Sul."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0374",
+      "nome": "Neil Armstrong",
+      "aliases": [
+        "Armstrong"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Primeiro astronauta a pisar na Lua.",
+      "pistas": [
+        "Foi piloto de testes.",
+        "Comandou a missão Apollo 11.",
+        "Deu o primeiro passo humano na superfície da Lua."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Buzz Aldrin desceu em seguida."
+    },
+    {
+      "id": "quem-0375",
+      "nome": "William Shakespeare",
+      "aliases": [
+        "Shakespeare"
+      ],
+      "categoria": "pessoas",
+      "descricao": "Dramaturgo inglês autor de Hamlet.",
+      "pistas": [
+        "Escreveu para o teatro em inglês.",
+        "Criou um príncipe da Dinamarca chamado Hamlet.",
+        "Escreveu a tragédia dos apaixonados Romeu e Julieta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0376",
+      "nome": "Escovar os dentes",
+      "aliases": [
+        "Escovar os dentes com pasta"
+      ],
+      "categoria": "acoes",
+      "descricao": "Limpar os dentes com escova e creme dental.",
+      "pistas": [
+        "Faz parte da rotina antes de dormir.",
+        "Pode deixar um gosto de menta.",
+        "Movimente as cerdas pela boca e cuspa a espuma."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0377",
+      "nome": "Pentear o cabelo",
+      "aliases": [
+        "Pentear os cabelos",
+        "Se pentear"
+      ],
+      "categoria": "acoes",
+      "descricao": "Desembaraçar os fios da cabeça.",
+      "pistas": [
+        "Pode acontecer diante do espelho.",
+        "É mais difícil quando há nós.",
+        "Passe um pente da raiz até as pontas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0378",
+      "nome": "Amarrar o cadarço",
+      "aliases": [
+        "Amarrar os cadarços",
+        "Dar laço no tênis"
+      ],
+      "categoria": "acoes",
+      "descricao": "Prender o calçado com um laço.",
+      "pistas": [
+        "Costuma acontecer antes de sair.",
+        "É preciso alcançar os pés.",
+        "Cruze as duas pontas do cordão do tênis e faça um laço."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0379",
+      "nome": "Soprar velinhas",
+      "aliases": [
+        "Apagar as velinhas",
+        "Soprar as velas"
+      ],
+      "categoria": "acoes",
+      "descricao": "Apagar com o sopro as velas de aniversário.",
+      "pistas": [
+        "Acontece numa comemoração.",
+        "É hora de fazer um pedido diante do bolo.",
+        "Encha as bochechas de ar e apague as chaminhas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0380",
+      "nome": "Pular corda",
+      "aliases": [
+        "Saltar corda"
+      ],
+      "categoria": "acoes",
+      "descricao": "Saltar repetidamente sobre uma corda em movimento.",
+      "pistas": [
+        "Pode ser brincadeira ou exercício.",
+        "Os pulsos giram no ritmo dos pés.",
+        "Um fio comprido passa por cima da cabeça e por baixo dos sapatos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0381",
+      "nome": "Soltar pipa",
+      "aliases": [
+        "Empinar pipa",
+        "Soltar papagaio",
+        "Empinar papagaio",
+        "Soltar pandorga"
+      ],
+      "categoria": "acoes",
+      "descricao": "Fazer uma pipa voar presa a uma linha.",
+      "pistas": [
+        "É uma brincadeira ao ar livre.",
+        "É preciso vento e um carretel.",
+        "Dê linha para a armação com rabiola subir no céu."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0382",
+      "nome": "Andar de bicicleta",
+      "aliases": [
+        "Pedalar",
+        "Andar de bike"
+      ],
+      "categoria": "acoes",
+      "descricao": "Conduzir uma bicicleta.",
+      "pistas": [
+        "É uma maneira de se deslocar.",
+        "As mãos seguram o guidão.",
+        "Os pés giram os pedais para mover duas rodas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Aqui vale a ação cotidiana, sem necessidade de competição."
+    },
+    {
+      "id": "quem-0383",
+      "nome": "Fazer uma selfie",
+      "aliases": [
+        "Tirar uma selfie",
+        "Tirar selfie",
+        "Fazer selfie"
+      ],
+      "categoria": "acoes",
+      "descricao": "Fotografar a si mesmo.",
+      "pistas": [
+        "Ajuda a guardar uma lembrança.",
+        "Estique o braço e olhe para a tela.",
+        "Use a câmera da frente do celular para registrar o próprio rosto."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0384",
+      "nome": "Descascar banana",
+      "aliases": [
+        "Descascar uma banana"
+      ],
+      "categoria": "acoes",
+      "descricao": "Retirar a casca da banana em tiras.",
+      "pistas": [
+        "Vem antes de comer.",
+        "Segure uma fruta comprida e curva.",
+        "Puxe as tiras amarelas para baixo até aparecer a polpa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0385",
+      "nome": "Lavar louça",
+      "aliases": [
+        "Lavar a louça",
+        "Lavar os pratos"
+      ],
+      "categoria": "acoes",
+      "descricao": "Limpar os utensílios após uma refeição.",
+      "pistas": [
+        "É uma tarefa de casa.",
+        "Costuma sobrar para alguém depois do almoço.",
+        "Esfregue pratos e talheres com esponja e detergente."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0386",
+      "nome": "Varrer o chão",
+      "aliases": [
+        "Varrer",
+        "Passar a vassoura"
+      ],
+      "categoria": "acoes",
+      "descricao": "Juntar sujeira com uma vassoura.",
+      "pistas": [
+        "Ajuda a arrumar a casa.",
+        "O cabo comprido fica nas duas mãos.",
+        "Empurre a poeira com a vassoura até a pá."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0387",
+      "nome": "Regar as plantas",
+      "aliases": [
+        "Molhar as plantas",
+        "Regar plantas"
+      ],
+      "categoria": "acoes",
+      "descricao": "Fornecer água às plantas.",
+      "pistas": [
+        "É um cuidado com seres vivos.",
+        "Pode acontecer num jardim ou numa varanda.",
+        "Incline o regador sobre a terra dos vasos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0388",
+      "nome": "Tomar banho",
+      "aliases": [
+        "Se banhar"
+      ],
+      "categoria": "acoes",
+      "descricao": "Lavar o corpo no banho.",
+      "pistas": [
+        "É comum depois de brincar.",
+        "Uma toalha costuma ficar por perto.",
+        "Passe sabonete pelo corpo debaixo do chuveiro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0389",
+      "nome": "Bater palmas",
+      "aliases": [
+        "Aplaudir"
+      ],
+      "categoria": "acoes",
+      "descricao": "Juntar as mãos repetidamente para aplaudir.",
+      "pistas": [
+        "Faz barulho.",
+        "É comum no fim de um espetáculo.",
+        "Junte e separe as mãos várias vezes para elogiar quem está no palco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0390",
+      "nome": "Bocejar",
+      "aliases": [
+        "Dar um bocejo"
+      ],
+      "categoria": "acoes",
+      "descricao": "Abrir a boca involuntariamente de sono ou cansaço.",
+      "pistas": [
+        "Pode acontecer sem querer.",
+        "Às vezes basta ver alguém fazendo para imitar.",
+        "A boca se abre bem grande quando bate o sono."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0391",
+      "nome": "Espirrar",
+      "aliases": [
+        "Dar um espirro"
+      ],
+      "categoria": "acoes",
+      "descricao": "Expulsar ar de repente pelo nariz e pela boca.",
+      "pistas": [
+        "Pode pegar a gente de surpresa.",
+        "Às vezes começa com uma coceira no nariz.",
+        "Depois do “atchim”, alguém costuma dizer “saúde!”."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0392",
+      "nome": "Costurar",
+      "aliases": [
+        "Costurar à mão"
+      ],
+      "categoria": "acoes",
+      "descricao": "Unir ou remendar tecido com linha e agulha.",
+      "pistas": [
+        "Pode servir para fazer um conserto.",
+        "É preciso ter boa pontaria com os dedos.",
+        "Passe a linha pelo buraco da agulha e dê pontos no tecido."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0393",
+      "nome": "Passar roupa",
+      "aliases": [
+        "Passar roupas",
+        "Passar a ferro"
+      ],
+      "categoria": "acoes",
+      "descricao": "Alisar roupas com ferro de passar.",
+      "pistas": [
+        "É uma tarefa doméstica.",
+        "Ajuda a tirar as marcas de dobras.",
+        "Deslize um ferro quente sobre uma camisa na tábua."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0394",
+      "nome": "Trocar um pneu",
+      "aliases": [
+        "Trocar pneu",
+        "Trocar o pneu"
+      ],
+      "categoria": "acoes",
+      "descricao": "Substituir um pneu furado pelo estepe.",
+      "pistas": [
+        "Pode atrasar uma viagem.",
+        "Exige uma chave de roda e um macaco.",
+        "Retire a roda furada e coloque o estepe."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0395",
+      "nome": "Pescar",
+      "aliases": [
+        "Pegar peixe"
+      ],
+      "categoria": "acoes",
+      "descricao": "Tentar capturar peixes.",
+      "pistas": [
+        "Pode exigir muita paciência.",
+        "É comum na beira de um rio.",
+        "Lance a isca e puxe a vara quando a boia afundar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0396",
+      "nome": "Tocar violão",
+      "aliases": [
+        "Tocar o violão"
+      ],
+      "categoria": "acoes",
+      "descricao": "Produzir música nas cordas de um violão.",
+      "pistas": [
+        "Pode animar uma roda de amigos.",
+        "Uma mão aperta as cordas e a outra marca o ritmo.",
+        "Apoie no colo um instrumento acústico de seis cordas com uma abertura redonda."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O instrumento alvo é acústico, de seis cordas."
+    },
+    {
+      "id": "quem-0397",
+      "nome": "Fazer malabarismo",
+      "aliases": [
+        "Fazer malabares",
+        "Jogar malabares"
+      ],
+      "categoria": "acoes",
+      "descricao": "Manter vários objetos no ar em sequência.",
+      "pistas": [
+        "É uma habilidade que exige treino.",
+        "Aparece em números de circo.",
+        "Lance três bolinhas alternadamente sem deixar nenhuma cair."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0398",
+      "nome": "Encher um balão",
+      "aliases": [
+        "Encher balão",
+        "Encher uma bexiga",
+        "Encher bexiga"
+      ],
+      "categoria": "acoes",
+      "descricao": "Inflar uma bexiga de festa com a boca.",
+      "pistas": [
+        "Ajuda a preparar uma festa.",
+        "É preciso bastante fôlego.",
+        "Sopre no bico de borracha até ficar redondo e dê um nó."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0399",
+      "nome": "Remar",
+      "aliases": [
+        "Dar remadas"
+      ],
+      "categoria": "acoes",
+      "descricao": "Mover uma embarcação usando remos.",
+      "pistas": [
+        "Pode ser feito em dupla.",
+        "Acontece a bordo de um barco.",
+        "Mergulhe a pá na água e puxe o cabo para mover a canoa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0400",
+      "nome": "Abrir um guarda-chuva",
+      "aliases": [
+        "Abrir o guarda-chuva",
+        "Abrir guarda-chuva"
+      ],
+      "categoria": "acoes",
+      "descricao": "Estender a cobertura de um guarda-chuva.",
+      "pistas": [
+        "É uma reação a uma mudança no tempo.",
+        "Segure o cabo e empurre a peça central para cima.",
+        "As varetas esticam o tecido sobre a cabeça para proteger dos pingos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    }
+  ]
+}

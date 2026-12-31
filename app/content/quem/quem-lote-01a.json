@@ -1,0 +1,1560 @@
+{
+  "pacote": "quem-lote-01a",
+  "versao": 1,
+  "identidades": [
+    {
+      "id": "quem-0001",
+      "nome": "Cachorro",
+      "aliases": [
+        "Cão",
+        "Cadela"
+      ],
+      "categoria": "animais",
+      "descricao": "Companheiro doméstico de faro apurado.",
+      "pistas": [
+        "Adora cheirar coisas.",
+        "Pode buscar uma bolinha.",
+        "Late quando chega visita."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0002",
+      "nome": "Gato",
+      "aliases": [
+        "Gata"
+      ],
+      "categoria": "animais",
+      "descricao": "Felino doméstico de garras retráteis.",
+      "pistas": [
+        "Dorme bastante.",
+        "Lambe o próprio pelo.",
+        "Mia e ronrona."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0003",
+      "nome": "Cavalo",
+      "aliases": [
+        "Égua"
+      ],
+      "categoria": "animais",
+      "descricao": "Animal de montaria com crina.",
+      "pistas": [
+        "Come capim.",
+        "Usa ferraduras.",
+        "Relincha e galopa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0004",
+      "nome": "Vaca",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Fêmea adulta dos bovinos.",
+      "pistas": [
+        "Vive no pasto.",
+        "Pode usar um sino no pescoço.",
+        "Muge e dá leite."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O boi é o macho."
+    },
+    {
+      "id": "quem-0005",
+      "nome": "Porco",
+      "aliases": [
+        "Porca"
+      ],
+      "categoria": "animais",
+      "descricao": "Mamífero criado em chiqueiros.",
+      "pistas": [
+        "Pode ser rosado.",
+        "Gosta de lama.",
+        "Tem focinho achatado e faz oinc."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0006",
+      "nome": "Galinha",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave doméstica que põe ovos.",
+      "pistas": [
+        "Cisca no chão.",
+        "Pode dormir no poleiro.",
+        "Cacareja e cuida dos pintinhos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O galo é o macho."
+    },
+    {
+      "id": "quem-0007",
+      "nome": "Pato",
+      "aliases": [
+        "Pata"
+      ],
+      "categoria": "animais",
+      "descricao": "Ave aquática de bico achatado.",
+      "pistas": [
+        "Tem penas.",
+        "Nada na lagoa.",
+        "Faz quá-quá."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0008",
+      "nome": "Coelho",
+      "aliases": [
+        "Coelha"
+      ],
+      "categoria": "animais",
+      "descricao": "Mamífero saltador de orelhas compridas.",
+      "pistas": [
+        "Come folhas.",
+        "Anda aos pulos.",
+        "Traz ovos na Páscoa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0009",
+      "nome": "Ovelha",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Fêmea adulta dos ovinos.",
+      "pistas": [
+        "Anda em rebanho.",
+        "Faz bé.",
+        "Sua lã vira cachecol."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O carneiro é o macho."
+    },
+    {
+      "id": "quem-0010",
+      "nome": "Cabra",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Fêmea de caprino doméstico.",
+      "pistas": [
+        "Dá leite.",
+        "Sobe em pedras com facilidade.",
+        "Seu filhote é o cabrito."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O bode é o macho."
+    },
+    {
+      "id": "quem-0011",
+      "nome": "Leão",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande felino da savana.",
+      "pistas": [
+        "Vive em grupo.",
+        "Seu rugido vai longe.",
+        "O macho costuma ter juba."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0012",
+      "nome": "Elefante",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero terrestre de grande porte.",
+      "pistas": [
+        "Come plantas.",
+        "Tem orelhas enormes.",
+        "Puxa água com a tromba."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0013",
+      "nome": "Girafa",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Animal africano de pescoço comprido.",
+      "pistas": [
+        "Come folhas.",
+        "Tem manchas e pernas longas.",
+        "Seu pescoço chega à copa das árvores."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0014",
+      "nome": "Zebra",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Parente listrado do cavalo.",
+      "pistas": [
+        "Corre em campo aberto.",
+        "Tem cascos e crina.",
+        "Usa listras pretas e brancas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0015",
+      "nome": "Macaco",
+      "aliases": [
+        "Macaca"
+      ],
+      "categoria": "animais",
+      "descricao": "Primata ágil de mãos habilidosas.",
+      "pistas": [
+        "É um mamífero.",
+        "Muitos vivem nas árvores.",
+        "Na brincadeira, manda todo mundo imitar seus gestos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0016",
+      "nome": "Tigre",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande felino listrado da Ásia.",
+      "pistas": [
+        "Caça outros animais.",
+        "Gosta de nadar.",
+        "Tem pelo alaranjado com listras pretas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0017",
+      "nome": "Onça-pintada",
+      "aliases": [
+        "Onça",
+        "Jaguar"
+      ],
+      "categoria": "animais",
+      "descricao": "Grande felino das Américas.",
+      "pistas": [
+        "Vive no Brasil.",
+        "É boa nadadora.",
+        "É o maior felino do Pantanal e tem manchas em forma de roseta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A suçuarana também é chamada de onça-parda."
+    },
+    {
+      "id": "quem-0018",
+      "nome": "Capivara",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande roedor semiaquático.",
+      "pistas": [
+        "Aparece em parques brasileiros.",
+        "Descansa em grupo perto da água.",
+        "É o maior roedor do mundo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0019",
+      "nome": "Tamanduá",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero que se alimenta de insetos.",
+      "pistas": [
+        "Tem garras fortes.",
+        "Seu focinho é comprido.",
+        "Apanha formigas com a língua pegajosa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0020",
+      "nome": "Tatu",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero escavador com armadura.",
+      "pistas": [
+        "Vive no Brasil.",
+        "Abre tocas com as garras.",
+        "Tem uma carapaça de faixas móveis."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0021",
+      "nome": "Bicho-preguiça",
+      "aliases": [
+        "Preguiça"
+      ],
+      "categoria": "animais",
+      "descricao": "Mamífero arborícola de movimentos lentos.",
+      "pistas": [
+        "Come folhas.",
+        "Fica pendurado de cabeça para baixo.",
+        "Parece nunca ter pressa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0022",
+      "nome": "Morcego",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero de asas membranosas.",
+      "pistas": [
+        "Costuma sair à noite.",
+        "Pode dormir de cabeça para baixo.",
+        "É um mamífero capaz de voar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0023",
+      "nome": "Esquilo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Roedor de cauda peluda.",
+      "pistas": [
+        "É pequeno e veloz.",
+        "Sobe em árvores.",
+        "Costuma esconder nozes e tem cauda volumosa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0024",
+      "nome": "Rato",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Roedor de cauda comprida.",
+      "pistas": [
+        "Gosta de se esconder.",
+        "Pode roer fios.",
+        "Nas histórias, foge do gato e procura queijo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Camundongo é um roedor menor e parecido."
+    },
+    {
+      "id": "quem-0025",
+      "nome": "Raposa",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Canídeo de cauda volumosa.",
+      "pistas": [
+        "Aparece em fábulas.",
+        "Tem fama de esperta.",
+        "Em uma história, desiste das uvas e diz que estão verdes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0026",
+      "nome": "Lobo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Canídeo que pode viver em alcateia.",
+      "pistas": [
+        "Tem bom faro.",
+        "Uiva.",
+        "Nos contos, sopra casas de porquinhos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0027",
+      "nome": "Urso-polar",
+      "aliases": [
+        "Urso-branco"
+      ],
+      "categoria": "animais",
+      "descricao": "Grande mamífero do Ártico.",
+      "pistas": [
+        "Nada muito bem.",
+        "Caça focas no gelo.",
+        "Parece um enorme bichinho de pelúcia branco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0028",
+      "nome": "Panda",
+      "aliases": [
+        "Panda-gigante",
+        "Urso-panda"
+      ],
+      "categoria": "animais",
+      "descricao": "Urso asiático que come bambu.",
+      "pistas": [
+        "É da Ásia.",
+        "Tem manchas pretas em volta dos olhos.",
+        "Passa horas comendo bambu."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "É o gigante, não o vermelho."
+    },
+    {
+      "id": "quem-0029",
+      "nome": "Canguru",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Marsupial saltador da Austrália.",
+      "pistas": [
+        "Tem cauda forte.",
+        "Dá grandes saltos.",
+        "Na Austrália, carrega o filhote numa bolsa na barriga."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0030",
+      "nome": "Coala",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Marsupial arborícola australiano.",
+      "pistas": [
+        "Dorme muitas horas.",
+        "Vive abraçado a troncos.",
+        "Na Austrália, come folhas de eucalipto."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0031",
+      "nome": "Camelo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero adaptado a regiões áridas.",
+      "pistas": [
+        "Pode carregar pessoas.",
+        "Cruza desertos.",
+        "Na variedade bactriana, tem duas corcovas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O dromedário tem uma corcova."
+    },
+    {
+      "id": "quem-0032",
+      "nome": "Rinoceronte",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Herbívoro de chifre nasal.",
+      "pistas": [
+        "É pesado.",
+        "Tem pele grossa.",
+        "Tem um ou dois chifres sobre o focinho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0033",
+      "nome": "Hipopótamo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande mamífero africano semiaquático.",
+      "pistas": [
+        "Come capim.",
+        "Passa o dia na água.",
+        "Abre uma boca enorme e deixa só olhos, orelhas e narinas fora do rio."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0034",
+      "nome": "Ornitorrinco",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Mamífero australiano que põe ovos.",
+      "pistas": [
+        "Mora perto da água.",
+        "Tem pelo e põe ovos.",
+        "Tem bico parecido com o de um pato."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0035",
+      "nome": "Lobo-guará",
+      "aliases": [
+        "Guará"
+      ],
+      "categoria": "animais",
+      "descricao": "Canídeo de pernas longas do Cerrado.",
+      "pistas": [
+        "Vive no Brasil.",
+        "Tem pelo avermelhado e pernas escuras.",
+        "É um canídeo de pernas longas e crina escura que aparece na nota de duzentos reais."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "Guará também pode indicar uma ave vermelha."
+    },
+    {
+      "id": "quem-0036",
+      "nome": "Coruja",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave de rapina de olhos grandes.",
+      "pistas": [
+        "Tem penas.",
+        "Muitas caçam à noite.",
+        "Gira bastante a cabeça e simboliza a sabedoria."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0037",
+      "nome": "Papagaio",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave de bico curvo que imita sons.",
+      "pistas": [
+        "Come frutas.",
+        "Muitos são verdes.",
+        "Pode repetir o que a gente fala."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Também é nome de pipa em algumas regiões."
+    },
+    {
+      "id": "quem-0038",
+      "nome": "Tucano",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave tropical de bico grande.",
+      "pistas": [
+        "Vive nas árvores.",
+        "Come frutas.",
+        "Tem um bico enorme e colorido que lembra uma banana."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0039",
+      "nome": "Arara",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave de cauda longa e bico curvo.",
+      "pistas": [
+        "Pode voar aos pares.",
+        "Quebra sementes com o bico.",
+        "Parente do papagaio, tem cauda comprida e pode ser toda azul."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0040",
+      "nome": "Beija-flor",
+      "aliases": [
+        "Colibri"
+      ],
+      "categoria": "animais",
+      "descricao": "Ave pequena que visita flores.",
+      "pistas": [
+        "É bem leve.",
+        "Bate as asas muito depressa.",
+        "Paira no ar para tomar néctar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0041",
+      "nome": "Pinguim",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave marinha que nada sem voar.",
+      "pistas": [
+        "Vive em grupo.",
+        "Usa as asas para nadar.",
+        "Anda bamboleando de fraque preto e branco."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0042",
+      "nome": "Avestruz",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande ave corredora africana.",
+      "pistas": [
+        "Tem penas.",
+        "Corre em vez de voar.",
+        "É a maior ave do mundo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A ema vive na América do Sul."
+    },
+    {
+      "id": "quem-0043",
+      "nome": "Flamingo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave aquática de pernas compridas.",
+      "pistas": [
+        "Vive em grupos.",
+        "Pode descansar numa perna só.",
+        "Tem penas rosadas e pescoço curvo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0044",
+      "nome": "Pavão",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave conhecida pela exibição de penas.",
+      "pistas": [
+        "Come sementes.",
+        "O macho se exibe para a fêmea.",
+        "Abre um leque de penas com desenhos de olhos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0045",
+      "nome": "Pica-pau",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Ave que perfura madeira.",
+      "pistas": [
+        "Tem asas.",
+        "Procura insetos nos troncos.",
+        "Parece um martelinho batendo na árvore."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0046",
+      "nome": "Cobra",
+      "aliases": [
+        "Serpente"
+      ],
+      "categoria": "animais",
+      "descricao": "Réptil de corpo alongado sem pernas.",
+      "pistas": [
+        "Troca de pele.",
+        "Rasteja sem patas.",
+        "Mostra uma língua dividida em duas pontas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0047",
+      "nome": "Jacaré",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Réptil de focinho comprido dos rios brasileiros.",
+      "pistas": [
+        "Toma sol na margem.",
+        "Nada com a ajuda da cauda.",
+        "No Pantanal, abre um bocão cheio de dentes e lembra um crocodilo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Jacarés e crocodilos pertencem a famílias diferentes."
+    },
+    {
+      "id": "quem-0048",
+      "nome": "Tartaruga",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Réptil protegido por casco.",
+      "pistas": [
+        "Põe ovos.",
+        "Algumas cruzam oceanos.",
+        "Leva nas costas uma espécie de escudo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O jabuti é terrestre."
+    },
+    {
+      "id": "quem-0049",
+      "nome": "Camaleão",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Lagarto de olhos independentes.",
+      "pistas": [
+        "Vive em galhos.",
+        "Caça com uma língua comprida.",
+        "Pode mudar de cor e olhar em duas direções ao mesmo tempo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0050",
+      "nome": "Lagartixa",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Pequeno réptil comum em casas.",
+      "pistas": [
+        "Come insetos.",
+        "Pode perder a cauda para escapar.",
+        "É um pequeno réptil que anda pelo teto atrás de mosquitos."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0051",
+      "nome": "Sapo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Anfíbio saltador de pele geralmente rugosa.",
+      "pistas": [
+        "Gosta de umidade.",
+        "Come insetos.",
+        "Coaxa e, na cantiga, não lava o pé."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "Rãs e pererecas também coaxam."
+    },
+    {
+      "id": "quem-0052",
+      "nome": "Tubarão",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Peixe marinho de esqueleto cartilaginoso.",
+      "pistas": [
+        "Vive na água.",
+        "Pode mostrar uma nadadeira acima das ondas.",
+        "Tem várias fileiras de dentes que se renovam."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0053",
+      "nome": "Baleia",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Grande mamífero aquático.",
+      "pistas": [
+        "Respira ar.",
+        "Amamenta no mar.",
+        "É gigante e solta um borrifo pelo alto da cabeça."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0054",
+      "nome": "Golfinho",
+      "aliases": [
+        "Delfim"
+      ],
+      "categoria": "animais",
+      "descricao": "Mamífero aquático conhecido pelos saltos.",
+      "pistas": [
+        "Vive em grupo.",
+        "Pode acompanhar barcos.",
+        "Salta sobre as ondas e parece sorrir."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0055",
+      "nome": "Polvo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Molusco marinho de oito braços.",
+      "pistas": [
+        "Mora no mar.",
+        "Pode soltar tinta.",
+        "Tem oito braços cheios de ventosas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "A lula tem também dois tentáculos longos."
+    },
+    {
+      "id": "quem-0056",
+      "nome": "Caranguejo",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Crustáceo de corpo largo com pinças.",
+      "pistas": [
+        "Vive perto da água.",
+        "Tem duas pinças.",
+        "Anda de lado no mangue."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "O siri tem o último par de pernas em forma de remo."
+    },
+    {
+      "id": "quem-0057",
+      "nome": "Cavalo-marinho",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Peixe de cauda enrolada.",
+      "pistas": [
+        "Vive no mar.",
+        "O macho carrega os ovos numa bolsa.",
+        "Nada em pé e lembra um animal de montaria."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0058",
+      "nome": "Água-viva",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Animal marinho de corpo gelatinoso.",
+      "pistas": [
+        "Flutua com a correnteza.",
+        "Parece um guarda-chuva transparente.",
+        "Seus tentáculos podem queimar a pele."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0059",
+      "nome": "Estrela-do-mar",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Animal marinho de braços radiais.",
+      "pistas": [
+        "Vive no fundo da água.",
+        "Pode regenerar braços.",
+        "Costuma ter cinco pontas como um desenho do céu."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0060",
+      "nome": "Baiacu",
+      "aliases": [
+        "Peixe-balão"
+      ],
+      "categoria": "animais",
+      "descricao": "Peixe que infla o corpo.",
+      "pistas": [
+        "Tem nadadeiras.",
+        "Algumas espécies são venenosas.",
+        "Quando ameaçado, vira uma bola."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0061",
+      "nome": "Abelha",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto polinizador associado ao mel.",
+      "pistas": [
+        "Visita flores.",
+        "Pode viver em colmeia.",
+        "É famosa por produzir mel."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0062",
+      "nome": "Borboleta",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto de asas cobertas de pequenas escamas.",
+      "pistas": [
+        "Visita jardins.",
+        "Tem asas muitas vezes coloridas.",
+        "Antes de voar, foi lagarta e passou pela crisálida."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "A mariposa também passa por metamorfose."
+    },
+    {
+      "id": "quem-0063",
+      "nome": "Formiga",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto social que vive em colônias.",
+      "pistas": [
+        "Tem seis pernas.",
+        "Anda em fila.",
+        "Pode carregar pedaços de folhas para um ninho subterrâneo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0064",
+      "nome": "Joaninha",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Pequeno besouro de dorso arredondado.",
+      "pistas": [
+        "Fica nas plantas.",
+        "Pode comer pulgões.",
+        "Costuma ser desenhada em vermelho com pintinhas pretas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0065",
+      "nome": "Aranha",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Aracnídeo produtor de seda.",
+      "pistas": [
+        "Caça insetos.",
+        "Tem oito pernas.",
+        "Pode tecer uma teia num canto da casa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0066",
+      "nome": "Escorpião",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Aracnídeo de cauda com ferrão.",
+      "pistas": [
+        "Esconde-se em frestas.",
+        "Tem duas pinças.",
+        "Carrega um ferrão na ponta da cauda curvada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0067",
+      "nome": "Vaga-lume",
+      "aliases": [
+        "Pirilampo"
+      ],
+      "categoria": "animais",
+      "descricao": "Besouro que produz luz.",
+      "pistas": [
+        "Aparece no jardim.",
+        "É fácil de ver à noite.",
+        "Pisca uma lanterninha no próprio corpo."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0068",
+      "nome": "Caracol",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Molusco que transporta uma concha.",
+      "pistas": [
+        "Gosta de umidade.",
+        "Deixa um rastro brilhante.",
+        "Carrega uma concha em espiral nas costas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A lesma não tem essa concha externa."
+    },
+    {
+      "id": "quem-0069",
+      "nome": "Minhoca",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Animal segmentado que escava o solo.",
+      "pistas": [
+        "Aparece depois da chuva.",
+        "Ajuda a deixar a terra fofa.",
+        "Parece um fio vivo cheio de anéis no canteiro."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0070",
+      "nome": "Cigarra",
+      "aliases": [],
+      "categoria": "animais",
+      "descricao": "Inseto conhecido pelo canto forte.",
+      "pistas": [
+        "Passa parte da vida no solo.",
+        "O macho faz barulho nas árvores.",
+        "Na fábula, canta enquanto a formiga trabalha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0071",
+      "nome": "Garfo",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Talher com dentes.",
+      "pistas": [
+        "Vai à mesa.",
+        "Ajuda a enrolar macarrão.",
+        "Espeta a comida com seus dentes."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0072",
+      "nome": "Colher",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Talher de ponta côncava.",
+      "pistas": [
+        "Pode ser de metal.",
+        "Serve para mexer o café.",
+        "Leva a sopa até a boca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0073",
+      "nome": "Faca",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Utensílio de corte com cabo.",
+      "pistas": [
+        "Fica na cozinha.",
+        "Pode ter serrilha.",
+        "Sua lâmina corta fatias de pão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0074",
+      "nome": "Prato",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Peça de louça para refeições.",
+      "pistas": [
+        "Pode quebrar ao cair.",
+        "Costuma ser redondo.",
+        "Recebe arroz e feijão na mesa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0075",
+      "nome": "Copo",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Recipiente individual para bebidas.",
+      "pistas": [
+        "Pode ser de vidro.",
+        "Recebe cubos de gelo.",
+        "Vai à boca para matar a sede."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0076",
+      "nome": "Xícara",
+      "aliases": [
+        "Chávena"
+      ],
+      "categoria": "objetos",
+      "descricao": "Recipiente com asa para bebidas quentes.",
+      "pistas": [
+        "Costuma ser de louça.",
+        "Tem uma asinha para segurar.",
+        "Recebe café e descansa no pires."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": "A caneca costuma ser maior."
+    },
+    {
+      "id": "quem-0077",
+      "nome": "Panela",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Recipiente para cozinhar alimentos.",
+      "pistas": [
+        "Pode ter tampa.",
+        "Vai ao fogo.",
+        "É onde o arroz cozinha no fogão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0078",
+      "nome": "Frigideira",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Panela rasa com cabo.",
+      "pistas": [
+        "Esquenta bastante.",
+        "Tem borda baixa e cabo comprido.",
+        "Nela se frita um ovo ou se vira uma panqueca."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0079",
+      "nome": "Concha de feijão",
+      "aliases": [
+        "Concha"
+      ],
+      "categoria": "objetos",
+      "descricao": "Utensílio fundo para servir caldos.",
+      "pistas": [
+        "Tem cabo longo.",
+        "Entra na panela.",
+        "Parece uma colher bem funda para servir sopa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "Aqui é o utensílio da cozinha, não a proteção de um molusco."
+    },
+    {
+      "id": "quem-0080",
+      "nome": "Peneira",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Utensílio com tela para separar partículas.",
+      "pistas": [
+        "Tem muitos furinhos.",
+        "Retém pedaços maiores.",
+        "Deixa a farinha cair fininha sobre a massa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O escorredor de macarrão costuma ter furos maiores."
+    },
+    {
+      "id": "quem-0081",
+      "nome": "Ralador",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Utensílio que reduz alimentos a lascas.",
+      "pistas": [
+        "Tem uma superfície áspera.",
+        "Costuma ser de metal.",
+        "Transforma um pedaço de queijo em fios sobre o macarrão."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0082",
+      "nome": "Rolo de massa",
+      "aliases": [
+        "Rolo de macarrão"
+      ],
+      "categoria": "objetos",
+      "descricao": "Cilindro para abrir massas.",
+      "pistas": [
+        "Pode ser de madeira.",
+        "Gira debaixo das mãos.",
+        "Deixa a base da pizza bem fininha."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0083",
+      "nome": "Tábua de corte",
+      "aliases": [
+        "Tábua de carne"
+      ],
+      "categoria": "objetos",
+      "descricao": "Base de cozinha para cortar alimentos.",
+      "pistas": [
+        "É plana.",
+        "Pode ser de plástico ou madeira.",
+        "Protege a bancada enquanto a faca pica a cebola."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0084",
+      "nome": "Abridor de latas",
+      "aliases": [
+        "Abridor de lata"
+      ],
+      "categoria": "objetos",
+      "descricao": "Ferramenta de cozinha para abrir conservas.",
+      "pistas": [
+        "Cabe na gaveta.",
+        "Tem uma ponta de metal.",
+        "Perfura a tampa da conserva de milho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O de garrafas levanta tampinhas."
+    },
+    {
+      "id": "quem-0085",
+      "nome": "Saca-rolhas",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Acessório para abrir garrafas com rolha.",
+      "pistas": [
+        "Cabe na mão.",
+        "Tem uma espiral de metal.",
+        "Puxa a tampa de cortiça para fora da garrafa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "O abridor comum tira tampinhas metálicas."
+    },
+    {
+      "id": "quem-0086",
+      "nome": "Funil",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Peça cônica que facilita transferências.",
+      "pistas": [
+        "Pode ser de plástico.",
+        "É largo em cima e estreito embaixo.",
+        "Encaixa no gargalo para despejar suco sem derramar."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0087",
+      "nome": "Chaleira",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Recipiente com bico para ferver água.",
+      "pistas": [
+        "Tem alça.",
+        "Costuma ir ao fogão.",
+        "Algumas apitam quando a água ferve."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "O bule costuma servir a bebida pronta."
+    },
+    {
+      "id": "quem-0088",
+      "nome": "Batedor de arame",
+      "aliases": [
+        "Fouet",
+        "Batedor de ovos"
+      ],
+      "categoria": "objetos",
+      "descricao": "Utensílio manual para misturar ingredientes.",
+      "pistas": [
+        "É usado em receitas.",
+        "Tem vários aros presos a um cabo.",
+        "Com movimentos rápidos, transforma claras em neve sem motor."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A batedeira elétrica tem motor."
+    },
+    {
+      "id": "quem-0089",
+      "nome": "Pilão",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Recipiente para triturar ingredientes com uma mão de pilão.",
+      "pistas": [
+        "Pode ser de pedra.",
+        "Recebe pancadas por dentro.",
+        "Nele se soca alho com sal usando uma peça pesada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": "A peça que bate é a mão de pilão."
+    },
+    {
+      "id": "quem-0090",
+      "nome": "Espátula",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Utensílio de ponta larga e plana.",
+      "pistas": [
+        "Tem um cabo.",
+        "Pode ser de silicone.",
+        "Entra por baixo do hambúrguer para virá-lo na chapa."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0091",
+      "nome": "Martelo",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Ferramenta de impacto com cabo.",
+      "pistas": [
+        "Fica na caixa de ferramentas.",
+        "Tem cabeça pesada.",
+        "Crava pregos com pancadas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0092",
+      "nome": "Chave de fenda",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Ferramenta de ponta achatada para parafusos.",
+      "pistas": [
+        "Cabe na mão.",
+        "Funciona com giros do pulso.",
+        "Sua ponta reta encaixa no risco da cabeça do parafuso."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A chave de ponta em cruz usa outro encaixe."
+    },
+    {
+      "id": "quem-0093",
+      "nome": "Alicate",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Ferramenta articulada para prender ou cortar.",
+      "pistas": [
+        "Costuma ser de metal.",
+        "Tem dois cabos que se apertam.",
+        "Suas mandíbulas seguram e dobram arame."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0094",
+      "nome": "Serrote",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Serra manual para madeira.",
+      "pistas": [
+        "Tem cabo.",
+        "Vai e volta sobre a madeira.",
+        "Uma fileira de dentes corta a tábua sem motor."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "É uma serra de mão."
+    },
+    {
+      "id": "quem-0095",
+      "nome": "Furadeira",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Máquina que perfura superfícies com broca.",
+      "pistas": [
+        "Faz barulho.",
+        "Ajuda a instalar prateleiras.",
+        "Gira uma broca para abrir um buraco na parede."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A parafusadeira serve principalmente para girar parafusos."
+    },
+    {
+      "id": "quem-0096",
+      "nome": "Trena",
+      "aliases": [
+        "Fita métrica retrátil"
+      ],
+      "categoria": "objetos",
+      "descricao": "Instrumento de medição com fita graduada.",
+      "pistas": [
+        "Ajuda na reforma.",
+        "Mostra centímetros e metros.",
+        "Sua fita sai de uma caixinha e volta enrolada."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A fita de costura costuma ser solta."
+    },
+    {
+      "id": "quem-0097",
+      "nome": "Regador",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Recipiente portátil para molhar plantas.",
+      "pistas": [
+        "Tem alça.",
+        "Passeia entre vasos.",
+        "Faz uma chuvinha pelo bico sobre as plantas."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0098",
+      "nome": "Pá",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Ferramenta para cavar e mover materiais.",
+      "pistas": [
+        "Pode ficar no jardim.",
+        "Tem cabo e uma parte larga.",
+        "Cava buracos e leva terra até o carrinho."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 1,
+      "ambiguidade": null
+    },
+    {
+      "id": "quem-0099",
+      "nome": "Enxada",
+      "aliases": [],
+      "categoria": "objetos",
+      "descricao": "Ferramenta agrícola de lâmina transversal.",
+      "pistas": [
+        "É comum na roça.",
+        "Tem um cabo comprido.",
+        "Com golpes no chão, capina o mato entre as fileiras da horta."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 2,
+      "ambiguidade": "A pá é mais usada para levantar terra."
+    },
+    {
+      "id": "quem-0100",
+      "nome": "Ancinho",
+      "aliases": [
+        "Rastelo"
+      ],
+      "categoria": "objetos",
+      "descricao": "Ferramenta dentada de jardinagem.",
+      "pistas": [
+        "É usado ao ar livre.",
+        "Tem cabo longo.",
+        "Parece um pente gigante que junta folhas secas no jardim."
+      ],
+      "faixaEtaria": "livre",
+      "dificuldade": 3,
+      "ambiguidade": null
+    }
+  ]
+}

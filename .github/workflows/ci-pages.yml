@@ -1,5 +1,4 @@
-# CI (testes). Deploy no GitHub Pages só manual: Pages em repositório privado exige plano pago.
-# Para publicar: tornar o repo público (ou usar hospedagem estática gratuita) e rodar o workflow com deploy=true.
+# CI (testes) e publicação da pasta app/ no GitHub Pages a cada push na main (repo público, gratuito).
 name: ci-e-pages
 on:
   push: { branches: [main] }
@@ -21,7 +20,7 @@ jobs:
       - run: npx playwright install --with-deps chromium webkit
       - run: npx playwright test
   deploy:
-    if: github.event_name == 'workflow_dispatch' && inputs.deploy && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: test
     runs-on: ubuntu-latest
     environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }

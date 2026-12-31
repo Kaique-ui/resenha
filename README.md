@@ -2,6 +2,8 @@
 
 Caixa de jogos presenciais para a família: **um celular conduz a partida**, a conversa continua à mesa. PWA estático, sem conta, sem anúncio, sem servidor, funciona offline depois da primeira visita.
 
+**Jogar:** https://kaique-ui.github.io/resenha/
+
 **Jogáveis:** Palpite de Pato (estimativas com palpites crescentes; mecânica de referência: Nem a Pato!), Quem Sou Eu? (5 modos, celular na testa) e Cidade Dorme (narrador humano ou por voz).
 **Em breve:** Cidade Dorme+, O Impostor, Mímica, Palavra Proibida, Bomba Relógio, Quiz da Família. Cidade Não Dorme aguarda confirmação de regra.
 

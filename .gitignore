@@ -6,3 +6,4 @@ playwright-report/
 reports/capturas/tmp/
 reports/codex-*.log
 .claude/settings.local.json
+.claude/launch.json

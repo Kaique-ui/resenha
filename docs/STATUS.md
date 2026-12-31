@@ -15,7 +15,7 @@ Versão `0.1.0` · branch `main` · repositório local `~/Projetos/resenha` (sem
 - Conteúdo do Pato sem revisão humana; manual da edição 2 de Nem a Pato! não localizado [P1].
 - Cidade Dorme+ (expansão), Cidade Não Dorme [P3] e os 5 jogos do catálogo ampliado: não iniciados (aparecem como "Em breve"/"Em pesquisa", sem botões falsos).
 - Narração automática do Cidade Dorme testada só no fluxo (sem áudio real no ambiente de teste).
-- Repositório privado `Kaique-ui/resenha` (31/12/2026). Publicação no Pages desligada: em repo privado exige plano pago. Opções gratuitas: tornar o repo público ou outra hospedagem estática.
+- Publicado: repositório público https://github.com/Kaique-ui/resenha e site https://kaique-ui.github.io/resenha/ (deploy automático pelo CI a cada push na `main`, só com testes verdes).
 - Nenhum balanceamento humano: simulações só provam término e invariantes.
 
 ## Riscos conhecidos

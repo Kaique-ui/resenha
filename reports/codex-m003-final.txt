@@ -1,0 +1,10 @@
+Missão 003 concluída na branch `codex/m003-auditoria`.
+
+- [Relatório da auditoria](reports/003-auditoria-pato.md)
+- [15 testes adversariais](tests/unit/pato.audit.test.js)
+
+**Resultado da suíte:** 40 testes, 34 aprovados e 6 falhas mantidas intencionalmente, conforme a missão. Três falhas têm gravidade alta, incluindo um travamento após recusa de aposta.
+
+O manual da primeira edição foi consultado. Não localizei o manual completo da segunda edição, limitação registrada no relatório.
+
+Motor intacto, somente os dois arquivos permitidos criados e nenhum commit realizado.

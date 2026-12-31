@@ -1,8 +1,12 @@
-# CI (testes) e publicação estática no GitHub Pages. Só roda depois que o repositório remoto existir.
+# CI (testes). Deploy no GitHub Pages só manual: Pages em repositório privado exige plano pago.
+# Para publicar: tornar o repo público (ou usar hospedagem estática gratuita) e rodar o workflow com deploy=true.
 name: ci-e-pages
 on:
   push: { branches: [main] }
   pull_request:
+  workflow_dispatch:
+    inputs:
+      deploy: { description: 'Publicar no Pages', type: boolean, default: false }
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
@@ -17,7 +21,7 @@ jobs:
       - run: npx playwright install --with-deps chromium webkit
       - run: npx playwright test
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy && github.ref == 'refs/heads/main'
     needs: test
     runs-on: ubuntu-latest
     environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }

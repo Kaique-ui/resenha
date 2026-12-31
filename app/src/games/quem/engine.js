@@ -27,6 +27,7 @@ export function setup(config, identities, seed, exclude = []) {
     teams = config.teams ?? splitTeams(players.length, 2);
     if (teams.length < 2 || teams.some((t) => t.length < 2)) throw new RegraError('Equipes precisam de pelo menos 2 pessoas cada (mínimo 4 pessoas).');
     const flat = teams.flat();
+    if (!flat.every((i) => Number.isInteger(i) && i >= 0 && i < players.length)) throw new RegraError('Equipe com pessoa inválida.');
     if (flat.length !== players.length || new Set(flat).size !== flat.length) throw new RegraError('Cada pessoa deve estar em exatamente uma equipe.');
   }
   const seconds = config.seconds ?? (mode === 'classico' || mode === 'livre' ? null : 60);
@@ -108,7 +109,7 @@ export function resume(state, now) {
 export function answer(state, kind, now) {
   let s = clone(state); need(s, 'play');
   if (!['sim', 'nao', 'naosei'].includes(kind)) throw new RegraError('Resposta inválida.');
-  if ((s = expire(s, now)).phase !== 'play') return s;
+  if ((s = expireMut(s, now)).phase !== 'play') return s;
   s.questions += 1;
   if (s.mode === 'classico' && kind === 'nao') return passTurn(s, 'nao');
   if (s.config.maxQuestions && s.questions >= s.config.maxQuestions) {
@@ -130,7 +131,7 @@ const scoreIdx = (s, p) => (s.mode === 'equipes' ? s.teams.findIndex((t) => t.in
 /** Palpite falado conferido pela mesa: correto ou não. */
 export function guess(state, correct, now) {
   let s = clone(state); need(s, 'play');
-  if ((s = expire(s, now)).phase !== 'play') return s;
+  if ((s = expireMut(s, now)).phase !== 'play') return s;
   if (s.mode === 'classico') {
     if (!correct) return passTurn(s, 'palpite-errado'); // [Q2]
     s.done[s.actor] = { result: 'acerto', questions: s.questions, hints: s.hints };
@@ -147,7 +148,7 @@ export function guess(state, correct, now) {
 export function skip(state, now) {
   let s = clone(state); need(s, 'play');
   if (s.mode === 'classico') throw new RegraError('No clássico não há pulo: use "desistir".');
-  if ((s = expire(s, now)).phase !== 'play') return s;
+  if ((s = expireMut(s, now)).phase !== 'play') return s;
   if (s.passesLeft !== null && s.passesLeft <= 0) throw new RegraError('Sem pulos restantes neste turno.');
   if (s.passesLeft !== null) s.passesLeft -= 1;
   s.log.push({ player: s.actor, id: s.current, result: 'pulo' });
@@ -174,9 +175,9 @@ function miss(s, why) {
   return nextIdentity(s);
 }
 
-/** Verifica o prazo: se acabou, encerra o turno (identidade em jogo não pontua). */
-export function expire(state, now) {
-  const s = state;
+/** Verifica o prazo (pura): se acabou, encerra o turno (identidade em jogo não pontua). */
+export function expire(state, now) { return expireMut(clone(state), now); }
+function expireMut(s, now) {
   if (s.phase === 'play' && s.deadline !== null && s.paused === null && now >= s.deadline) {
     if (s.mode === 'classico') return passTurn(s, 'tempo');
     s.log.push({ player: s.actor, id: s.current, result: 'tempo' });
@@ -184,7 +185,7 @@ export function expire(state, now) {
   }
   return s;
 }
-export function tick(state, now) { return expire(clone(state), now); }
+export function tick(state, now) { return expireMut(clone(state), now); }
 
 function endTurn(s, reason) {
   s.lastTurn = { actor: s.actor, reason, last: s.current };
@@ -227,6 +228,7 @@ export function distributed(state) {
 export function markFree(state, player, result) {
   const s = clone(state); need(s, 'free');
   if (!['acerto', 'desistiu'].includes(result)) throw new RegraError('Resultado inválido.');
+  if (!Number.isInteger(player) || player < 0 || player >= s.players.length) throw new RegraError('Pessoa inválida.');
   if (s.done[player]) throw new RegraError('Essa pessoa já terminou.');
   s.done[player] = { result }; if (result === 'acerto') s.finishOrder.push(player);
   s.log.push({ player, id: s.assigned[player], result });

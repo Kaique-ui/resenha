@@ -153,6 +153,7 @@ export function voteCounts(state, counts) {
     if (!Number.isInteger(n) || n < 0) throw new RegraError('Contagem inválida.');
     if (!n) continue;
     if (!s.alive[t]) throw new RegraError('Só é possível votar em quem está vivo.');
+    if (n > living(s).length - 1) throw new RegraError('Ninguém vota em si mesmo: votos demais para uma pessoa.');
     tally[t] = n; total += n;
   }
   if (total > living(s).length) throw new RegraError(`Há mais votos (${total}) do que pessoas vivas (${living(s).length}).`);
@@ -160,6 +161,7 @@ export function voteCounts(state, counts) {
 }
 
 function applyTally(s, tally) {
+  if (s.revote && Object.keys(tally).some((k) => tally[k] > 0 && !s.revote.includes(Number(k)))) throw new RegraError('Na nova votação só valem os empatados.');
   const max = Math.max(0, ...Object.values(tally));
   const top = Object.keys(tally).filter((k) => tally[k] === max).map(Number);
   let out = null;

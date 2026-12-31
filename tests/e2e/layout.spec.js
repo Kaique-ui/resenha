@@ -3,7 +3,7 @@ import { seed, held } from './helpers.js';
 
 const WIDTHS = [320, 360, 390, 430];
 const SCREENS = [
-  ['home', '/#/'], ['pato-preparo', '/#/jogar/pato'], ['quem-preparo', '/#/jogar/quem'], ['cidade-preparo', '/#/jogar/cidade'], ['turma', '/#/turma'], ['guia', '/#/guia'],
+  ['home', '/#/'], ['pato-preparo', '/#/jogar/pato'], ['quem-preparo', '/#/jogar/quem'], ['cidade-preparo', '/#/jogar/cidade'], ['impostor-preparo', '/#/jogar/impostor'], ['mimica-preparo', '/#/jogar/mimica'], ['cidadeplus-preparo', '/#/jogar/cidade-plus'], ['turma', '/#/turma'], ['guia', '/#/guia'],
 ];
 
 for (const w of WIDTHS) {
@@ -39,12 +39,23 @@ test('capturas de partida (390px)', async ({ page }, info) => {
   await held(page, 'hiderole'); for (let i = 0; i < 6; i++) { await held(page, 'peekrole'); await held(page, 'hiderole'); }
   await page.locator('[data-act=nightgo]').click();
   await page.screenshot({ path: 'reports/capturas/390-cidade-noite.png' });
+  await page.goto('/#/jogar/impostor'); await page.locator('[data-act=start]').click(); await held(page, 'peek');
+  await page.screenshot({ path: 'reports/capturas/390-impostor-carta.png' });
+  await page.goto('/#/jogar/mimica'); await page.locator('input[name=goal][value=tabuleiro]').check({ force: true }); await page.locator('[data-act=start]').click();
+  await page.screenshot({ path: 'reports/capturas/390-mimica-vez.png' });
+  await held(page, 'go'); await page.screenshot({ path: 'reports/capturas/390-mimica-carta.png' });
+  await page.goto('/#/jogar/cidade-plus'); await page.locator('[data-act=start]').click(); await held(page, 'peek');
+  await page.screenshot({ path: 'reports/capturas/390-cidadeplus-papel.png' });
+  await held(page, 'hide'); for (let i = 0; i < 6; i++) { await held(page, 'peek'); await held(page, 'hide'); }
+  await page.screenshot({ path: 'reports/capturas/390-cidadeplus-roteiro.png', fullPage: true });
 });
 
 test('acessibilidade básica: alvos de toque ≥ 44px nos controles principais', async ({ page }) => {
   await seed(page);
-  await page.goto('/#/jogar/pato');
+  for (const url of ['/#/jogar/pato', '/#/jogar/impostor', '/#/jogar/mimica']) {
+  await page.goto(url); await page.waitForTimeout(200);
   const small = await page.evaluate(() => [...document.querySelectorAll('main button, main .btn, main .segopt span, .tabbar a')]
     .filter((e) => e.offsetParent !== null).map((e) => ({ t: e.textContent.trim().slice(0, 20), h: e.getBoundingClientRect().height })).filter((x) => x.h < 44));
-  expect(small).toEqual([]);
+  expect(small, url).toEqual([]);
+  }
 });

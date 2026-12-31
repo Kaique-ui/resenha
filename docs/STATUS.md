@@ -1,24 +1,23 @@
-# STATUS — Resenha! (31/12/2026, fim do ciclo 1)
+# STATUS — Resenha! (31/12/2026, ciclo V2)
 
-Versão `0.1.0` · branch `main` · repositório local `~/Projetos/resenha` (sem remoto ainda).
+Versão `0.2.0` · branch `main` · repositório público https://github.com/Kaique-ui/resenha · site https://kaique-ui.github.io/resenha/ (deploy automático pelo CI, só com testes verdes).
 
 ## O que está pronto e verificado
-- **3 jogos jogáveis de ponta a ponta** num único celular: Palpite de Pato (clássico + Pontos de Pato, Quer Apostar?, Dobrei!, Na Mosca!, modos assistido/mesa), Quem Sou Eu? (clássico na testa, tempo, equipes, cooperativo, livre simultâneo), Cidade Dorme clássico (narrador humano ou automático por voz).
-- Shell PWA: catálogo, turma salva, guia, ajustes (voz, vibração, animações, apagar dados), retomar partida após recarregar, desfazer, Wake Lock, offline após 1ª visita.
-- Conteúdo original: 90 cartas do Pato (82 jogáveis, todas **rascunho** com fonte/URL por pergunta) e 800 identidades do Quem Sou Eu?.
-- Testes: `npm test` → **78 unitários passando** + validação de conteúdo (0 erros). `npm run e2e` → **22 E2E passando, 2 pulados** (Chromium/Pixel 7 e WebKit/iPhone 13 emulados; offline só no Chromium).
-- Capturas mobile reais (emuladas) em `reports/capturas/` (320, 360, 390, 430 px + telas de partida).
-- Duas auditorias independentes do Codex (11 bugs encontrados, todos corrigidos e cobertos por teste).
+- **6 jogos jogáveis de ponta a ponta** num único celular: Palpite de Pato, Quem Sou Eu?, Cidade Dorme (clássico), **O Impostor**, **Mimicando** e **Cidade Dorme+** (narrador humano assistido).
+- Kit V2 preservado em `kit-v2/`; selos de facção usados nas cartas de papel; capas originais mantidas.
+- Conteúdo original: 90 cartas do Pato (82 jogáveis, rascunho), 800 identidades, 600 palavras + 150 pares (Impostor), 600 cartas + 30 desafios (Mimicando), 60 fichas de papéis. Nada disso teve revisão humana ainda.
+- Testes: `npm test` → **117 unitários passando** + validação de conteúdo (0 erros). `npm run e2e` → **34 E2E passando, 2 pulados** (Chromium/Pixel 7 e WebKit/iPhone 13 emulados; captura e offline só no Chromium).
+- Bug corrigido nesta versão: mudar um ajuste fazia cada clique disparar a ação mais de uma vez (presente desde a v0.1); há teste de regressão.
 
 ## O que NÃO foi feito / não foi verificado
-- Nenhum teste em iPhone/Android físicos; nenhum teste com leitor de tela real; nenhuma auditoria Lighthouse/axe.
-- Conteúdo do Pato sem revisão humana; manual da edição 2 de Nem a Pato! não localizado [P1].
-- Cidade Dorme+ (expansão), Cidade Não Dorme [P3] e os 5 jogos do catálogo ampliado: não iniciados (aparecem como "Em breve"/"Em pesquisa", sem botões falsos).
-- Narração automática do Cidade Dorme testada só no fluxo (sem áudio real no ambiente de teste).
-- Publicado: repositório público https://github.com/Kaique-ui/resenha e site https://kaique-ui.github.io/resenha/ (deploy automático pelo CI a cada push na `main`, só com testes verdes).
+- Nenhum teste em iPhone/Android físicos, nem com leitor de tela real; sem auditoria Lighthouse/axe.
+- Metas de 1.000 palavras/cartas/identidades não atingidas. Conteúdo sem revisão humana.
+- Cidade Dorme+: poderes não automatizados (por decisão: fichas ainda não validadas em mesa); sem narrador automático; sem ilustração individual por papel; nenhuma composição validada como equilibrada.
+- Mimicando: manual da referência comercial não localizado — regras são adaptação documentada (M1–M6).
+- Cidade Não Dorme [P3] e Palavra Proibida, Bomba Relógio, Quiz da Família: não iniciados.
 - Nenhum balanceamento humano: simulações só provam término e invariantes.
 
 ## Riscos conhecidos
-- `localStorage` em modo privado do Safari pode falhar silenciosamente (partida não persiste).
-- Voz em pt-BR depende das vozes instaladas no aparelho.
+- `localStorage` em modo privado do Safari pode falhar silenciosamente.
+- Voz em pt-BR depende das vozes do aparelho (o Impostor e o Cidade Dorme+ não usam voz para segredos).
 - O app protege segredos de olhadas honestas, não de quem abre as ferramentas do navegador.

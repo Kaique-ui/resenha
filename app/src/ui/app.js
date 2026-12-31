@@ -7,10 +7,10 @@ export const GAMES = [
   { id: 'pato', nome: 'Palpite de Pato', sub: 'Palpites cada vez maiores — conteste quem exagerou', pessoas: '2–10', min: 2, max: 10, tempo: '20 min', status: 'pronto', ref: 'Mecânica de referência: Nem a Pato!', load: () => import('../games/pato/view.js') },
   { id: 'quem', nome: 'Quem Sou Eu?', sub: 'Descubra quem você é fazendo perguntas de sim ou não', pessoas: '2–20', min: 2, max: 20, tempo: '15 min', status: 'pronto', load: () => import('../games/quem/view.js') },
   { id: 'cidade', nome: 'Cidade Dorme', sub: 'Assassinos, anjo e detetive: a cidade descobre a tempo?', pessoas: '4–30', min: 4, max: 30, tempo: '30 min', status: 'pronto', load: () => import('../games/cidade/view.js') },
-  { id: 'cidade-plus', nome: 'Cidade Dorme+', sub: 'Expansão com novos papéis e facções', pessoas: '7+', status: 'planejado' },
+  { id: 'cidade-plus', nome: 'Cidade Dorme+', sub: '60 papéis em três facções, com narrador humano assistido', pessoas: '5–30', min: 5, max: 30, tempo: '40 min', status: 'pronto', load: () => import('../games/cidade-plus/view.js') },
   { id: 'cidade-dia', nome: 'Cidade Não Dorme', sub: 'Variante em pesquisa — regra ainda não confirmada', pessoas: '—', status: 'pesquisa' },
-  { id: 'impostor', nome: 'O Impostor', sub: 'Todos sabem a palavra, menos um', pessoas: '3+', status: 'planejado' },
-  { id: 'mimica', nome: 'Mímica', sub: 'Atuação em equipes contra o tempo', pessoas: '4+', status: 'planejado' },
+  { id: 'impostor', nome: 'O Impostor', sub: 'Todos sabem a palavra, menos um. Quem está blefando?', pessoas: '3–20', min: 3, max: 20, tempo: '10 min', status: 'pronto', load: () => import('../games/impostor/view.js') },
+  { id: 'mimica', nome: 'Mimicando', sub: 'Mímica em equipes contra o relógio, com tabuleiro opcional', pessoas: '4–30', min: 4, max: 30, tempo: '25 min', status: 'pronto', load: () => import('../games/mimica/view.js') },
   { id: 'palavra', nome: 'Palavra Proibida', sub: 'Explique sem dizer as palavras vetadas', pessoas: '4+', status: 'planejado' },
   { id: 'bomba', nome: 'Bomba Relógio', sub: 'Responda e passe antes que exploda', pessoas: '3+', status: 'planejado' },
   { id: 'quiz', nome: 'Quiz da Família', sub: 'Perguntas sobre a própria turma', pessoas: '2+', status: 'planejado' },
@@ -111,6 +111,9 @@ function homeView() {
 }
 
 const RULES = {
+  'cidade-plus': `<ol class="rules"><li>Uma pessoa narra e fica com o celular. Escolha um ponto de partida (família, estratégico, sobrenatural ou caótico) e ajuste a composição.</li><li>O celular passa por todos: cada um vê o próprio papel em segredo. Atacantes se reconhecem; Gêmeos também.</li><li>À noite, o app mostra o roteiro por prioridade (bloqueios, proteções, ataque, investigações). Quem narra chama cada papel, resolve o poder pela ficha e registra mortes e cargas.</li><li>De dia: anúncio das mortes (sem papéis), debate e votação. O app sugere quando alguém venceu; quem narra confirma. Independentes podem cumprir metas próprias.</li></ol><p class="notice small">Os poderes não são automáticos: quem narra decide. Papéis experimentais ficam separados e marcados.</p>`,
+  impostor: `<ol class="rules"><li>O celular passa de mão em mão: cada pessoa vê a palavra secreta em segredo. O impostor vê apenas “você é o impostor”.</li><li>Em ordem, cada um diz uma pista curta sobre a palavra — nem óbvia demais, nem vaga demais. O impostor improvisa.</li><li>Depois do debate, todos votam (em segredo ou apontando). Ninguém vota em si. Empate: nova votação só entre os empatados.</li><li>Se o mais votado for o impostor, ele ainda tem uma última chance: acertar a palavra. Variantes: às cegas, infiltrado e mais impostores.</li></ol>`,
+  mimica: `<ol class="rules"><li>Monte 2 a 4 equipes. Na vez da equipe, uma pessoa vê a carta e encena sem falar.</li><li>Só a própria equipe tenta adivinhar antes do tempo acabar. Acerto vale os pontos da carta (1 a 3).</li><li>Dá para passar a carta (conforme os passes combinados). Depois do tempo, nada pontua.</li><li>Todas as equipes jogam o mesmo número de vezes. Vence quem somar mais pontos — ou quem chegar primeiro no tabuleiro.</li></ol>`,
   pato: `<ol class="rules"><li>Quem começa escolhe um número de 1 a 6 e lê a pergunta da carta.</li><li>Em ordem, cada pessoa dá um palpite <b>maior</b> que o anterior — ou diz <b>“Nem a Pato!”</b> para contestar o último.</li><li>Vira-se a carta. Se o palpite contestado passou da resposta, quem palpitou leva a carta. Se não passou (ou acertou em cheio), quem contestou leva.</li><li>Quem contestou começa a próxima rodada. Após 10 rodadas, quem tiver mais cartas é o Pato da Mesa.</li></ol>`,
   quem: `<ol class="rules"><li>Uma pessoa recebe uma identidade secreta — todos veem, menos ela (celular na testa).</li><li>Ela faz perguntas de sim ou não. A mesa responde “sim”, “não” ou “não sei”.</li><li>No clássico, ao ouvir “não” a vez passa. Quem descobrir primeiro vence.</li><li>Há também rodadas com tempo, equipes, cooperativo e modo livre.</li></ol>`,
   cidade: `<ol class="rules"><li>Cada pessoa vê o próprio papel em segredo: assassino, anjo, detetive ou cidadão.</li><li>À noite, todos fecham os olhos. Assassinos escolhem uma vítima, o anjo protege alguém e o detetive investiga.</li><li>De dia, a cidade conversa e vota em quem acha que é assassino.</li><li>A cidade vence ao eliminar todos os assassinos; o crime vence ao igualar a cidade em número.</li></ol>`,
@@ -200,18 +203,9 @@ function settingsView() {
       <div class="panel stack"><h2>Dados</h2><p class="muted">Identidades já sorteadas no Quem Sou Eu? não se repetem até você zerar.</p>
       <button class="btn secondary" data-act="resetquem">Zerar identidades vistas</button>
       <button class="btn orange" data-act="wipe">Apagar todos os dados deste aparelho</button></div>
-      <p class="muted center">Resenha! v0.1 · conteúdo original</p></div>`,
+      <p class="muted center">Resenha! v0.2 · conteúdo original</p></div>`,
     after() {
-      root.querySelectorAll('[data-set]').forEach((i) => i.onchange = () => { store.setSetting(i.dataset.set, i.checked); /* Delegação: views declaram on: { acao(el, ev) }. Cliques comuns e 'held' (segurar) chegam aqui. */
-root.addEventListener('click', (e) => {
-  const b = e.target.closest('[data-act]');
-  if (!b || b.hasAttribute('data-hold') || b.disabled || !view?.on?.[b.dataset.act]) return;
-  e.preventDefault(); view.on[b.dataset.act](b, e);
-});
-root.addEventListener('held', (e) => { const b = e.target.closest('[data-act]'); if (b && view?.on?.[b.dataset.act]) view.on[b.dataset.act](b, e); });
-root.addEventListener('submit', (e) => { const f = e.target; if (f.dataset.act && view?.on?.[f.dataset.act]) { e.preventDefault(); view.on[f.dataset.act](f, e); } });
-
-document.documentElement.classList.toggle('nomotion', !store.settings().motion); });
+      root.querySelectorAll('[data-set]').forEach((i) => i.onchange = () => { store.setSetting(i.dataset.set, i.checked); document.documentElement.classList.toggle('nomotion', !store.settings().motion); });
       root.querySelector('[data-act="resetquem"]').onclick = () => { store.resetUsed('quem'); toast('Pronto: todas as identidades voltaram ao baralho.'); };
       root.querySelector('[data-act="wipe"]').onclick = async () => { if (await confirmDialog('Apagar turma, partidas e ajustes deste aparelho? Isso não pode ser desfeito.', { ok: 'Apagar tudo', danger: true })) { store.wipe(); toast('Dados apagados.'); ctx.go('#/'); } };
     },

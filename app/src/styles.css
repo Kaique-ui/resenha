@@ -250,3 +250,47 @@ body.night .notice { background: #3a3350; color: #fff; }
 }
 .nomotion *, .nomotion *::before, .nomotion *::after { transition: none !important; animation: none !important; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* O Impostor */
+.secretword { font-size: clamp(30px, 11vw, 52px); line-height: 1.05; overflow-wrap: anywhere; color: #fff; }
+
+/* Mimicando */
+.teambox { border-left: 6px solid var(--team); padding: 8px 0 8px 12px; display: grid; gap: 8px; }
+.teamname { font: inherit; font-weight: 800; border: 0; border-bottom: 2px dashed var(--line); background: transparent; color: var(--team); padding: 6px 0; min-height: 44px; width: 100%; }
+.chip.on { background: var(--white); }
+.dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; flex: none; }
+.handoff[style*="--team"] { border-top: 6px solid var(--team); }
+.mimcard { border-radius: 24px; padding: 26px 16px; text-align: center; display: grid; gap: 12px; background: var(--white); border: 3px solid var(--team, var(--ink)); box-shadow: 0 6px 0 var(--team, var(--ink)); }
+.mimword { font-size: clamp(30px, 10vw, 50px); font-weight: 900; line-height: 1.05; letter-spacing: -1px; overflow-wrap: anywhere; hyphens: auto; }
+.challenge { background: #f7e2a0; border-radius: 12px; padding: 10px; margin: 0; }
+.board { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 4px; }
+.board li { position: relative; aspect-ratio: 1; border-radius: 10px; background: #efe7d3; display: grid; place-items: center; font-size: 11px; font-weight: 800; color: #6b6a5f; }
+.board li:nth-child(4n+2) { background: #dfe9dc; } .board li:nth-child(4n+3) { background: #f4dccd; } .board li:nth-child(4n) { background: #dde3ee; }
+.board li.start, .board li.finish { grid-column: span 2; aspect-ratio: auto; background: var(--ink); color: #fff; }
+.board .token { position: absolute; width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 1px 3px #0005; }
+.board .token:nth-of-type(1) { top: 3px; left: 3px; } .board .token:nth-of-type(2) { top: 3px; right: 3px; }
+.board .token:nth-of-type(3) { bottom: 3px; left: 3px; } .board .token:nth-of-type(4) { bottom: 3px; right: 3px; }
+.btn.small { min-height: 44px; padding: 6px 12px; font-size: 14px; }
+.center { text-align: center; }
+.handoff[style*="--team"] { min-height: auto; padding-top: 18px; }
+
+/* Cidade Dorme+ */
+.pcard { border-radius: 20px; padding: 14px; background: var(--white); border: 2px solid var(--fc); display: grid; gap: 8px; box-shadow: 0 4px 0 var(--fc); }
+.pcard.f-cidade { --fc: #426b53; --fb: #b9d5bc; } .pcard.f-hostil { --fc: #7a2e38; --fb: #e7b9bd; } .pcard.f-independente { --fc: #8a6a1f; --fb: #f1dca0; }
+.pcard header { display: flex; align-items: center; gap: 10px; }
+.pcard h3 { margin: 0; font-size: 19px; }
+.pcard p { margin: 0; }
+.pcard .mono { width: 44px; height: 44px; border-radius: 12px; background: var(--fb); color: var(--fc); display: grid; place-items: center; font-weight: 900; font-size: 17px; flex: none; }
+.pcard .cx { letter-spacing: 1px; color: var(--fc); }
+.tag.t-familia { color: #2c6e49; } .tag.t-avancado { color: #3d5a80; } .tag.t-experimental { color: #9a5b00; } .tag.t-descartar { color: #8d2f28; }
+.comp { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; }
+.comp li { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.comp .n { min-width: 26px; text-align: center; font-size: 18px; }
+.seal { vertical-align: middle; }
+.tabs { display: flex; gap: 6px; background: #efe7d3; padding: 4px; border-radius: 14px; }
+.tabs button { flex: 1; min-height: 44px; border: 0; border-radius: 10px; background: transparent; font-weight: 800; color: var(--ink); }
+.tabs button[aria-selected="true"] { background: var(--white); box-shadow: 0 1px 3px #0002; }
+.retro li.priv { color: #6d2b33; }
+.scores li.dead { opacity: .55; }
+.input { min-height: 44px; }
+.error li { margin-left: 16px; }

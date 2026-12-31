@@ -52,5 +52,44 @@ Fontes (secundárias, divergentes): Tempojunto (relato familiar, ordem assassino
 | C6 | Papéis mortos continuam sendo chamados à noite, com espera aleatória (6–11 s no automático), para a voz não revelar quem saiu. |
 | C7 | Padrões configuráveis: anjo pode se proteger (sim), repetir alvo em noites seguidas (não), revelar papel de quem sai (sim), empate (ninguém sai | nova votação só entre empatados). |
 
-**Cidade Dorme+ (expansão):** não implementado. Papéis candidatos (vidente, bruxa, cupido, caçador, prefeito, bobo, vampiro…) precisam de lote de design com regras originais.
+## Cidade Dorme+ (narrador humano assistido) — v0.2
+
+Fichas completas: `docs/PAPEIS_CIDADE.md` (60 papéis do kit V2 formalizados pelo Codex, missão 009: 13 família, 26 avançado, 17 experimental, 4 descartados). Catálogo do app gerado por script (`scripts/build-papeis.mjs` → `app/content/cidade-plus/papeis.json`). Referências públicas consultadas só como ideia; licenças auditadas em `reports/009-papeis-cidade.md`; **nenhum código, texto ou arte copiado**.
+
+| Código | Decisão |
+|---|---|
+| CP1 | Poderes **não** são automáticos: o app dá composição, sorteio secreto, roteiro noturno por prioridade (10 bloqueio, 20 proteção, 30 ataque, 40 investigação, 50 informação), cargas, mortes, votação e registro; quem narra resolve cada poder pela ficha. |
+| CP2 | Papéis mortos continuam no roteiro (inativos), como C6, para a narração não revelar mortes. Atacantes (Assassino, Lobisomem, Lobo Alfa) acordam juntos. |
+| CP3 | Reconhecimento: atacantes, Cúmplice e Lobo Adormecido veem os atacantes; Gêmeos se veem. Atacantes não veem o Cúmplice. |
+| CP4 | Composição: hostis < metade, ≥1 atacante, ≥1 papel da cidade, cartas únicas (exceto Cidadão/Assassino/Lobisomem; Gêmeos em par), descartados bloqueados, experimentais com aviso. Presets usam só família/avançado. **Nenhuma composição é chamada de equilibrada.** |
+| CP5 | Vitória sugerida pela regra proposta nas fichas (sem atacante vivo → cidade; hostis ≥ demais vivos → hostis; após o 6º dia → empate); quem narra confirma e marca metas pessoais de independentes. |
+| CP6 | Dia: maior total elimina; empate sem Juiz = ninguém sai (ou a mesa escolhe entre empatados). Peso do Prefeito revelado é somado à mão. |
+| CP7 | Arte: cada carta usa o selo vetorial da facção + monograma do papel. Ilustração individual por papel: pendente. |
+
 **Cidade Não Dorme [P3]:** nenhuma fonte confiável encontrada (pesquisa de Claude e de Codex). Pergunta pendente: *como a família joga essa variante? A cidade fica de olhos abertos o tempo todo e os assassinos agem por sinais/piscadas durante o dia?* Nada foi implementado para não inventar.
+
+## O Impostor — v0.2
+
+Regra de referência: jogo popular de dedução social ("impostor"/"spyfall de palavra"), sem manual único. Adaptação própria; nada copiado. Conteúdo: 600 palavras + 150 pares (missão 007).
+
+| Código | Decisão |
+|---|---|
+| I1 | Quem começa as pistas é sorteado; ordem circular; 1–3 voltas; a mesa pode ir ao debate antes. |
+| I2 | Clássico: impostor só vê "você é o impostor" (categoria opcional). **Às cegas** e **Infiltrado** são variantes separadas: o impostor recebe outra palavra (mesma categoria / par parecido) e não sabe que é o impostor. |
+| I3 | Voto secreto (celular passa) ou aberto (contagem). Ninguém vota em si. Empate: uma nova votação só entre os empatados; persistindo, o impostor escapa. Opção: empate já favorece o impostor. |
+| I4 | Impostores: no máximo ⌊(n−1)/3⌋. Com mais de um (variante **experimental**), acusar qualquer um conta como descoberta; impostores podem ou não se conhecer. |
+| I5 | Última chance (opcional): o acusado diz a palavra em voz alta; a tela mostra a palavra para a mesa conferir (sem exigir digitação, acentos não importam). |
+| I6 | Placar: mesa vence → +1 a cada inocente; impostor vence → +2 a cada impostor. Partidas de 1, 3 ou 5 rodadas; empate no total = vitória dividida. Palavras não se repetem entre partidas (recicla ao esgotar). Nenhum segredo é falado por voz. |
+
+## Mimicando — v0.2
+
+Pesquisa (missão 008, `reports/008-mimicando.md`): *Mimicando* (NIG Brinquedos, 2020) tem 240 cartas, tabuleiro, peões e ampulheta; o valor da carta determina o avanço. **Manual público não localizado**: número de equipes, tempo, passes, casas especiais e desempate não confirmados. Comparações: Guesstures (Hasbro; 2 equipes, cartas de 1–3 pontos, só a equipe adivinha) e Charades for Kids.
+
+| Código | Decisão |
+|---|---|
+| M1 | Só a própria equipe adivinha; uma pessoa (ou dupla) encena sem falar; 2–4 equipes, sorteio equilibrado ou troca manual. |
+| M2 | Todas as equipes jogam o mesmo número de turnos: no tabuleiro, a chegada só encerra ao fim da rodada; "encerrar antes" só entre rodadas. |
+| M3 | Nada pontua depois do prazo (prazo absoluto); pausa congela o tempo e esconde a carta. |
+| M4 | Vitória: mais pontos (tabuleiro: casa mais avançada, depois pontos), depois mais acertos; persistindo, vitória dividida. Tabuleiro avança os pontos da carta. |
+| M5 | Baralho esgotado: recicla cartas não acertadas; sem nenhuma, a partida termina. |
+| M6 | Modos: clássico (1 carta), relâmpago (várias no prazo), malucando (desafio original +1, sempre opcional/pulável), duplas (equipes ≥3), cooperativo (meta de acertos). Passes 0–3 ou livre (não confirmados no manual). |

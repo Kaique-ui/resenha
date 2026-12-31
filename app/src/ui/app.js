@@ -3,18 +3,8 @@ import * as store from '../core/store.js';
 import { esc, $ } from '../core/dom.js';
 import { keepAwake, stopSpeaking, voiceSupported, wakeLockSupported } from '../core/platform.js';
 
-export const GAMES = [
-  { id: 'pato', nome: 'Palpite de Pato', sub: 'Palpites cada vez maiores — conteste quem exagerou', pessoas: '2–10', min: 2, max: 10, tempo: '20 min', status: 'pronto', ref: 'Mecânica de referência: Nem a Pato!', load: () => import('../games/pato/view.js') },
-  { id: 'quem', nome: 'Quem Sou Eu?', sub: 'Descubra quem você é fazendo perguntas de sim ou não', pessoas: '2–20', min: 2, max: 20, tempo: '15 min', status: 'pronto', load: () => import('../games/quem/view.js') },
-  { id: 'cidade', nome: 'Cidade Dorme', sub: 'Assassinos, anjo e detetive: a cidade descobre a tempo?', pessoas: '4–30', min: 4, max: 30, tempo: '30 min', status: 'pronto', load: () => import('../games/cidade/view.js') },
-  { id: 'cidade-plus', nome: 'Cidade Dorme+', sub: '60 papéis em três facções, com narrador humano assistido', pessoas: '5–30', min: 5, max: 30, tempo: '40 min', status: 'pronto', load: () => import('../games/cidade-plus/view.js') },
-  { id: 'cidade-dia', nome: 'Cidade Não Dorme', sub: 'Variante em pesquisa — regra ainda não confirmada', pessoas: '—', status: 'pesquisa' },
-  { id: 'impostor', nome: 'O Impostor', sub: 'Todos sabem a palavra, menos um. Quem está blefando?', pessoas: '3–20', min: 3, max: 20, tempo: '10 min', status: 'pronto', load: () => import('../games/impostor/view.js') },
-  { id: 'mimica', nome: 'Mimicando', sub: 'Mímica em equipes contra o relógio, com tabuleiro opcional', pessoas: '4–30', min: 4, max: 30, tempo: '25 min', status: 'pronto', load: () => import('../games/mimica/view.js') },
-  { id: 'palavra', nome: 'Palavra Proibida', sub: 'Explique sem dizer as palavras vetadas', pessoas: '4+', status: 'planejado' },
-  { id: 'bomba', nome: 'Bomba Relógio', sub: 'Responda e passe antes que exploda', pessoas: '3+', status: 'planejado' },
-  { id: 'quiz', nome: 'Quiz da Família', sub: 'Perguntas sobre a própria turma', pessoas: '2+', status: 'planejado' },
-];
+import { GAMES, recommend, ESTILOS } from './catalog.js';
+export { GAMES };
 const STATUS = { pronto: 'Pronto para jogar', planejado: 'Em breve', pesquisa: 'Em pesquisa' };
 
 const root = $('#app');
@@ -75,6 +65,7 @@ async function route() {
   } else if (page === 'jogo') view = detailView(id);
   else if (page === 'turma') view = groupView();
   else if (page === 'guia') view = guideView();
+  else if (page === 'escolher') view = pickerView();
   else if (page === 'ajustes') view = settingsView();
   else view = homeView();
   ctx.title(view.title);
@@ -85,6 +76,33 @@ async function route() {
 }
 
 /* ---------- Telas do shell ---------- */
+const pick = { players: null, age: null, minutes: null, style: null, maxComplex: null, chaos: null, teams: null };
+function pickerView() {
+  pick.players ??= Math.max(2, store.getGroup().length);
+  const seg = (name, opts, label) => `<fieldset class="seg"><legend>${label}</legend><div class="segs">${opts.map(([v, t]) => `<label class="segopt"><input type="radio" name="${name}" value="${v}" ${String(pick[name]) === String(v) ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div></fieldset>`;
+  return {
+    title: 'Qual jogo agora?',
+    keepScroll: true,
+    render() {
+      const { fit, out } = recommend(pick);
+      return `<a class="back" href="#/">‹ Jogos</a><div class="stack"><h1>Qual jogo agora?</h1>
+        <div class="panel stack"><div class="row"><span><b>Pessoas</b></span><span class="row"><button class="icon" data-act="pp" data-d="-1" aria-label="Menos pessoas">−</button><b class="bignum" style="font-size:28px;min-width:40px;text-align:center">${pick.players}</b><button class="icon" data-act="pp" data-d="1" aria-label="Mais pessoas">+</button></span></div></div>
+        ${seg('age', [['null', 'Todas'], [6, '6+'], [8, '8+'], [10, '10+'], [12, '12+']], 'Pessoa mais nova tem')}
+        ${seg('minutes', [['null', 'Tanto faz'], [10, '10 min'], [20, '20 min'], [40, '40 min']], 'Tempo disponível')}
+        ${seg('style', [['null', 'Tanto faz'], ...Object.entries(ESTILOS)], 'Clima')}
+        ${seg('chaos', [['null', 'Tanto faz'], ['calmo', 'Tranquilo'], ['medio', 'Médio'], ['caos', 'Caos']], 'Agitação')}
+        ${seg('maxComplex', [['null', 'Qualquer'], [1, 'Simples'], [2, 'Médio']], 'Complexidade')}
+        ${seg('teams', [['null', 'Tanto faz'], ['sim', 'Em equipes'], ['nao', 'Sem equipes']], 'Equipes')}
+        <p class="muted small">Todos funcionam sem internet depois da primeira visita.</p>
+        <h2>${fit.length ? `${fit.length} ${fit.length > 1 ? 'jogos combinam' : 'jogo combina'}` : 'Nenhum jogo combina'}</h2>
+        <ol class="picks">${fit.map(({ g, why }, k) => `<li><a class="pickcard ${k === 0 ? 'best' : ''}" href="#/jogo/${g.id}"><img src="assets/${g.id}.svg" alt="" width="96" height="64"><span class="grow"><b>${esc(g.nome)}</b><small>${esc(g.pessoas)} pessoas · ${g.minutos} min${why.length ? ` · ${esc(why.join(', '))}` : ''}</small></span></a></li>`).join('')}</ol>
+        ${out.length ? `<details class="panel"><summary>Fora desta vez (${out.length})</summary><ul class="small">${out.map(({ g, why }) => `<li><b>${esc(g.nome)}</b>: ${esc(why)}</li>`).join('')}</ul></details>` : ''}</div>`;
+    },
+    after() { root.querySelectorAll('input[type=radio]').forEach((i) => i.onchange = () => { const v = i.value; pick[i.name] = v === 'null' ? null : Number.isNaN(+v) ? v : +v; paint(); }); },
+    on: { pp: (b) => { pick.players = Math.max(2, Math.min(30, pick.players + +b.dataset.d)); paint(); } },
+  };
+}
+
 function card(g) {
   const live = g.status === 'pronto';
   const saved = live && store.getMatch(g.id);
@@ -101,7 +119,7 @@ function homeView() {
     render: () => `
       <section class="hero"><div class="eyebrow">Sua caixa de jogos</div><h1>A mesa é de vocês.</h1>
       <p>Um celular conduz a partida. A conversa continua sendo de vocês.</p>
-      <a class="btn" href="#/turma">Turma de hoje · ${group.length} pessoas</a></section>
+      <div class="row wrap"><a class="btn" href="#/escolher">Qual jogo agora?</a><a class="btn secondary" href="#/turma">Turma · ${group.length} pessoas</a></div></section>
       <div class="sectionhead"><h2>Para jogar agora</h2><span class="muted">${ready.length} jogos</span></div>
       <div class="grid">${ready.map(card).join('')}</div>
       <div class="sectionhead"><h2>Chegando na caixa</h2></div>

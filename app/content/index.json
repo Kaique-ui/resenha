@@ -18,5 +18,11 @@
   ],
   "mimica": [
     "mimica-lote-01.json"
+  ],
+  "senha": [
+    "senha-lote-01.json"
+  ],
+  "onde": [
+    "onde-lote-01.json"
   ]
 }

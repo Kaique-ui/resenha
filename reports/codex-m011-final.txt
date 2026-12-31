@@ -1,0 +1,9 @@
+Missão 011 concluída na branch `codex/m011-conteudo`.
+
+- **Senha Cruzada:** 500 palavras únicas.
+- **Onde Estamos?:** 80 locais com 8 funções distintas cada, totalizando 640 atribuições.
+- **Validação:** script Node aprovado e `npm test` com 9 testes aprovados, zero erros.
+
+O [relatório da missão](reports/011-conteudo-v3.md) registra os pontos para revisão em mesa e a ausência de cobertura dos novos pacotes no validador permanente.
+
+Somente os três arquivos permitidos foram criados. Nenhum commit foi tentado.

@@ -1,0 +1,1286 @@
+{
+  "pacote": "onde-lote-01",
+  "versao": 1,
+  "locais": [
+    {
+      "id": "loc-001",
+      "nome": "Feira livre",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "feirante",
+        "freguês",
+        "fiscal",
+        "vendedor de pastel",
+        "carregador",
+        "produtor de verduras",
+        "músico de rua",
+        "vendedor de caldo de cana"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-002",
+      "nome": "Consultório do dentista",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "dentista",
+        "paciente",
+        "recepcionista",
+        "auxiliar de saúde bucal",
+        "acompanhante",
+        "técnico em próteses",
+        "estagiário",
+        "técnico da cadeira"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-003",
+      "nome": "Padaria",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "padeiro",
+        "confeiteiro",
+        "balconista",
+        "caixa",
+        "cliente",
+        "entregador de farinha",
+        "chapeiro",
+        "gerente"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-004",
+      "nome": "Salão de beleza",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "cabeleireiro",
+        "manicure",
+        "maquiador",
+        "cliente",
+        "recepcionista",
+        "assistente de lavagem",
+        "designer de sobrancelhas",
+        "fornecedor de esmaltes"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-005",
+      "nome": "Pátio da escola",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "aluno",
+        "inspetor",
+        "professor",
+        "diretor",
+        "merendeira",
+        "capitão do time",
+        "responsável por um aluno",
+        "colega de outra turma"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-006",
+      "nome": "Supermercado",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "caixa",
+        "repositor",
+        "cliente",
+        "empacotador",
+        "açougueiro",
+        "gerente",
+        "promotor de degustação",
+        "fiscal de loja"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-007",
+      "nome": "Clínica veterinária",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "veterinário",
+        "tutor de cachorro",
+        "auxiliar",
+        "recepcionista",
+        "cuidador de gatos",
+        "estagiário",
+        "especialista em aves",
+        "motorista do transporte animal"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-008",
+      "nome": "Assembleia de condomínio",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "síndico",
+        "inquilino",
+        "zelador",
+        "secretário da reunião",
+        "conselheiro",
+        "morador recém-chegado",
+        "administrador",
+        "dono da cobertura"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-009",
+      "nome": "Lavanderia",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "atendente",
+        "passador de roupas",
+        "cliente",
+        "técnico de máquinas",
+        "entregador",
+        "especialista em manchas",
+        "operador de secadora",
+        "gerente"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-010",
+      "nome": "Biblioteca do bairro",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "bibliotecário",
+        "leitor",
+        "contador de histórias",
+        "pesquisador",
+        "autor convidado",
+        "restaurador de livros",
+        "aluno em excursão",
+        "doador de revistas"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-011",
+      "nome": "Horta comunitária",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "hortelão",
+        "vizinho voluntário",
+        "agrônomo",
+        "responsável pela rega",
+        "coletor de adubo",
+        "doador de sementes",
+        "aprendiz",
+        "coordenador da colheita"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-012",
+      "nome": "Oficina de bicicletas",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "mecânico",
+        "ciclista",
+        "aprendiz",
+        "vendedor de peças",
+        "entregador de bicicleta",
+        "pintor de quadros",
+        "dono da oficina",
+        "organizador de pedal"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-013",
+      "nome": "Farmácia",
+      "categoria": "cotidiano",
+      "funcoes": [
+        "farmacêutico",
+        "balconista",
+        "cliente",
+        "caixa",
+        "entregador",
+        "estoquista",
+        "representante de laboratório",
+        "gerente"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-014",
+      "nome": "Rodoviária",
+      "categoria": "viagem",
+      "funcoes": [
+        "motorista",
+        "passageiro",
+        "bilheteiro",
+        "carregador de malas",
+        "fiscal de embarque",
+        "atendente da lanchonete",
+        "taxista",
+        "parente na despedida"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-015",
+      "nome": "Mirante na serra",
+      "categoria": "viagem",
+      "funcoes": [
+        "fotógrafo",
+        "guia",
+        "turista",
+        "vendedor de lembranças",
+        "guarda do parque",
+        "observador de aves",
+        "ciclista em pausa",
+        "pintor de paisagens"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-016",
+      "nome": "Pousada rural",
+      "categoria": "viagem",
+      "funcoes": [
+        "anfitrião",
+        "hóspede",
+        "camareira",
+        "cozinheiro",
+        "guia de cavalgada",
+        "jardineiro",
+        "recepcionista",
+        "tratador de animais"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-017",
+      "nome": "Travessia de balsa",
+      "categoria": "viagem",
+      "funcoes": [
+        "comandante",
+        "marinheiro",
+        "passageiro a pé",
+        "motorista de caminhão",
+        "bilheteiro",
+        "ciclista",
+        "orientador de veículos",
+        "mecânico de bordo"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-018",
+      "nome": "Acampamento à beira do lago",
+      "categoria": "viagem",
+      "funcoes": [
+        "campista",
+        "pescador",
+        "monitor",
+        "cozinheiro",
+        "instrutor de canoagem",
+        "guarda ambiental",
+        "fotógrafo",
+        "responsável pela fogueira"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-019",
+      "nome": "Posto de estrada",
+      "categoria": "viagem",
+      "funcoes": [
+        "frentista",
+        "caminhoneiro",
+        "caixa",
+        "borracheiro",
+        "viajante",
+        "atendente da conveniência",
+        "motorista de guincho",
+        "gerente"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-020",
+      "nome": "Estação de trem turístico",
+      "categoria": "viagem",
+      "funcoes": [
+        "maquinista",
+        "passageiro",
+        "chefe da estação",
+        "bilheteiro",
+        "condutor",
+        "guia histórico",
+        "fotógrafo",
+        "mecânico"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-021",
+      "nome": "Saguão de desembarque",
+      "categoria": "viagem",
+      "funcoes": [
+        "viajante",
+        "motorista com placa",
+        "parente à espera",
+        "agente de bagagem",
+        "funcionário de informações",
+        "guia de excursão",
+        "segurança",
+        "repórter"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-022",
+      "nome": "Passeio de balão",
+      "categoria": "viagem",
+      "funcoes": [
+        "piloto",
+        "passageiro",
+        "fotógrafo",
+        "instrutor",
+        "aprendiz de piloto",
+        "ajudante de decolagem",
+        "motorista de apoio",
+        "organizador do passeio"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-023",
+      "nome": "Teleférico",
+      "categoria": "viagem",
+      "funcoes": [
+        "operador",
+        "passageiro",
+        "técnico de cabos",
+        "bilheteiro",
+        "guia",
+        "fiscal de fila",
+        "fotógrafo",
+        "auxiliar de embarque"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-024",
+      "nome": "Ponto de aluguel de carros",
+      "categoria": "viagem",
+      "funcoes": [
+        "atendente",
+        "turista",
+        "vistoriador",
+        "lavador",
+        "gerente",
+        "motorista adicional",
+        "mecânico",
+        "manobrista"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-025",
+      "nome": "Estúdio de rádio",
+      "categoria": "trabalho",
+      "funcoes": [
+        "locutor",
+        "operador de som",
+        "entrevistado",
+        "produtor",
+        "comentarista",
+        "repórter",
+        "cantor convidado",
+        "estagiário"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-026",
+      "nome": "Canteiro de obras",
+      "categoria": "trabalho",
+      "funcoes": [
+        "pedreiro",
+        "engenheiro",
+        "arquiteto",
+        "eletricista",
+        "encanador",
+        "mestre de obras",
+        "pintor",
+        "ajudante"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-027",
+      "nome": "Ateliê de costura",
+      "categoria": "trabalho",
+      "funcoes": [
+        "costureiro",
+        "modelo de prova",
+        "cliente",
+        "bordadeira",
+        "estilista",
+        "cortador de tecido",
+        "aprendiz",
+        "fornecedor de botões"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-028",
+      "nome": "Fábrica de chocolates",
+      "categoria": "trabalho",
+      "funcoes": [
+        "provador",
+        "confeiteiro",
+        "operador de máquina",
+        "embalador",
+        "supervisor",
+        "visitante",
+        "inspetor de qualidade",
+        "fornecedor de cacau"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-029",
+      "nome": "Redação de jornal",
+      "categoria": "trabalho",
+      "funcoes": [
+        "repórter",
+        "editor",
+        "fotógrafo",
+        "revisor",
+        "ilustrador",
+        "colunista",
+        "diagramador",
+        "estagiário"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-030",
+      "nome": "Marcenaria",
+      "categoria": "trabalho",
+      "funcoes": [
+        "marceneiro",
+        "aprendiz",
+        "cliente",
+        "projetista",
+        "montador",
+        "fornecedor de madeira",
+        "especialista em verniz",
+        "entregador"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-031",
+      "nome": "Floricultura",
+      "categoria": "trabalho",
+      "funcoes": [
+        "florista",
+        "jardineiro",
+        "cliente",
+        "entregador",
+        "decorador de festas",
+        "produtor de mudas",
+        "caixa",
+        "aprendiz"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-032",
+      "nome": "Estúdio de dublagem",
+      "categoria": "trabalho",
+      "funcoes": [
+        "dublador",
+        "diretor",
+        "tradutor",
+        "técnico de som",
+        "ator convidado",
+        "editor de áudio",
+        "produtor",
+        "adaptador de roteiro"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-033",
+      "nome": "Galpão de reciclagem",
+      "categoria": "trabalho",
+      "funcoes": [
+        "coletor",
+        "separador de materiais",
+        "operador de prensa",
+        "motorista",
+        "coordenador",
+        "educador ambiental",
+        "comprador de papel",
+        "responsável pela pesagem"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-034",
+      "nome": "Observatório astronômico",
+      "categoria": "trabalho",
+      "funcoes": [
+        "astrônomo",
+        "técnico do telescópio",
+        "estudante",
+        "guia",
+        "fotógrafo do céu",
+        "visitante",
+        "programador",
+        "professor de física"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-035",
+      "nome": "Bastidores de um desfile de moda",
+      "categoria": "trabalho",
+      "funcoes": [
+        "modelo",
+        "estilista",
+        "maquiador",
+        "cabeleireiro",
+        "fotógrafo",
+        "produtor",
+        "costureiro",
+        "assistente de camarim"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-036",
+      "nome": "Gráfica",
+      "categoria": "trabalho",
+      "funcoes": [
+        "impressor",
+        "ilustrador",
+        "cliente",
+        "operador de corte",
+        "encadernador",
+        "revisor",
+        "atendente",
+        "técnico de impressão"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-037",
+      "nome": "Apiário",
+      "categoria": "trabalho",
+      "funcoes": [
+        "apicultor",
+        "aprendiz",
+        "pesquisador",
+        "produtor de rainhas",
+        "coletor de mel",
+        "inspetor",
+        "fotógrafo de insetos",
+        "visitante"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-038",
+      "nome": "Viveiro de mudas",
+      "categoria": "trabalho",
+      "funcoes": [
+        "jardineiro",
+        "botânico",
+        "vendedor",
+        "paisagista",
+        "cliente",
+        "auxiliar de irrigação",
+        "coletor de sementes",
+        "entregador"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-039",
+      "nome": "Pista de boliche",
+      "categoria": "lazer",
+      "funcoes": [
+        "jogador",
+        "atendente",
+        "técnico dos pinos",
+        "instrutor",
+        "aniversariante",
+        "torcedor",
+        "responsável pelos sapatos",
+        "garçom"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-040",
+      "nome": "Campeonato de pipas",
+      "categoria": "lazer",
+      "funcoes": [
+        "competidor",
+        "juiz",
+        "fabricante de pipas",
+        "torcedor",
+        "organizador",
+        "fotógrafo",
+        "narrador",
+        "vendedor de carretéis"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-041",
+      "nome": "Aula de dança",
+      "categoria": "lazer",
+      "funcoes": [
+        "professor",
+        "aluno iniciante",
+        "dançarino veterano",
+        "coreógrafo",
+        "músico",
+        "assistente",
+        "par de demonstração",
+        "visitante"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-042",
+      "nome": "Parque aquático",
+      "categoria": "lazer",
+      "funcoes": [
+        "salva-vidas",
+        "banhista",
+        "monitor do toboágua",
+        "bilheteiro",
+        "instrutor de natação",
+        "atendente de armários",
+        "vendedor de sorvete",
+        "operador de ondas"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-043",
+      "nome": "Sessão de cinema ao ar livre",
+      "categoria": "lazer",
+      "funcoes": [
+        "projecionista",
+        "espectador",
+        "pipoqueiro",
+        "organizador",
+        "técnico de som",
+        "apresentador",
+        "diretor convidado",
+        "montador da tela"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-044",
+      "nome": "Oficina de cerâmica",
+      "categoria": "lazer",
+      "funcoes": [
+        "ceramista",
+        "aluno",
+        "pintor de peças",
+        "operador do forno",
+        "modelo de escultura",
+        "ajudante",
+        "fornecedor de argila",
+        "visitante"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-045",
+      "nome": "Pista de skate",
+      "categoria": "lazer",
+      "funcoes": [
+        "skatista",
+        "juiz",
+        "instrutor",
+        "iniciante",
+        "cinegrafista",
+        "torcedor",
+        "comentarista",
+        "organizador de manobras"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-046",
+      "nome": "Festa de aniversário",
+      "categoria": "lazer",
+      "funcoes": [
+        "aniversariante",
+        "convidado",
+        "animador",
+        "fotógrafo",
+        "decorador",
+        "confeiteiro",
+        "mágico",
+        "responsável pela música"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-047",
+      "nome": "Ensaio de coral",
+      "categoria": "lazer",
+      "funcoes": [
+        "regente",
+        "pianista",
+        "soprano",
+        "contralto",
+        "tenor",
+        "baixo",
+        "preparador vocal",
+        "compositor"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-048",
+      "nome": "Aquário público",
+      "categoria": "lazer",
+      "funcoes": [
+        "mergulhador",
+        "biólogo",
+        "visitante",
+        "guia",
+        "tratador",
+        "técnico de filtros",
+        "fotógrafo",
+        "bilheteiro"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-049",
+      "nome": "Torneio de xadrez",
+      "categoria": "lazer",
+      "funcoes": [
+        "enxadrista",
+        "árbitro",
+        "treinador",
+        "comentarista",
+        "espectador",
+        "organizador",
+        "repórter",
+        "auxiliar de arbitragem"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-050",
+      "nome": "Piquenique no parque",
+      "categoria": "lazer",
+      "funcoes": [
+        "anfitrião",
+        "convidado",
+        "violonista",
+        "responsável pelos sanduíches",
+        "passeador de cães",
+        "contador de histórias",
+        "fotógrafo",
+        "organizador de brincadeiras"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-051",
+      "nome": "Escalada em parede artificial",
+      "categoria": "lazer",
+      "funcoes": [
+        "instrutor",
+        "escalador",
+        "iniciante",
+        "responsável pela corda",
+        "montador de rotas",
+        "juiz",
+        "fotógrafo",
+        "torcedor"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-052",
+      "nome": "Karaokê",
+      "categoria": "lazer",
+      "funcoes": [
+        "cantor",
+        "par de dueto",
+        "apresentador",
+        "técnico de som",
+        "jurado",
+        "garçom",
+        "fã da primeira fila",
+        "responsável pela lista de músicas"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-053",
+      "nome": "Escola de dragões",
+      "categoria": "fantasia",
+      "funcoes": [
+        "treinador",
+        "filhote de dragão",
+        "professor de voo",
+        "guardião dos ovos",
+        "aprendiz",
+        "dentista de dragões",
+        "diretor",
+        "fabricante de selas"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-054",
+      "nome": "Castelo nas nuvens",
+      "categoria": "fantasia",
+      "funcoes": [
+        "rainha",
+        "cavaleiro",
+        "jardineiro de nuvens",
+        "guardião da ponte",
+        "mensageiro alado",
+        "cozinheiro real",
+        "príncipe",
+        "mago do vento"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-055",
+      "nome": "Mercado de poções",
+      "categoria": "fantasia",
+      "funcoes": [
+        "alquimista",
+        "cliente",
+        "vendedor de frascos",
+        "coletor de ervas",
+        "bruxa",
+        "fiscal de encantamentos",
+        "aprendiz",
+        "entregador de vassoura"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-056",
+      "nome": "Cidade no fundo do mar",
+      "categoria": "fantasia",
+      "funcoes": [
+        "sereia",
+        "prefeito polvo",
+        "carteiro submarino",
+        "construtor de corais",
+        "guia golfinho",
+        "mergulhador visitante",
+        "guarda tubarão",
+        "cultivador de pérolas"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-057",
+      "nome": "Estação de viagem no tempo",
+      "categoria": "fantasia",
+      "funcoes": [
+        "viajante do futuro",
+        "inventor",
+        "fiscal de datas",
+        "turista do passado",
+        "consertador de relógios",
+        "guia de épocas",
+        "bilheteiro",
+        "historiador"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-058",
+      "nome": "Fábrica de sonhos",
+      "categoria": "fantasia",
+      "funcoes": [
+        "inventor de sonhos",
+        "pintor de cenários",
+        "testador de travesseiros",
+        "caçador de pesadelos",
+        "contador de ovelhas",
+        "compositor de cantigas",
+        "entregador de sonhos",
+        "supervisor do sono"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-059",
+      "nome": "Floresta falante",
+      "categoria": "fantasia",
+      "funcoes": [
+        "árvore sábia",
+        "explorador",
+        "tradutor de folhas",
+        "coruja conselheira",
+        "duende",
+        "guardião da trilha",
+        "cogumelo cantor",
+        "fada das flores"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-060",
+      "nome": "Corrida de tapetes voadores",
+      "categoria": "fantasia",
+      "funcoes": [
+        "piloto",
+        "mecânico de franjas",
+        "tecelão",
+        "juiz",
+        "narrador",
+        "torcedor",
+        "navegador",
+        "fiscal de voo"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-061",
+      "nome": "Museu de objetos encantados",
+      "categoria": "fantasia",
+      "funcoes": [
+        "curador",
+        "guia",
+        "visitante",
+        "espelho falante",
+        "restaurador de varinhas",
+        "armadura viva",
+        "vigia",
+        "colecionador"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-062",
+      "nome": "Colônia na Lua",
+      "categoria": "fantasia",
+      "funcoes": [
+        "astronauta",
+        "agricultor lunar",
+        "piloto de foguete",
+        "robô de manutenção",
+        "geólogo",
+        "médico da base",
+        "turista espacial",
+        "comandante"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-063",
+      "nome": "Ilha dos gigantes",
+      "categoria": "fantasia",
+      "funcoes": [
+        "gigante",
+        "navegante perdido",
+        "alfaiate de gigantes",
+        "cozinheiro",
+        "construtor de escadas",
+        "explorador",
+        "criador de formigas gigantes",
+        "guia da ilha"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-064",
+      "nome": "Hospital de brinquedos",
+      "categoria": "fantasia",
+      "funcoes": [
+        "médico de bonecas",
+        "urso de pelúcia",
+        "enfermeiro de pano",
+        "robô sem pilha",
+        "dono do brinquedo",
+        "costureiro",
+        "recepcionista",
+        "especialista em rodinhas"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-065",
+      "nome": "Vila de doces",
+      "categoria": "fantasia",
+      "funcoes": [
+        "prefeito de caramelo",
+        "arquiteto de biscoitos",
+        "turista",
+        "jardineiro de pirulitos",
+        "confeiteiro",
+        "escultor de chocolate",
+        "padeiro",
+        "guarda de gelatina"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-066",
+      "nome": "Correio de fadas",
+      "categoria": "fantasia",
+      "funcoes": [
+        "fada carteira",
+        "separador de pedidos",
+        "duende do balcão",
+        "remetente",
+        "destinatário",
+        "criador de selos",
+        "piloto de libélula",
+        "guardião das cartas"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-067",
+      "nome": "Festa junina",
+      "categoria": "brasil",
+      "funcoes": [
+        "puxador da quadrilha",
+        "noiva da roça",
+        "sanfoneiro",
+        "vendedor de canjica",
+        "responsável pela pescaria",
+        "dançarino",
+        "mensageiro do correio elegante",
+        "barraqueiro do milho"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-068",
+      "nome": "Ensaio de escola de samba",
+      "categoria": "brasil",
+      "funcoes": [
+        "mestre de bateria",
+        "porta-bandeira",
+        "mestre-sala",
+        "passista",
+        "intérprete",
+        "ritmista",
+        "compositor",
+        "diretor de harmonia"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-069",
+      "nome": "Roda de capoeira",
+      "categoria": "brasil",
+      "funcoes": [
+        "mestre",
+        "aprendiz",
+        "tocador de berimbau",
+        "jogador",
+        "cantador",
+        "tocador de pandeiro",
+        "visitante",
+        "tocador de atabaque"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-070",
+      "nome": "Barraca de praia",
+      "categoria": "brasil",
+      "funcoes": [
+        "barraqueiro",
+        "banhista",
+        "garçom",
+        "vendedor de queijo coalho",
+        "atendente do aluguel de cadeiras",
+        "surfista",
+        "vendedor de água de coco",
+        "cozinheiro"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-071",
+      "nome": "Mutirão de fazer pamonha",
+      "categoria": "brasil",
+      "funcoes": [
+        "ralador de milho",
+        "cozinheiro",
+        "responsável pela palha",
+        "vizinho convidado",
+        "produtor de milho",
+        "ajudante de amarração",
+        "provador",
+        "distribuidor de pamonhas"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-072",
+      "nome": "Jogo de futebol de várzea",
+      "categoria": "brasil",
+      "funcoes": [
+        "goleiro",
+        "árbitro",
+        "atacante",
+        "técnico",
+        "torcedor",
+        "bandeirinha",
+        "zagueiro",
+        "vendedor de geladinho"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-073",
+      "nome": "Baile de forró",
+      "categoria": "brasil",
+      "funcoes": [
+        "sanfoneiro",
+        "zabumbeiro",
+        "tocador de triângulo",
+        "cantor",
+        "dançarino",
+        "professor de dança",
+        "organizador",
+        "garçom"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-074",
+      "nome": "Oficina de bonecos gigantes",
+      "categoria": "brasil",
+      "funcoes": [
+        "artesão",
+        "carregador de boneco",
+        "pintor",
+        "costureiro",
+        "escultor",
+        "aprendiz",
+        "criador de adereços",
+        "visitante"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-075",
+      "nome": "Casa de farinha",
+      "categoria": "brasil",
+      "funcoes": [
+        "produtor de mandioca",
+        "descascador",
+        "operador da prensa",
+        "forneiro",
+        "peneirador",
+        "embalador",
+        "comprador",
+        "guia local"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-076",
+      "nome": "Passeio de jangada",
+      "categoria": "brasil",
+      "funcoes": [
+        "jangadeiro",
+        "turista",
+        "pescador",
+        "guia de recifes",
+        "fotógrafo",
+        "aprendiz de navegação",
+        "mergulhador",
+        "ajudante de embarque"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-077",
+      "nome": "Roda de chimarrão",
+      "categoria": "brasil",
+      "funcoes": [
+        "anfitrião",
+        "visitante",
+        "responsável pela água",
+        "tocador de viola",
+        "contador de causos",
+        "preparador da cuia",
+        "vizinho",
+        "convidado de primeira viagem"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-078",
+      "nome": "Festival de boi-bumbá",
+      "categoria": "brasil",
+      "funcoes": [
+        "apresentador",
+        "levantador de toadas",
+        "tripa do boi",
+        "porta-estandarte",
+        "músico",
+        "dançarino",
+        "torcedor",
+        "figurinista"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-079",
+      "nome": "Feira de cordel",
+      "categoria": "brasil",
+      "funcoes": [
+        "cordelista",
+        "ilustrador",
+        "repentista",
+        "leitor",
+        "vendedor de folhetos",
+        "editor",
+        "professor em excursão",
+        "aprendiz de xilogravura"
+      ],
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "loc-080",
+      "nome": "Churrasco de domingo",
+      "categoria": "brasil",
+      "funcoes": [
+        "churrasqueiro",
+        "anfitrião",
+        "convidado",
+        "responsável pela farofa",
+        "vizinho",
+        "violonista",
+        "ajudante da churrasqueira",
+        "organizador do futebol"
+      ],
+      "faixaEtaria": "livre"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Missão 012 concluída na branch `codex/m012-motores`.
+
+- Motores Cofre e Frota implementados.
+- Testes obrigatórios incluídos, com 1.000 sementes e 500 partidas simuladas.
+- `npm test` aprovado nos 11 arquivos, com zero erros de conteúdo.
+- Apenas os cinco arquivos autorizados foram criados.
+
+As decisões de integração estão no [relatório da missão](reports/012-motores.md).
+
+Nenhuma tentativa de commit foi realizada.

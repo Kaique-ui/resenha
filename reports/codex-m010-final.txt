@@ -1,0 +1,8 @@
+Missão 010 concluída na branch `codex/m010-pesquisa`.
+
+- [Pesquisa V3](docs/PESQUISA_V3.md) — 13 jogos, fontes, licenças, adaptações para um ou vários celulares e proposta de noite única.
+- [Relatório da missão](reports/010-pesquisa-v3.md) — verificações e pendências.
+
+**Validação:** `npm test` passou, sem erros de conteúdo. Conferi os 56 papéis jogáveis e a proposta de 12 papéis para noite única.
+
+O balanceamento ainda depende de testes em mesa. Apenas os dois arquivos permitidos foram criados. Sem commit.

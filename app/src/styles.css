@@ -294,3 +294,11 @@ body.night .notice { background: #3a3350; color: #fff; }
 .scores li.dead { opacity: .55; }
 .input { min-height: 44px; }
 .error li { margin-left: 16px; }
+
+/* Seletor "Qual jogo agora?" */
+.row.wrap { flex-wrap: wrap; justify-content: flex-start; }
+.picks { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.pickcard { display: flex; gap: 12px; align-items: center; padding: 8px; border-radius: 16px; background: var(--white); border: 1px solid var(--line); color: inherit; text-decoration: none; min-height: 64px; }
+.pickcard img { width: 96px; height: 64px; border-radius: 10px; object-fit: cover; flex: none; }
+.pickcard small { display: block; color: #5d6a62; margin-top: 2px; }
+.pickcard.best { border: 2px solid var(--green); box-shadow: 0 3px 0 var(--green); }

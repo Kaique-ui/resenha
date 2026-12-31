@@ -146,15 +146,43 @@ export function validateMimica(list = packs('mimica')) {
   return { errs, total, desafios };
 }
 
+export function validateSenha(list = packs('senha')) {
+  const errs = [], seen = new Set(); let total = 0;
+  for (const { file, data } of list) for (const x of data?.palavras ?? []) {
+    total++; const at = `${file}:${x?.id}`, w = norm(x?.palavra ?? '');
+    if (x?.id !== `sen-${String(total).padStart(4, '0')}`) errs.push(`${at}: id fora de sequência`);
+    if (!w || seen.has(w)) errs.push(`${at}: palavra vazia ou duplicada`); seen.add(w);
+    if (!/^[\p{L}-]{3,12}$/u.test(x?.palavra ?? '')) errs.push(`${at}: uma palavra de 3–12 letras`);
+    if (!FAIXAS.has(x?.faixaEtaria)) errs.push(`${at}: faixaEtaria inválida`);
+  }
+  if (total && total < 25) errs.push('senha: menos de 25 palavras');
+  return { errs, total };
+}
+
+export function validateOnde(list = packs('onde')) {
+  const errs = [], seen = new Set(); let total = 0;
+  const cats = new Set(['cotidiano', 'viagem', 'trabalho', 'lazer', 'fantasia', 'brasil']);
+  for (const { file, data } of list) for (const x of data?.locais ?? []) {
+    total++; const at = `${file}:${x?.id}`, n = norm(x?.nome ?? '');
+    if (x?.id !== `loc-${String(total).padStart(3, '0')}`) errs.push(`${at}: id fora de sequência`);
+    if (!n || seen.has(n)) errs.push(`${at}: local vazio ou duplicado`); seen.add(n);
+    if (!cats.has(x?.categoria)) errs.push(`${at}: categoria inválida`);
+    const f = (x?.funcoes ?? []).map(norm);
+    if (f.length !== 8 || new Set(f).size !== 8 || f.some((v) => !v)) errs.push(`${at}: precisa de 8 funções distintas`);
+    if (!FAIXAS.has(x?.faixaEtaria)) errs.push(`${at}: faixaEtaria inválida`);
+  }
+  return { errs, total };
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const p = validatePato(), q = validateQuem(), imp = validateImpostor(), mim = validateMimica();
-  const erros = [...p.errs, ...q.errs, ...imp.errs, ...mim.errs];
+  const p = validatePato(), q = validateQuem(), imp = validateImpostor(), mim = validateMimica(), sen = validateSenha(), onde = validateOnde();
+  const erros = [...p.errs, ...q.errs, ...imp.errs, ...mim.errs, ...sen.errs, ...onde.errs];
   for (const e of erros) console.error('✗', e);
-  console.log(`Pato: ${p.cards} cartas (${p.revisadas} revisadas) · Quem Sou Eu: ${q.total} identidades · Impostor: ${imp.palavras} palavras e ${imp.pares} pares · Mimicando: ${mim.total} cartas e ${mim.desafios} desafios · erros: ${erros.length}`);
+  console.log(`Pato: ${p.cards} cartas (${p.revisadas} revisadas) · Quem Sou Eu: ${q.total} identidades · Impostor: ${imp.palavras} palavras e ${imp.pares} pares · Mimicando: ${mim.total} cartas e ${mim.desafios} desafios · Senha Cruzada: ${sen.total} palavras · Onde Estamos?: ${onde.total} locais · erros: ${erros.length}`);
   if (process.argv.includes('--write')) {
     const { writeFileSync } = await import('node:fs');
     const ls = (d) => { try { return readdirSync(join(root, d)).filter((f) => f.endsWith('.json')).sort(); } catch { return []; } };
-    writeFileSync(join(root, 'index.json'), JSON.stringify(Object.fromEntries(['pato', 'quem', 'impostor', 'mimica'].map((g) => [g, ls(g)])), null, 2) + '\n');
+    writeFileSync(join(root, 'index.json'), JSON.stringify(Object.fromEntries(['pato', 'quem', 'impostor', 'mimica', 'senha', 'onde'].map((g) => [g, ls(g)])), null, 2) + '\n');
     console.log('content/index.json atualizado');
   }
   process.exit(erros.length ? 1 : 0);

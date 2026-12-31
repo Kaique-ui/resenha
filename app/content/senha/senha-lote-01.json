@@ -1,0 +1,2506 @@
+{
+  "pacote": "senha-lote-01",
+  "versao": 1,
+  "palavras": [
+    {
+      "id": "sen-0001",
+      "palavra": "Banco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0002",
+      "palavra": "Manga",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0003",
+      "palavra": "Estrela",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0004",
+      "palavra": "Chave",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0005",
+      "palavra": "Vela",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0006",
+      "palavra": "Cabo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0007",
+      "palavra": "Bola",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0008",
+      "palavra": "Linha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0009",
+      "palavra": "Ponto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0010",
+      "palavra": "Rede",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0011",
+      "palavra": "Folha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0012",
+      "palavra": "Pena",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0013",
+      "palavra": "Botão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0014",
+      "palavra": "Planta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0015",
+      "palavra": "Raiz",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0016",
+      "palavra": "Tronco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0017",
+      "palavra": "Galho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0018",
+      "palavra": "Ramo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0019",
+      "palavra": "Fruto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0020",
+      "palavra": "Flor",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0021",
+      "palavra": "Copa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0022",
+      "palavra": "Campo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0023",
+      "palavra": "Canto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0024",
+      "palavra": "Quadro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0025",
+      "palavra": "Carta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0026",
+      "palavra": "Selo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0027",
+      "palavra": "Nota",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0028",
+      "palavra": "Escala",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0029",
+      "palavra": "Tom",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0030",
+      "palavra": "Compasso",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0031",
+      "palavra": "Ponte",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0032",
+      "palavra": "Arco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0033",
+      "palavra": "Torre",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0034",
+      "palavra": "Castelo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0035",
+      "palavra": "Muralha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0036",
+      "palavra": "Portão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0037",
+      "palavra": "Janela",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0038",
+      "palavra": "Porta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0039",
+      "palavra": "Telha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0040",
+      "palavra": "Teto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0041",
+      "palavra": "Casa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0042",
+      "palavra": "Sala",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0043",
+      "palavra": "Quarto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0044",
+      "palavra": "Cozinha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0045",
+      "palavra": "Mesa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0046",
+      "palavra": "Cadeira",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0047",
+      "palavra": "Sofá",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0048",
+      "palavra": "Cama",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0049",
+      "palavra": "Colchão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0050",
+      "palavra": "Travesseiro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0051",
+      "palavra": "Prato",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0052",
+      "palavra": "Copo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0053",
+      "palavra": "Taça",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0054",
+      "palavra": "Garfo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0055",
+      "palavra": "Faca",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0056",
+      "palavra": "Colher",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0057",
+      "palavra": "Panela",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0058",
+      "palavra": "Tampa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0059",
+      "palavra": "Forno",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0060",
+      "palavra": "Fogão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0061",
+      "palavra": "Gelo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0062",
+      "palavra": "Fogo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0063",
+      "palavra": "Fumaça",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0064",
+      "palavra": "Chama",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0065",
+      "palavra": "Brasa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0066",
+      "palavra": "Cinza",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0067",
+      "palavra": "Carvão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0068",
+      "palavra": "Pedra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0069",
+      "palavra": "Areia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0070",
+      "palavra": "Barro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0071",
+      "palavra": "Água",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0072",
+      "palavra": "Rio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0073",
+      "palavra": "Mar",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0074",
+      "palavra": "Onda",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0075",
+      "palavra": "Praia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0076",
+      "palavra": "Ilha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0077",
+      "palavra": "Lago",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0078",
+      "palavra": "Fonte",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0079",
+      "palavra": "Corrente",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0080",
+      "palavra": "Cachoeira",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0081",
+      "palavra": "Chuva",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0082",
+      "palavra": "Vento",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0083",
+      "palavra": "Nuvem",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0084",
+      "palavra": "Céu",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0085",
+      "palavra": "Lua",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0086",
+      "palavra": "Sol",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0087",
+      "palavra": "Raio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0088",
+      "palavra": "Trovão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0089",
+      "palavra": "Neve",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0090",
+      "palavra": "Sombra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0091",
+      "palavra": "Luz",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0092",
+      "palavra": "Brilho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0093",
+      "palavra": "Cor",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0094",
+      "palavra": "Tinta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0095",
+      "palavra": "Pincel",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0096",
+      "palavra": "Tela",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0097",
+      "palavra": "Desenho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0098",
+      "palavra": "Retrato",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0099",
+      "palavra": "Foto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0100",
+      "palavra": "Câmera",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0101",
+      "palavra": "Filme",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0102",
+      "palavra": "Cena",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0103",
+      "palavra": "Palco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0104",
+      "palavra": "Peça",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0105",
+      "palavra": "Máscara",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0106",
+      "palavra": "Cortina",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0107",
+      "palavra": "Show",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0108",
+      "palavra": "Dança",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0109",
+      "palavra": "Música",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0110",
+      "palavra": "Banda",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0111",
+      "palavra": "Violão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0112",
+      "palavra": "Guitarra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0113",
+      "palavra": "Piano",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0114",
+      "palavra": "Teclado",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0115",
+      "palavra": "Tambor",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0116",
+      "palavra": "Flauta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0117",
+      "palavra": "Sino",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0118",
+      "palavra": "Apito",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0119",
+      "palavra": "Corda",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0120",
+      "palavra": "Disco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0121",
+      "palavra": "Livro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0122",
+      "palavra": "Página",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0123",
+      "palavra": "Capa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0124",
+      "palavra": "História",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0125",
+      "palavra": "Conto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0126",
+      "palavra": "Poema",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0127",
+      "palavra": "Verso",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0128",
+      "palavra": "Letra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0129",
+      "palavra": "Palavra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0130",
+      "palavra": "Frase",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0131",
+      "palavra": "Escola",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0132",
+      "palavra": "Aula",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0133",
+      "palavra": "Prova",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0134",
+      "palavra": "Lápis",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0135",
+      "palavra": "Caneta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0136",
+      "palavra": "Borracha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0137",
+      "palavra": "Caderno",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0138",
+      "palavra": "Régua",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0139",
+      "palavra": "Mapa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0140",
+      "palavra": "Globo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0141",
+      "palavra": "Papel",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0142",
+      "palavra": "Caixa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0143",
+      "palavra": "Pacote",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0144",
+      "palavra": "Laço",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0145",
+      "palavra": "Fita",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0146",
+      "palavra": "Cola",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0147",
+      "palavra": "Tesoura",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0148",
+      "palavra": "Envelope",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0149",
+      "palavra": "Presente",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0150",
+      "palavra": "Embrulho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0151",
+      "palavra": "Anel",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0152",
+      "palavra": "Brinco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0153",
+      "palavra": "Colar",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0154",
+      "palavra": "Pulseira",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0155",
+      "palavra": "Relógio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0156",
+      "palavra": "Ouro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0157",
+      "palavra": "Prata",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0158",
+      "palavra": "Bronze",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0159",
+      "palavra": "Cristal",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0160",
+      "palavra": "Vidro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0161",
+      "palavra": "Espelho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0162",
+      "palavra": "Pente",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0163",
+      "palavra": "Escova",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0164",
+      "palavra": "Sabonete",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0165",
+      "palavra": "Banho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0166",
+      "palavra": "Toalha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0167",
+      "palavra": "Piscina",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0168",
+      "palavra": "Ducha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0169",
+      "palavra": "Espuma",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0170",
+      "palavra": "Bolha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0171",
+      "palavra": "Camisa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0172",
+      "palavra": "Calça",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0173",
+      "palavra": "Vestido",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0174",
+      "palavra": "Saia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0175",
+      "palavra": "Meia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0176",
+      "palavra": "Sapato",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0177",
+      "palavra": "Bota",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0178",
+      "palavra": "Tênis",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0179",
+      "palavra": "Luva",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0180",
+      "palavra": "Boné",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0181",
+      "palavra": "Chapéu",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0182",
+      "palavra": "Cinto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0183",
+      "palavra": "Bolso",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0184",
+      "palavra": "Tecido",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0185",
+      "palavra": "Algodão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0186",
+      "palavra": "Seda",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0187",
+      "palavra": "Agulha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0188",
+      "palavra": "Costura",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0189",
+      "palavra": "Malha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0190",
+      "palavra": "Xadrez",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0191",
+      "palavra": "Cabeça",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0192",
+      "palavra": "Rosto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0193",
+      "palavra": "Olho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0194",
+      "palavra": "Boca",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0195",
+      "palavra": "Nariz",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0196",
+      "palavra": "Orelha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0197",
+      "palavra": "Dente",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0198",
+      "palavra": "Língua",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0199",
+      "palavra": "Cabelo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0200",
+      "palavra": "Barba",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0201",
+      "palavra": "Mão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0202",
+      "palavra": "Dedo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0203",
+      "palavra": "Unha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0204",
+      "palavra": "Braço",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0205",
+      "palavra": "Cotovelo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0206",
+      "palavra": "Perna",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0207",
+      "palavra": "Joelho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0208",
+      "palavra": "Peito",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0209",
+      "palavra": "Coração",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0210",
+      "palavra": "Corpo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0211",
+      "palavra": "Osso",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0212",
+      "palavra": "Sangue",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0213",
+      "palavra": "Pele",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0214",
+      "palavra": "Voz",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0215",
+      "palavra": "Sorriso",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0216",
+      "palavra": "Lágrima",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0217",
+      "palavra": "Sonho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0218",
+      "palavra": "Sono",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0219",
+      "palavra": "Medo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0220",
+      "palavra": "Alegria",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0221",
+      "palavra": "Abraço",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0222",
+      "palavra": "Beijo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0223",
+      "palavra": "Carinho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0224",
+      "palavra": "Saudade",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0225",
+      "palavra": "Festa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0226",
+      "palavra": "Família",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0227",
+      "palavra": "Amigo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0228",
+      "palavra": "Vizinho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0229",
+      "palavra": "Turma",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0230",
+      "palavra": "Time",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0231",
+      "palavra": "Jogo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0232",
+      "palavra": "Gol",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0233",
+      "palavra": "Trave",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0234",
+      "palavra": "Juiz",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0235",
+      "palavra": "Falta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0236",
+      "palavra": "Passe",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0237",
+      "palavra": "Chute",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0238",
+      "palavra": "Defesa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0239",
+      "palavra": "Ataque",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0240",
+      "palavra": "Empate",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0241",
+      "palavra": "Corrida",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0242",
+      "palavra": "Salto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0243",
+      "palavra": "Pista",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0244",
+      "palavra": "Medalha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0245",
+      "palavra": "Vitória",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0246",
+      "palavra": "Prêmio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0247",
+      "palavra": "Troféu",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0248",
+      "palavra": "Campeão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0249",
+      "palavra": "Treino",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0250",
+      "palavra": "Equipe",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0251",
+      "palavra": "Roda",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0252",
+      "palavra": "Pneu",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0253",
+      "palavra": "Motor",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0254",
+      "palavra": "Carro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0255",
+      "palavra": "Ônibus",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0256",
+      "palavra": "Trem",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0257",
+      "palavra": "Trilho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0258",
+      "palavra": "Estação",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0259",
+      "palavra": "Metrô",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0260",
+      "palavra": "Viagem",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0261",
+      "palavra": "Avião",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0262",
+      "palavra": "Asa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0263",
+      "palavra": "Piloto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0264",
+      "palavra": "Voo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0265",
+      "palavra": "Mala",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0266",
+      "palavra": "Passagem",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0267",
+      "palavra": "Destino",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0268",
+      "palavra": "Estrada",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0269",
+      "palavra": "Curva",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0270",
+      "palavra": "Caminho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0271",
+      "palavra": "Barco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0272",
+      "palavra": "Navio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0273",
+      "palavra": "Porto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0274",
+      "palavra": "Farol",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0275",
+      "palavra": "Âncora",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0276",
+      "palavra": "Remo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0277",
+      "palavra": "Ponteiro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0278",
+      "palavra": "Bússola",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0279",
+      "palavra": "Búzio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0280",
+      "palavra": "Direção",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0281",
+      "palavra": "Bicicleta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0282",
+      "palavra": "Pedal",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0283",
+      "palavra": "Freio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0284",
+      "palavra": "Marcha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0285",
+      "palavra": "Guidão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0286",
+      "palavra": "Capacete",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0287",
+      "palavra": "Skate",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0288",
+      "palavra": "Patins",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0289",
+      "palavra": "Rampa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0290",
+      "palavra": "Trilha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0291",
+      "palavra": "Cidade",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0292",
+      "palavra": "Bairro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0293",
+      "palavra": "Rua",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0294",
+      "palavra": "Praça",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0295",
+      "palavra": "Parque",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0296",
+      "palavra": "Jardim",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0297",
+      "palavra": "Árvore",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0298",
+      "palavra": "Floresta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0299",
+      "palavra": "Montanha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0300",
+      "palavra": "Vale",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0301",
+      "palavra": "Serra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0302",
+      "palavra": "Morro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0303",
+      "palavra": "Gruta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0304",
+      "palavra": "Vulcão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0305",
+      "palavra": "Deserto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0306",
+      "palavra": "Terra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0307",
+      "palavra": "Mundo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0308",
+      "palavra": "Planeta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0309",
+      "palavra": "Espaço",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0310",
+      "palavra": "Foguete",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0311",
+      "palavra": "Satélite",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0312",
+      "palavra": "Cometa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0313",
+      "palavra": "Órbita",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0314",
+      "palavra": "Eclipse",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0315",
+      "palavra": "Universo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0316",
+      "palavra": "Tempo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0317",
+      "palavra": "Hora",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0318",
+      "palavra": "Minuto",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0319",
+      "palavra": "Segundo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0320",
+      "palavra": "Dia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0321",
+      "palavra": "Noite",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0322",
+      "palavra": "Manhã",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0323",
+      "palavra": "Tarde",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0324",
+      "palavra": "Semana",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0325",
+      "palavra": "Mês",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0326",
+      "palavra": "Ano",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0327",
+      "palavra": "Verão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0328",
+      "palavra": "Inverno",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0329",
+      "palavra": "Primavera",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0330",
+      "palavra": "Outono",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0331",
+      "palavra": "Café",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0332",
+      "palavra": "Leite",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0333",
+      "palavra": "Açúcar",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0334",
+      "palavra": "Pão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0335",
+      "palavra": "Queijo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0336",
+      "palavra": "Manteiga",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0337",
+      "palavra": "Mel",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0338",
+      "palavra": "Ovo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0339",
+      "palavra": "Bolo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0340",
+      "palavra": "Farinha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0341",
+      "palavra": "Chocolate",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0342",
+      "palavra": "Doce",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0343",
+      "palavra": "Bala",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0344",
+      "palavra": "Goma",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0345",
+      "palavra": "Sorvete",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0346",
+      "palavra": "Creme",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0347",
+      "palavra": "Torta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0348",
+      "palavra": "Pudim",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0349",
+      "palavra": "Recheio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0350",
+      "palavra": "Calda",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0351",
+      "palavra": "Arroz",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0352",
+      "palavra": "Feijão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0353",
+      "palavra": "Milho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0354",
+      "palavra": "Peixe",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0355",
+      "palavra": "Carne",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0356",
+      "palavra": "Sal",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0357",
+      "palavra": "Pimenta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0358",
+      "palavra": "Molho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0359",
+      "palavra": "Massa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0360",
+      "palavra": "Sopa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0361",
+      "palavra": "Banana",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0362",
+      "palavra": "Maçã",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0363",
+      "palavra": "Laranja",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0364",
+      "palavra": "Limão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0365",
+      "palavra": "Coco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0366",
+      "palavra": "Uva",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0367",
+      "palavra": "Pera",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0368",
+      "palavra": "Abacaxi",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0369",
+      "palavra": "Melancia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0370",
+      "palavra": "Morango",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0371",
+      "palavra": "Semente",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0372",
+      "palavra": "Grão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0373",
+      "palavra": "Casca",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0374",
+      "palavra": "Suco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0375",
+      "palavra": "Óleo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0376",
+      "palavra": "Batata",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0377",
+      "palavra": "Tomate",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0378",
+      "palavra": "Cebola",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0379",
+      "palavra": "Cenoura",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0380",
+      "palavra": "Alface",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0381",
+      "palavra": "Gato",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0382",
+      "palavra": "Cachorro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0383",
+      "palavra": "Rato",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0384",
+      "palavra": "Coelho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0385",
+      "palavra": "Cavalo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0386",
+      "palavra": "Ovelha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0387",
+      "palavra": "Porco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0388",
+      "palavra": "Vaca",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0389",
+      "palavra": "Touro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0390",
+      "palavra": "Cabra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0391",
+      "palavra": "Pato",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0392",
+      "palavra": "Galo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0393",
+      "palavra": "Galinha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0394",
+      "palavra": "Canário",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0395",
+      "palavra": "Tucano",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0396",
+      "palavra": "Pavão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0397",
+      "palavra": "Águia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0398",
+      "palavra": "Papagaio",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0399",
+      "palavra": "Coruja",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0400",
+      "palavra": "Pombo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0401",
+      "palavra": "Leão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0402",
+      "palavra": "Tigre",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0403",
+      "palavra": "Onça",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0404",
+      "palavra": "Macaco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0405",
+      "palavra": "Elefante",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0406",
+      "palavra": "Girafa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0407",
+      "palavra": "Zebra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0408",
+      "palavra": "Urso",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0409",
+      "palavra": "Lobo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0410",
+      "palavra": "Raposa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0411",
+      "palavra": "Cobra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0412",
+      "palavra": "Jacaré",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0413",
+      "palavra": "Sapo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0414",
+      "palavra": "Tartaruga",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0415",
+      "palavra": "Baleia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0416",
+      "palavra": "Tubarão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0417",
+      "palavra": "Golfinho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0418",
+      "palavra": "Polvo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0419",
+      "palavra": "Concha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0420",
+      "palavra": "Coral",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0421",
+      "palavra": "Abelha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0422",
+      "palavra": "Formiga",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0423",
+      "palavra": "Mosca",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0424",
+      "palavra": "Aranha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0425",
+      "palavra": "Borboleta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0426",
+      "palavra": "Grilo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0427",
+      "palavra": "Joaninha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0428",
+      "palavra": "Lagarta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0429",
+      "palavra": "Bicho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0430",
+      "palavra": "Teia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0431",
+      "palavra": "Rei",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0432",
+      "palavra": "Rainha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0433",
+      "palavra": "Príncipe",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0434",
+      "palavra": "Princesa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0435",
+      "palavra": "Coroa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0436",
+      "palavra": "Trono",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0437",
+      "palavra": "Espada",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0438",
+      "palavra": "Escudo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0439",
+      "palavra": "Dragão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0440",
+      "palavra": "Fada",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0441",
+      "palavra": "Bruxa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0442",
+      "palavra": "Magia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0443",
+      "palavra": "Feitiço",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0444",
+      "palavra": "Poção",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0445",
+      "palavra": "Gigante",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0446",
+      "palavra": "Monstro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0447",
+      "palavra": "Fantasma",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0448",
+      "palavra": "Tesouro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0449",
+      "palavra": "Pirata",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0450",
+      "palavra": "Baú",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0451",
+      "palavra": "Circo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0452",
+      "palavra": "Palhaço",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0453",
+      "palavra": "Mágico",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0454",
+      "palavra": "Balão",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0455",
+      "palavra": "Pipa",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0456",
+      "palavra": "Boneca",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0457",
+      "palavra": "Carrinho",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0458",
+      "palavra": "Dado",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0459",
+      "palavra": "Dama",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0460",
+      "palavra": "Dominó",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0461",
+      "palavra": "Dinheiro",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0462",
+      "palavra": "Moeda",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0463",
+      "palavra": "Preço",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0464",
+      "palavra": "Conta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0465",
+      "palavra": "Troca",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0466",
+      "palavra": "Loja",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0467",
+      "palavra": "Feira",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0468",
+      "palavra": "Mercado",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0469",
+      "palavra": "Venda",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0470",
+      "palavra": "Troco",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0471",
+      "palavra": "Martelo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0472",
+      "palavra": "Prego",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0473",
+      "palavra": "Parafuso",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0474",
+      "palavra": "Ferramenta",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0475",
+      "palavra": "Obra",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0476",
+      "palavra": "Tijolo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0477",
+      "palavra": "Parede",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0478",
+      "palavra": "Piso",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0479",
+      "palavra": "Escada",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0480",
+      "palavra": "Cimento",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0481",
+      "palavra": "Telefone",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0482",
+      "palavra": "Mensagem",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0483",
+      "palavra": "Senha",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0484",
+      "palavra": "Sinal",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0485",
+      "palavra": "Código",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0486",
+      "palavra": "Arquivo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0487",
+      "palavra": "Bateria",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0488",
+      "palavra": "Tomada",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0489",
+      "palavra": "Energia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0490",
+      "palavra": "Computador",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0491",
+      "palavra": "Ordem",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0492",
+      "palavra": "Fila",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0493",
+      "palavra": "Ritmo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0494",
+      "palavra": "Marca",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0495",
+      "palavra": "Sorte",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0496",
+      "palavra": "Segredo",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0497",
+      "palavra": "Memória",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0498",
+      "palavra": "Ideia",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0499",
+      "palavra": "Plano",
+      "faixaEtaria": "livre"
+    },
+    {
+      "id": "sen-0500",
+      "palavra": "Futuro",
+      "faixaEtaria": "livre"
+    }
+  ]
+}

@@ -78,3 +78,21 @@ Categorias: animais, objetos, comidas, personagens, profissoes, lugares, pessoas
 | conteúdo Quem Sou Eu lote 01 | Codex | codex/m001-quem-conteudo |
 | conteúdo Pato lote 01 (rascunho com fontes) | Codex | codex/m002-pato-conteudo |
 | revisão de regras + testes adversariais | Codex | codex/m003-auditoria |
+
+## 5. Palavras — O Impostor (`app/content/impostor/*.json`)
+
+```json
+{ "pacote": "impostor-lote-01", "versao": 1,
+  "palavras": [ { "id": "imp-0001", "palavra": "Pão de queijo", "categoria": "comidas", "faixaEtaria": "livre", "dificuldade": 1, "ambiguidade": null } ],
+  "pares": [ { "id": "par-0001", "a": "Praia", "b": "Piscina", "categoria": "lugares", "faixaEtaria": "livre" } ] }
+```
+Categorias: comidas, objetos, animais, lugares, profissoes, cotidiano, esportes, festas, natureza, transporte, brasil, fantasia. Palavras únicas (normalizadas) dentro de `palavras`. `pares` (modo Infiltrado): duas palavras parecidas mas distinguíveis com 2–3 pistas; `a` ≠ `b`.
+
+## 6. Cartas — Mimicando (`app/content/mimica/*.json`)
+
+```json
+{ "pacote": "mimica-lote-01", "versao": 1,
+  "cartas": [ { "id": "mim-0001", "texto": "Escovar os dentes", "categoria": "acoes", "pontos": 1, "dificuldade": 1, "faixaEtaria": "livre", "acessibilidade": ["sentado"] } ],
+  "desafios": [ { "id": "des-001", "texto": "Faça em câmera lenta", "requer": [] } ] }
+```
+Categorias: acoes, animais, profissoes, objetos, situacoes, ditados, filmes, musicas, esportes, lugares. `pontos` 1–3 (= dificuldade). `acessibilidade` ⊂ {sentado, sem-som-ok, uma-mao}: indica que dá para fazer nessas condições. `desafios`: originais, seguros e confortáveis (nada humilhante, perigoso ou de contato físico obrigatório); `requer` ⊂ {dupla, de-pe}.

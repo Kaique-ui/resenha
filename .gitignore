@@ -4,3 +4,4 @@ playwright-report/
 .env*
 *.log
 reports/capturas/tmp/
+reports/codex-*.log

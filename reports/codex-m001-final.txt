@@ -1,0 +1,11 @@
+**Missão 001 concluída, exceto pelo commit.**
+
+- 400 identidades em quatro arquivos JSON, com a distribuição exigida.
+- [Relatório da missão](reports/001-quem-conteudo.md) criado.
+- Validador executado com **zero erros**.
+- Gitleaks executado sem vazamentos.
+- Apenas os cinco arquivos permitidos foram criados.
+
+**Bloqueio:** o índice Git da worktree está em modo somente leitura. A solicitação de aprovação para executar `git add` falhou, impedindo também o commit.
+
+A branch permanece `codex/m001-quem-conteudo`. Nenhum push foi realizado.
